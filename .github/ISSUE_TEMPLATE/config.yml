@@ -1,0 +1,9 @@
+# Blank issues stay on for what neither form fits, such as a correction to a translation.
+blank_issues_enabled: true
+contact_links:
+  - name: Support and common questions
+    url: https://jusnie.github.io/Lunar-Notes/support/
+    about: Answers about getting started, your notes and iCloud, privacy and troubleshooting.
+  - name: Questions and ideas
+    url: https://github.com/jusnie/Lunar-Notes/discussions
+    about: Ask how something works, talk an idea over, or show how you use LunarNotes.
