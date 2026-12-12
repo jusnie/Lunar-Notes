@@ -2,6 +2,8 @@
 
 How the app is built and why. The README says what each feature does, [DESIGN.md](DESIGN.md) covers the visual system and [DEVICE-CHECKS.md](DEVICE-CHECKS.md) lists what still needs a real iPad.
 
+LunarNotes is owned and maintained by Yasuda. It began as Owais Khan's OwlLuna, released under the MIT License; the code, its measurements and these notes are his, and the rebranding changed names and identifiers, not the design. The file formats written before it are still read, so a library made by OwlLuna opens as it is.
+
 ## Editor: one canvas per page, in a UIKit page stack
 
 We chose this in Phase 2 (M1) after timing three designs against the same fixtures.
@@ -387,7 +389,7 @@ Thumbnails (`PageThumbnailer`), covers (`CoverRenderer`), PDF export (`NotebookE
 
 Paper templates draw only the rules that reach the clip (`TemplateRules`), so a tile at 5× strokes its own few lines. Diagonal rules are laid in short pieces on a fixed grid, because Core Graphics rasterises a long diagonal slightly differently depending on where the clip starts. `PaperParityTests` keeps tiles, thumbnails and export pixel-identical.
 
-Every cache is bounded: LRUs of 6 PDF documents, 12 page images and 120 thumbnails, 80 MB of covers in memory and 150 MB on disk, and 24 clean pages of loaded ink (unsaved pages are never evicted). Memory warnings empty every `LRUCache`, and the editor drops its pooled canvases. Signposts use `OSSignposter` under `com.jusnie.LunarNotes`.
+Every cache is bounded: LRUs of 6 PDF documents, 12 page images and 120 thumbnails, 80 MB of covers in memory and 150 MB on disk, and 24 clean pages of loaded ink (unsaved pages are never evicted). Memory warnings empty every `LRUCache`, and the editor drops its pooled canvases. Signposts use `OSSignposter` under `com.yasuda.LunarNotes`.
 
 ## v1 and v2, before and after
 

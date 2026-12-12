@@ -97,7 +97,7 @@ export default function PrivacyPolicy() {
 
         <article className={styles.article}>
           <Ledger title="The short version" className={styles.short}>
-            <LedgerRow label="Collected by the developer" mark="check">
+            <LedgerRow label="Collected by the owner" mark="check">
               Nothing, apart from what <a href="#testflight">TestFlight</a> sends me while you test the beta: crash
               reports and details of your device, not your name or email address.
             </LedgerRow>
@@ -118,7 +118,8 @@ export default function PrivacyPolicy() {
 
           <Part id="who">
             <p>
-              LunarNotes is made by <Out href={site.author.url}>{site.author.name}</Out>, an independent developer. On this
+              LunarNotes is owned and made by <Out href={site.owner.url}>{site.owner.name}</Out>, an independent
+              developer, who holds its copyright. On this
               page &ldquo;I&rdquo; means me, and &ldquo;the app&rdquo; means LunarNotes for iPad and iPhone. The app also
               runs on a Mac, and it keeps and syncs your data the same way there. The Settings paths on this page, and
               what happens when the app is deleted, describe iPadOS and iOS.
@@ -516,7 +517,7 @@ export default function PrivacyPolicy() {
               feedback for a year, and may keep crash logs and usage until the bugs are fixed, as its{' '}
               <Out href={apple.testflight}>TestFlight &amp; Privacy notice</Out> describes. To leave the beta, open
               LunarNotes in the TestFlight app and tap Stop Testing. Apple asks you to bring requests to see or delete your
-              TestFlight data to the developer, so ask me as under <a href="#contact">Questions and requests</a>. To see
+              TestFlight data to the owner, so ask me as under <a href="#contact">Questions and requests</a>. To see
               what Apple itself holds, go to <Out href={apple.data}>privacy.apple.com</Out>.
             </p>
           </Part>

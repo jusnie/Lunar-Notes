@@ -1,6 +1,6 @@
 # Benchmarks
 
-How LunarNotes is measured, and every run's results. The website's [Benchmarks page](https://jusnie.github.io/Lunar-Notes/benchmarks/) shows the newest figures from here.
+How LunarNotes is measured, and every run's results. The website's [Benchmarks page](https://yasuda-dev.github.io/Lunar-Notes/benchmarks/) shows the newest figures from here.
 
 Every run is listed in [runs/README.md](runs/README.md), newest first.
 

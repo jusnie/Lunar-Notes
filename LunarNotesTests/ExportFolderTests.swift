@@ -140,7 +140,7 @@ final class ExportFolderTests: XCTestCase {
             try folder("backup-\(UUID().uuidString)-copy", files: ["a.pdf"]),
             try folder(UUID().uuidString, files: ["Biology.pdf", "manifest.json"]),
             try folder(UUID().uuidString, files: ["notes/Biology.pdf"]),
-            try folder("com.jusnie.LunarNotes-Inbox", files: ["Lecture.pdf"]),
+            try folder("com.yasuda.LunarNotes-Inbox", files: ["Lecture.pdf"]),
         ]
         let loose = tmp.appending(path: "export-\(UUID().uuidString)")
         try Data([1]).write(to: loose)

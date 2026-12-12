@@ -10,11 +10,11 @@ Fixes go into the current build only: the latest TestFlight build for now, and t
 
 Don't use a public issue. Use GitHub's private reporting:
 
-1. Open the repository's [Security](https://github.com/jusnie/Lunar-Notes/security) tab.
+1. Open the repository's [Security](https://github.com/yasuda-dev/Lunar-Notes/security) tab.
 2. Choose **Report a vulnerability**.
 3. Say what you did and what happened, with your iPad model, iPadOS version, and the app's version and build.
 
-You need a free GitHub account. Only you and the developer can read the report. Leave out notes you'd rather not share; a new notebook that shows the problem is just as good.
+You need a free GitHub account. Only you and the owner can read the report. Leave out notes you'd rather not share; a new notebook that shows the problem is just as good.
 
 ## What to report here
 
@@ -26,12 +26,12 @@ You need a free GitHub account. Only you and the developer can read the report. 
 
 Not security problems:
 
-- A lock doesn't encrypt a notebook's files beyond what iPadOS does for every app, and backups and iCloud copies hold locked notebooks like any other. That's by design, and the [Support page](https://jusnie.github.io/Lunar-Notes/support/#locks) says so.
+- A lock doesn't encrypt a notebook's files beyond what iPadOS does for every app, and backups and iCloud copies hold locked notebooks like any other. That's by design, and the [Support page](https://yasuda-dev.github.io/Lunar-Notes/support/#locks) says so.
 - Problems in iPadOS, iCloud or Face ID go to [Apple](https://security.apple.com).
-- Crashes and bugs that don't expose your notes go in [GitHub Issues](https://github.com/jusnie/Lunar-Notes/issues).
+- Crashes and bugs that don't expose your notes go in [GitHub Issues](https://github.com/yasuda-dev/Lunar-Notes/issues).
 
 ## What happens next
 
-LunarNotes has one developer, working on it alongside other things. Expect a first reply within two weeks. You'll hear how it's going in the report, and before anything is made public.
+LunarNotes has one owner and developer, Yasuda ([@yasuda-dev](https://github.com/yasuda-dev)), working on it alongside other things. Expect a first reply within two weeks. You'll hear how it's going in the report, and before anything is made public.
 
 Please keep the problem private until a fix is out. If you'd like credit in the advisory, say how you'd like to be named.

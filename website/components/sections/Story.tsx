@@ -8,12 +8,12 @@ import { Stamped } from './story/Stamped'
 import { TickBox } from './story/TickBox'
 import styles from './Story.module.css'
 
-/** The developer's own note, as a letter on a notebook page beside a receipt for what a notebook costs. */
+/** The owner's own note, as a letter on a notebook page beside a receipt for what a notebook costs. */
 export function Story() {
   return (
     <section id="story" className={`section ${styles.story}`} aria-labelledby="story-title">
       <div className="wrap">
-        <SectionHeading id="story-title" eyebrow="Built by Yasuda, on OwlLuna by Owais Khan" title="A note from the maintainer" />
+        <SectionHeading id="story-title" eyebrow="Owned and built by Yasuda, on OwlLuna by Owais Khan" title="A note from the maintainer" />
 
         <div className={styles.layout}>
           <Reveal className={styles.letter}>

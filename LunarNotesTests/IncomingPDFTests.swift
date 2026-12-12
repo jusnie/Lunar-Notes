@@ -38,7 +38,7 @@ final class IncomingPDFTests: XCTestCase {
     func testTheSystemsInboxCopyGoesAfterImportAndAChosenFileStays() async throws {
         let store = try makeStore()
         let root = temporaryRoot(self).url
-        let inboxes = [root.appending(path: "Inbox", directoryHint: .isDirectory), root.appending(path: "tmp/com.jusnie.LunarNotes-Inbox", directoryHint: .isDirectory)]
+        let inboxes = [root.appending(path: "Inbox", directoryHint: .isDirectory), root.appending(path: "tmp/com.yasuda.LunarNotes-Inbox", directoryHint: .isDirectory)]
         let holding = root.appending(path: "Incoming", directoryHint: .isDirectory)
         let shared = try pdf("Shared", pages: 2, in: inboxes[0]), opened = try pdf("Opened", pages: 1, in: inboxes[1])
         let chosen = try pdf("Chosen", pages: 1)

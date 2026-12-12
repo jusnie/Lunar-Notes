@@ -14,7 +14,7 @@ import styles from './support.module.css'
 export const metadata: Metadata = {
   title: 'Support',
   description:
-    'How to get help with LunarNotes: where to reach the developer, what to put in a report, and answers about getting started, your notes and iCloud, privacy and troubleshooting.',
+    'How to get help with LunarNotes: where to reach its owner, what to put in a report, and answers about getting started, your notes and iCloud, privacy and troubleshooting.',
 }
 
 export default function Support() {
@@ -26,7 +26,7 @@ export default function Support() {
         <div className={`wrap ${styles.intro}`}>
           <div className={styles.lead}>
             <SectionHeading as="h1" eyebrow="Support" title="Help with LunarNotes">
-              <p>How to reach the developer, and short answers for when something is unclear or goes wrong.</p>
+              <p>How to reach the owner, and short answers for when something is unclear or goes wrong.</p>
             </SectionHeading>
             <Stamp
               title="How to get help"
@@ -46,7 +46,7 @@ export default function Support() {
             >
               <div className={styles.help}>
                 <p>
-                  The way to reach the developer is GitHub Issues
+                  The way to reach the owner is GitHub Issues
                   {email ? (
                     <>
                       , or by email at <a href={`mailto:${email}`}>{email}</a>
@@ -66,7 +66,7 @@ export default function Support() {
                 </p>
                 <p>
                   A security problem, or a privacy question about your own notes, goes in a private report on GitHub
-                  instead, which only the developer can read. <a href={site.security}>SECURITY.md</a> says how to send
+                  instead, which only the owner can read. <a href={site.security}>SECURITY.md</a> says how to send
                   one.
                 </p>
               </div>

@@ -4,7 +4,7 @@ import UniformTypeIdentifiers
 import CoreTransferable
 
 extension UTType {
-    static let pageReference = UTType(exportedAs: "com.jusnie.lunarnotes.page-reference")
+    static let pageReference = UTType(exportedAs: "com.yasuda.lunarnotes.page-reference")
 }
 
 struct PageReference: Codable, Transferable, Hashable {

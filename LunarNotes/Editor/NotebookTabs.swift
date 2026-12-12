@@ -9,7 +9,7 @@ extension Notification.Name {
 }
 
 extension UTType {
-    static let tabReference = UTType(exportedAs: "com.jusnie.lunarnotes.tab-reference")
+    static let tabReference = UTType(exportedAs: "com.yasuda.lunarnotes.tab-reference")
 }
 
 /// A tab being dragged along its bar.

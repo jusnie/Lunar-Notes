@@ -1694,7 +1694,7 @@ final class SyncTests: XCTestCase {
 
     func testANotebookIsDeclaredAPackage() throws {
         let type = try XCTUnwrap(UTType(filenameExtension: StorageRoot.packageExtension, conformingTo: .package))
-        XCTAssertEqual(type.identifier, "com.jusnie.lunarnotes.notebook")
+        XCTAssertEqual(type.identifier, "com.yasuda.lunarnotes.notebook")
         XCTAssertTrue(type.conforms(to: .package))
     }
 

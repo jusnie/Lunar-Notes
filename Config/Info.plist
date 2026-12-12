@@ -25,7 +25,7 @@
 			<string>Owner</string>
 			<key>LSItemContentTypes</key>
 			<array>
-				<string>com.jusnie.lunarnotes.notebooks</string>
+				<string>com.yasuda.lunarnotes.notebooks</string>
 			</array>
 		</dict>
 	</array>
@@ -33,7 +33,7 @@
 	<array>
 		<dict>
 			<key>CFBundleURLName</key>
-			<string>com.jusnie.LunarNotes</string>
+			<string>com.yasuda.LunarNotes</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
 				<string>lunarnotes</string>
@@ -63,7 +63,7 @@
 			<key>UTTypeDescription</key>
 			<string>LunarNotes backup</string>
 			<key>UTTypeIdentifier</key>
-			<string>com.jusnie.lunarnotes.backup</string>
+			<string>com.yasuda.lunarnotes.backup</string>
 			<key>UTTypeTagSpecification</key>
 			<dict>
 				<key>public.filename-extension</key>
@@ -82,7 +82,7 @@
 			<key>UTTypeDescription</key>
 			<string>LunarNotes notebooks</string>
 			<key>UTTypeIdentifier</key>
-			<string>com.jusnie.lunarnotes.notebooks</string>
+			<string>com.yasuda.lunarnotes.notebooks</string>
 			<key>UTTypeTagSpecification</key>
 			<dict>
 				<key>public.filename-extension</key>
@@ -100,7 +100,7 @@
 			<key>UTTypeDescription</key>
 			<string>LunarNotes notebook</string>
 			<key>UTTypeIdentifier</key>
-			<string>com.jusnie.lunarnotes.notebook</string>
+			<string>com.yasuda.lunarnotes.notebook</string>
 			<key>UTTypeTagSpecification</key>
 			<dict>
 				<key>public.filename-extension</key>
@@ -117,7 +117,7 @@
 			<key>UTTypeDescription</key>
 			<string>LunarNotes notebook</string>
 			<key>UTTypeIdentifier</key>
-			<string>com.jusnie.lunarnotes.notebook-reference</string>
+			<string>com.yasuda.lunarnotes.notebook-reference</string>
 		</dict>
 		<dict>
 			<key>UTTypeConformsTo</key>
@@ -127,7 +127,7 @@
 			<key>UTTypeDescription</key>
 			<string>LunarNotes page</string>
 			<key>UTTypeIdentifier</key>
-			<string>com.jusnie.lunarnotes.page-reference</string>
+			<string>com.yasuda.lunarnotes.page-reference</string>
 		</dict>
 		<dict>
 			<key>UTTypeConformsTo</key>
@@ -137,7 +137,7 @@
 			<key>UTTypeDescription</key>
 			<string>LunarNotes tab</string>
 			<key>UTTypeIdentifier</key>
-			<string>com.jusnie.lunarnotes.tab-reference</string>
+			<string>com.yasuda.lunarnotes.tab-reference</string>
 		</dict>
 	</array>
 	<key>UTImportedTypeDeclarations</key>

@@ -2,8 +2,8 @@
 blank_issues_enabled: true
 contact_links:
   - name: Support and common questions
-    url: https://jusnie.github.io/Lunar-Notes/support/
+    url: https://yasuda-dev.github.io/Lunar-Notes/support/
     about: Answers about getting started, your notes and iCloud, privacy and troubleshooting.
   - name: Questions and ideas
-    url: https://github.com/jusnie/Lunar-Notes/discussions
+    url: https://github.com/yasuda-dev/Lunar-Notes/discussions
     about: Ask how something works, talk an idea over, or show how you use LunarNotes.

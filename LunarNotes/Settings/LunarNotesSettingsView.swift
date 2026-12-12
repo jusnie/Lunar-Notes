@@ -56,9 +56,9 @@ struct LunarNotesSettingsView: View {
         let url: URL
     }
 
-    private let repository = URL(string: "https://github.com/jusnie/Lunar-Notes")!
-    private let author = URL(string: "https://github.com/jusnie")!
-    private let website = URL(string: "https://jusnie.github.io/Lunar-Notes")!
+    private let repository = URL(string: "https://github.com/yasuda-dev/Lunar-Notes")!
+    private let author = URL(string: "https://github.com/yasuda-dev")!
+    private let website = URL(string: "https://yasuda-dev.github.io/Lunar-Notes")!
 
     var body: some View {
         NavigationStack {
@@ -520,7 +520,7 @@ private struct Colophon: View {
                 .fixedSize(horizontal: false, vertical: true)
             Link(destination: author) {
                 HStack(spacing: Space.x1) {
-                    Text("Built by \(Text(verbatim: "Yasuda").fontWeight(.semibold).foregroundStyle(Color.accentColor))")
+                    Text("Owned and built by \(Text(verbatim: "Yasuda").fontWeight(.semibold).foregroundStyle(Color.accentColor))")
                     Image(systemName: "arrow.up.right")
                         .font(.caption.weight(.bold))
                         .foregroundStyle(Color.accentColor)

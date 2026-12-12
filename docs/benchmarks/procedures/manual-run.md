@@ -53,5 +53,5 @@ A published run is never edited. If you find a mistake later, make a new run.
 
 Either way, say which areas you ran and anything that went wrong.
 
-- Pull request: fork [LunarNotes](https://github.com/jusnie/Lunar-Notes), add the new run folder and your CSV beside it, and open a pull request. Change nothing else.
-- Discussion: if you'd rather not make a pull request, post in [LunarNotes Discussions](https://github.com/jusnie/Lunar-Notes/discussions) with the CSV attached and the details from "What to write down". It will be turned into a run for you.
+- Pull request: fork [LunarNotes](https://github.com/yasuda-dev/Lunar-Notes), add the new run folder and your CSV beside it, and open a pull request. Change nothing else.
+- Discussion: if you'd rather not make a pull request, post in [LunarNotes Discussions](https://github.com/yasuda-dev/Lunar-Notes/discussions) with the CSV attached and the details from "What to write down". It will be turned into a run for you.

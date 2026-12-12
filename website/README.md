@@ -1,6 +1,6 @@
 # LunarNotes website
 
-The site for [LunarNotes](https://github.com/jusnie/Lunar-Notes): what the app does, a note from its developer, [screenshots from its making](app/prototypes/page.tsx), the [Privacy Policy](app/privacy/page.tsx) and the [Support](app/support/page.tsx) page. It's a static Next.js export; nothing runs on a server.
+The site for [LunarNotes](https://github.com/yasuda-dev/Lunar-Notes): what the app does, a note from its developer, [screenshots from its making](app/prototypes/page.tsx), the [Privacy Policy](app/privacy/page.tsx) and the [Support](app/support/page.tsx) page. It's a static Next.js export; nothing runs on a server.
 
 ## Running it
 
@@ -23,7 +23,7 @@ npm run dev
 A pull request or push that touches `website/` runs lint, the typecheck, a build under `/Lunar-Notes` as on GitHub Pages, a link check and an accessibility pass. A push publishes the site only when they all pass. To run the last three locally:
 
 ```bash
-export BASE_PATH=/Lunar-Notes NEXT_PUBLIC_SITE_URL=https://jusnie.github.io/Lunar-Notes
+export BASE_PATH=/Lunar-Notes NEXT_PUBLIC_SITE_URL=https://yasuda-dev.github.io/Lunar-Notes
 ```
 
 ```bash
@@ -62,4 +62,4 @@ Libre Franklin sets the site's own text. Fraunces, Archivo and Bricolage Grotesq
 
 ## Publishing
 
-[.github/workflows/website.yml](../.github/workflows/website.yml) checks and builds the site and publishes it to GitHub Pages whenever `website/` changes on `main`. It needs Settings › Pages › Source set to "GitHub Actions", once. The site is then at `https://jusnie.github.io/Lunar-Notes/`. The workflow reads the address from Pages, so a custom domain needs no change here.
+[.github/workflows/website.yml](../.github/workflows/website.yml) checks and builds the site and publishes it to GitHub Pages whenever `website/` changes on `main`. It needs Settings › Pages › Source set to "GitHub Actions", once. The site is then at `https://yasuda-dev.github.io/Lunar-Notes/`. The workflow reads the address from Pages, so a custom domain needs no change here.

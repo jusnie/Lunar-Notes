@@ -5,8 +5,8 @@ import UniformTypeIdentifiers
 import os
 
 extension UTType {
-    static let lunarNotesBackup = UTType(exportedAs: "com.jusnie.lunarnotes.backup")
-    static let lunarNotesNotebooks = UTType(exportedAs: "com.jusnie.lunarnotes.notebooks")
+    static let lunarNotesBackup = UTType(exportedAs: "com.yasuda.lunarnotes.backup")
+    static let lunarNotesNotebooks = UTType(exportedAs: "com.yasuda.lunarnotes.notebooks")
     static let legacyBackup = UTType(importedAs: "com.owais.swiftscribe.backup")
 }
 

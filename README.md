@@ -4,9 +4,9 @@
 
 A free, open-source alternative to Goodnotes and Notability for iPad, with no subscriptions, no ads, no accounts and no tracking. Your notes stay on your device, with a copy in your own private iCloud storage if you turn sync on. LunarNotes runs on iPhone and Mac too.
 
-LunarNotes is a rebranding of [OwlLuna](https://github.com/owaisazmal/OwlLuna), the notes app Owais Khan built and gave away under the MIT License. The code is his; the name, the artwork and the author's name below are Yasuda's. So are the TestFlight link and the website address, which move to Yasuda's accounts when the app is first built from here.
+LunarNotes is a rebranding of [OwlLuna](https://github.com/owaisazmal/OwlLuna), the notes app Owais Khan built and gave away under the MIT License. It is owned and maintained by Yasuda, and the name, the author and the copyright in [LICENSE](LICENSE) are his. So are the TestFlight invite and the website address, once the app is first built from here.
 
-[Source on GitHub](https://github.com/jusnie/Lunar-Notes) · [Discussions](https://github.com/jusnie/Lunar-Notes/discussions)
+[Source on GitHub](https://github.com/yasuda-dev/Lunar-Notes) · [Discussions](https://github.com/yasuda-dev/Lunar-Notes/discussions)
 
 <p>
   <picture>
@@ -20,7 +20,7 @@ LunarNotes is a rebranding of [OwlLuna](https://github.com/owaisazmal/OwlLuna), 
   <tr><th align="left">Code</th><td>Open source, under the <a href="LICENSE">MIT License</a>.</td></tr>
   <tr><th align="left">Your&nbsp;notes</th><td>Private. No accounts, no analytics, no ads. Handwriting and speech are read on your device.</td></tr>
   <tr><th align="left">Made&nbsp;with</th><td>Apple frameworks only: SwiftUI, PencilKit, PDFKit, Vision and SwiftData. No third-party code.</td></tr>
-  <tr><th align="left">Author</th><td>Yasuda (<a href="https://github.com/jusnie">jusnie</a>), from the free and open-source <a href="https://github.com/owaisazmal/OwlLuna">OwlLuna</a> by Owais Khan.</td></tr>
+  <tr><th align="left">Owner</th><td>Yasuda (<a href="https://github.com/yasuda-dev">@yasuda-dev</a>), who maintains it and holds the copyright. Rebranded from the free and open-source <a href="https://github.com/owaisazmal/OwlLuna">OwlLuna</a> by Owais Khan.</td></tr>
 </table>
 
 ## Try the beta
@@ -161,7 +161,7 @@ The whole list, area by area:
 >
 > So I built the app myself, from scratch.
 
-From [a note from the developer](https://github.com/jusnie/Lunar-Notes) on the website.
+From [a note from the developer](https://github.com/yasuda-dev/Lunar-Notes) on the website.
 
 ## Privacy
 
@@ -181,10 +181,10 @@ The full [Privacy Policy](website/app/privacy/page.tsx) is in the website's sour
 
 ## Build from source
 
-[![CI](https://github.com/jusnie/Lunar-Notes/actions/workflows/ci.yml/badge.svg)](https://github.com/jusnie/Lunar-Notes/actions/workflows/ci.yml)
+[![CI](https://github.com/yasuda-dev/Lunar-Notes/actions/workflows/ci.yml/badge.svg)](https://github.com/yasuda-dev/Lunar-Notes/actions/workflows/ci.yml)
 
 ```bash
-git clone https://github.com/jusnie/Lunar-Notes.git
+git clone https://github.com/yasuda-dev/Lunar-Notes.git
 ```
 
 ```bash
@@ -197,7 +197,7 @@ To run on your iPad, copy the signing settings, which git ignores:
 cp Config/Signing.local.xcconfig.example Config/Signing.local.xcconfig
 ```
 
-Set your team ID, and a bundle ID prefix if `com.jusnie` isn't yours. The bundle IDs, App Group and iCloud container follow the prefix (`<prefix>.LunarNotes`, `group.<prefix>.LunarNotes`, `iCloud.<prefix>.LunarNotes`); set `APP_GROUP` or `ICLOUD_CONTAINER` if yours differ. Set the team there, not in Signing & Capabilities, which writes it into the project. A free developer account can't sign the iCloud capability: uncomment `APP_ENTITLEMENTS` and `MAC_APP_ENTITLEMENTS` in the same file and the app runs with sync shown as unavailable.
+Set your team ID, and a bundle ID prefix if `com.yasuda` isn't yours. The bundle IDs, App Group and iCloud container follow the prefix (`<prefix>.LunarNotes`, `group.<prefix>.LunarNotes`, `iCloud.<prefix>.LunarNotes`); set `APP_GROUP` or `ICLOUD_CONTAINER` if yours differ. Set the team there, not in Signing & Capabilities, which writes it into the project. A free developer account can't sign the iCloud capability: uncomment `APP_ENTITLEMENTS` and `MAC_APP_ENTITLEMENTS` in the same file and the app runs with sync shown as unavailable.
 
 Pick your iPad and run. Only the Apple Pencil draws at first; **⋯ › Draw With › Pencil and Finger** lets a finger draw too.
 
@@ -241,7 +241,7 @@ The site, with its Privacy Policy and Support page, is in [`website/`](website/R
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md). Bugs and feature requests go in [GitHub Issues](https://github.com/jusnie/Lunar-Notes/issues). Questions, ideas and anything else go in [GitHub Discussions](https://github.com/jusnie/Lunar-Notes/discussions). Report security problems privately, as [SECURITY.md](SECURITY.md) describes.
+See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md). Bugs and feature requests go in [GitHub Issues](https://github.com/yasuda-dev/Lunar-Notes/issues). Questions, ideas and anything else go in [GitHub Discussions](https://github.com/yasuda-dev/Lunar-Notes/discussions). Report security problems privately, as [SECURITY.md](SECURITY.md) describes.
 
 ## License
 

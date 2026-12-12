@@ -19,7 +19,7 @@ struct LunarNotesWidgetBundle: WidgetBundle {
 /// A button for Control Center, the Lock Screen or the Action button: a new note, ready to write.
 struct QuickNoteControl: ControlWidget {
     var body: some ControlWidgetConfiguration {
-        StaticControlConfiguration(kind: "com.jusnie.LunarNotes.control.quicknote") {
+        StaticControlConfiguration(kind: "com.yasuda.LunarNotes.control.quicknote") {
             ControlWidgetButton(action: QuickNoteControlIntent()) {
                 Label("Quick Note", systemImage: "square.and.pencil")
             }
@@ -31,7 +31,7 @@ struct QuickNoteControl: ControlWidget {
 
 struct TodayPageControl: ControlWidget {
     var body: some ControlWidgetConfiguration {
-        StaticControlConfiguration(kind: "com.jusnie.LunarNotes.control.today") {
+        StaticControlConfiguration(kind: "com.yasuda.LunarNotes.control.today") {
             ControlWidgetButton(action: TodayPageControlIntent()) {
                 Label("Today's Page", systemImage: "calendar")
             }

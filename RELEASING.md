@@ -21,8 +21,8 @@ for t in LunarNotes LunarNotesWidgets; do xcodebuild -project LunarNotes.xcodepr
 In [CHANGELOG.md](CHANGELOG.md), move Unreleased into a new `## [1.0.0-build.3] - YYYY-MM-DD` section and leave Unreleased empty. Update the links at the bottom:
 
 ```
-[Unreleased]: https://github.com/jusnie/Lunar-Notes/compare/v1.0.0-build.3...HEAD
-[1.0.0-build.3]: https://github.com/jusnie/Lunar-Notes/compare/v1.0.0-build.2...v1.0.0-build.3
+[Unreleased]: https://github.com/yasuda-dev/Lunar-Notes/compare/v1.0.0-build.3...HEAD
+[1.0.0-build.3]: https://github.com/yasuda-dev/Lunar-Notes/compare/v1.0.0-build.2...v1.0.0-build.3
 ```
 
 For an App Store build, add a short `## [1.0.0] - YYYY-MM-DD` section above it that names the build, linked to the `v1.0.0` tag.

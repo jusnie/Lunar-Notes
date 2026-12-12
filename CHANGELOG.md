@@ -8,7 +8,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ### Changed
 
-- The app is LunarNotes. It is a rebranding of Owais Khan’s OwlLuna: the same app, artwork and code, under a new name and a new author, Yasuda, with the license and the original author kept in the README and the LICENSE. Notebooks, backups and exports from OwlLuna open as before, because the file formats and their identifiers are unchanged. Backups OwlLuna wrote as `.owllunabackup`, and SwiftScribe's `.scribebackup` before that, are read too.
+- The app is LunarNotes. It is a rebranding of Owais Khan’s OwlLuna: the same app, artwork and code, under a new name and a new author, Yasuda, with the license kept and the original author credited in the README, the architecture notes and the changelog. LunarNotes is owned and maintained by Yasuda, and the copyright in the LICENSE is his. Notebooks, backups and exports from OwlLuna open as before, because the file formats and their identifiers are unchanged. Backups OwlLuna wrote as `.owllunabackup`, and SwiftScribe's `.scribebackup` before that, are read too.
 
 ### Added
 
@@ -350,13 +350,13 @@ The first build for TestFlight testers. No accounts, no ads and no tracking.
 
 - The app is now called LunarNotes. Notebooks and backups from before the rename still open.
 
-[Unreleased]: https://github.com/jusnie/Lunar-Notes/compare/v1.0.0-build.10...HEAD
-[1.0.0-build.10]: https://github.com/jusnie/Lunar-Notes/compare/v1.0.0-build.9...v1.0.0-build.10
-[1.0.0-build.9]: https://github.com/jusnie/Lunar-Notes/compare/v1.0.0-build.8...v1.0.0-build.9
-[1.0.0-build.8]: https://github.com/jusnie/Lunar-Notes/compare/v1.0.0-build.7...v1.0.0-build.8
-[1.0.0-build.7]: https://github.com/jusnie/Lunar-Notes/compare/v1.0.0-build.6...v1.0.0-build.7
-[1.0.0-build.6]: https://github.com/jusnie/Lunar-Notes/compare/v1.0.0-build.5...v1.0.0-build.6
-[1.0.0-build.5]: https://github.com/jusnie/Lunar-Notes/compare/v1.0.0-build.4...v1.0.0-build.5
-[1.0.0-build.4]: https://github.com/jusnie/Lunar-Notes/compare/v1.0.0-build.3...v1.0.0-build.4
-[1.0.0-build.3]: https://github.com/jusnie/Lunar-Notes/compare/v1.0.0-build.2...v1.0.0-build.3
-[1.0.0-build.2]: https://github.com/jusnie/Lunar-Notes/releases/tag/v1.0.0-build.2
+[Unreleased]: https://github.com/yasuda-dev/Lunar-Notes/compare/v1.0.0-build.10...HEAD
+[1.0.0-build.10]: https://github.com/yasuda-dev/Lunar-Notes/compare/v1.0.0-build.9...v1.0.0-build.10
+[1.0.0-build.9]: https://github.com/yasuda-dev/Lunar-Notes/compare/v1.0.0-build.8...v1.0.0-build.9
+[1.0.0-build.8]: https://github.com/yasuda-dev/Lunar-Notes/compare/v1.0.0-build.7...v1.0.0-build.8
+[1.0.0-build.7]: https://github.com/yasuda-dev/Lunar-Notes/compare/v1.0.0-build.6...v1.0.0-build.7
+[1.0.0-build.6]: https://github.com/yasuda-dev/Lunar-Notes/compare/v1.0.0-build.5...v1.0.0-build.6
+[1.0.0-build.5]: https://github.com/yasuda-dev/Lunar-Notes/compare/v1.0.0-build.4...v1.0.0-build.5
+[1.0.0-build.4]: https://github.com/yasuda-dev/Lunar-Notes/compare/v1.0.0-build.3...v1.0.0-build.4
+[1.0.0-build.3]: https://github.com/yasuda-dev/Lunar-Notes/compare/v1.0.0-build.2...v1.0.0-build.3
+[1.0.0-build.2]: https://github.com/yasuda-dev/Lunar-Notes/releases/tag/v1.0.0-build.2

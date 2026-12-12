@@ -1,12 +1,12 @@
 import type { Metadata } from 'next'
 
-const repo = 'https://github.com/jusnie/Lunar-Notes'
+const repo = 'https://github.com/yasuda-dev/Lunar-Notes'
 
 export const site = {
   name: 'LunarNotes',
   description:
     'A free, open-source alternative to Goodnotes and Notability for iPad. Handwritten notes with no subscriptions, no ads, no accounts and no tracking.',
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://jusnie.github.io/Lunar-Notes',
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://yasuda-dev.github.io/Lunar-Notes',
   repo,
   issues: `${repo}/issues`,
   newIssue: `${repo}/issues/new`,
@@ -15,11 +15,13 @@ export const site = {
   fontLicenses: `${repo}/tree/main/LunarNotes/Resources/Fonts`,
   contributing: `${repo}/blob/main/CONTRIBUTING.md`,
   security: `${repo}/blob/main/SECURITY.md`,
-  author: { name: 'Yasuda', url: 'https://github.com/jusnie' },
+  author: { name: 'Yasuda', url: 'https://github.com/yasuda-dev' },
+  /** Who owns the app and holds the copyright, as in LICENSE. */
+  owner: { name: 'Yasuda', url: 'https://github.com/yasuda-dev' },
   /** Who designed the owl of the app's icon. */
   logoDesigner: { name: 'Safiya Sulaiman', url: 'https://www.linkedin.com/in/safiya-sulaiman-53920932a/' },
-  /** The years in the footer's copyright line, as in LICENSE. */
-  since: '2024–2026',
+  /** The years in the footer's copyright line: Yasuda's, since the rebrand. As in LICENSE. */
+  since: '2026',
   /** The App Store page, once the app is published. Empty until then. */
   appStoreUrl: '',
   /** The public TestFlight beta, offered while `appStoreUrl` is empty. */
