@@ -13,8 +13,8 @@ extension UTType {
 /// your own stickers and paper, in an Apple Archive. Thumbnails are left out; they are made again when needed.
 enum LibraryBackup {
     static let fileExtension = "lunarnotesbackup"
-    /// Extensions earlier versions of the app wrote. Only the words changed, not the archive.
-    static let earlierBackupExtensions: [String] = ["owllunabackup", "scribebackup"]
+    /// Very old backups, from before the extension was called this. Only the words changed, not the archive.
+    static let earlierBackupExtensions: [String] = ["scribebackup"]
     /// Files providers can report a backup as generic data, including after it was saved by this app.
     /// Let it be selected; restore checks the archive and backup.json before adding anything to the library.
     static let importContentTypes: [UTType] = [.lunarNotesBackup, .appleArchive, .data]

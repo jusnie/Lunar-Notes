@@ -8,7 +8,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ### Changed
 
-- The app is Lunar Notes, owned and maintained by Yasuda, who holds its copyright. Notebooks, backups and exports made by earlier versions of the app open as before, because the file formats and their identifiers are unchanged. Backups with the `.owllunabackup` extension, and very old `.scribebackup` files, are still read.
+- The app is Lunar Notes, owned and maintained by Yasuda, who holds its copyright. Notebooks, backups and exports made by earlier versions of the app open as before, because the file formats and their identifiers are unchanged. Backups and notebook files keep their extensions (`.lunarnotesbackup`, `.lunarnotesnotebook`), and very old `.scribebackup` files are still read.
 
 ### Added
 

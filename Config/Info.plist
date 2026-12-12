@@ -69,7 +69,6 @@
 				<key>public.filename-extension</key>
 				<array>
 					<string>lunarnotesbackup</string>
-					<string>owllunabackup</string>
 					<string>scribebackup</string>
 				</array>
 			</dict>
