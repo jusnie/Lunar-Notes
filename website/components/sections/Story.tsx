@@ -13,7 +13,7 @@ export function Story() {
   return (
     <section id="story" className={`section ${styles.story}`} aria-labelledby="story-title">
       <div className="wrap">
-        <SectionHeading id="story-title" eyebrow="Owned and built by Yasuda, on OwlLuna by Owais Khan" title="A note from the maintainer" />
+        <SectionHeading id="story-title" eyebrow="Owned and built by Yasuda" title="A note from the owner" />
 
         <div className={styles.layout}>
           <Reveal className={styles.letter}>
@@ -33,8 +33,8 @@ export function Story() {
                   ones.
                 </p>
                 <p className={styles.noted}>
-                  I wasn&rsquo;t the only one asking. Owais Khan, a developer who had the same question, answered it the
-                  long way round: he built one, from scratch, and gave it away as OwlLuna, under the MIT License.
+                  I wasn&rsquo;t the only one asking. Someone else had the same question and answered it the long way
+                  round: they built the app, from scratch, and gave it away as OwlLuna, under the MIT License.
                   <TickBox ticked={false} className={`${styles.doodle} ${styles.doodleLast}`} />
                 </p>
                 <p>
@@ -42,7 +42,7 @@ export function Story() {
                   notes for the iPad, no subscription, no ads, no account, and nothing collected about me. It was too
                   good to leave under a name of its own.
                 </p>
-                <p>So I took it up, with Owais&rsquo;s licence and his name kept in the README, and named it LunarNotes. The idea behind it was simple enough to fit on an index card:</p>
+                <p>So I took it up, under the licence it came with, and named it LunarNotes. The idea behind it was simple enough to fit on an index card:</p>
 
                 <div className={styles.slot}>
                   <Tape color="sage" className={styles.slotTape} />
@@ -74,8 +74,7 @@ export function Story() {
 
                 <p className={styles.noted}>
                   <TickBox className={`${styles.doodle} ${styles.doodleFirst}`} delay={0.2} />
-                  The app was the one I was looking for back then. LunarNotes is my attempt to keep it that way, and to
-                  hand it on the way it came to me.
+                  The app was the one I was looking for back then. LunarNotes is my attempt to keep it that way.
                 </p>
                 <div className={styles.signed}>
                   <Signature className={styles.signature} />

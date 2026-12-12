@@ -140,25 +140,5 @@
 			<string>com.yasuda.lunarnotes.tab-reference</string>
 		</dict>
 	</array>
-	<key>UTImportedTypeDeclarations</key>
-	<array>
-		<dict>
-			<key>UTTypeConformsTo</key>
-			<array>
-				<string>public.data</string>
-			</array>
-			<key>UTTypeDescription</key>
-			<string>LunarNotes backup</string>
-			<key>UTTypeIdentifier</key>
-			<string>com.owais.swiftscribe.backup</string>
-			<key>UTTypeTagSpecification</key>
-			<dict>
-				<key>public.filename-extension</key>
-				<array>
-					<string>scribebackup</string>
-				</array>
-			</dict>
-		</dict>
-	</array>
 </dict>
 </plist>

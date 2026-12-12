@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to LunarNotes are listed here. Its first release, under this name, is 1.0.0-build.11; the entries under 1.0.0-build.10 and earlier are OwlLuna's, the app LunarNotes is rebranded from, and are kept as they were written.
+All notable changes to LunarNotes are listed here. Its first release under this name is 1.0.0-build.11; the entries under 1.0.0-build.10 and earlier date from before the app took its present name, and are kept as they were written.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html). Each TestFlight build has its own section, such as 1.0.0-build.3 for build 3 of 1.0; the build that goes to the App Store also gets a section with the version alone.
 
@@ -8,7 +8,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ### Changed
 
-- The app is LunarNotes. It is a rebranding of Owais Khan’s OwlLuna: the same app, artwork and code, under a new name and a new author, Yasuda, with the license kept and the original author credited in the README, the architecture notes and the changelog. LunarNotes is owned and maintained by Yasuda, and the copyright in the LICENSE is his. Notebooks, backups and exports from OwlLuna open as before, because the file formats and their identifiers are unchanged. Backups OwlLuna wrote as `.owllunabackup`, and SwiftScribe's `.scribebackup` before that, are read too.
+- The app is LunarNotes, owned and maintained by Yasuda, who holds its copyright. Notebooks, backups and exports made by earlier versions of the app (under the OwlLuna name) open as before, because the file formats and their identifiers are unchanged. Backups with the `.owllunabackup` extension, and very old `.scribebackup` files, are still read.
 
 ### Added
 

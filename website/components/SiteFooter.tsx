@@ -33,7 +33,7 @@ export function SiteFooter() {
           <p className="meta">The site</p>
           <ul>
             <li><Link href="/#features">Features</Link></li>
-            <li><Link href="/#story">A note from the maintainer</Link></li>
+            <li><Link href="/#story">A note from the owner</Link></li>
             <li><Link href="/prototypes/">Prototypes</Link></li>
             <li><Link href="/benchmarks/">Benchmarks</Link></li>
             <li><Link href="/privacy/">Privacy Policy</Link></li>

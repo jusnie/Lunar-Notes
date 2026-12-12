@@ -147,7 +147,7 @@ A brown owl in round glasses on a crescent moon, with a pad and a pencil. `Share
 
 `BentoSplash` (`Launch/BentoSplash.swift`) fills the window with seven flat, ink-outlined tiles on Paper, on a twelve-column grid under the status bar:
 
-- the owl on its perch with a pad and pencil, on moon yellow `#F4DE3C` (the artwork kept from Owais Khan's OwlLuna when Yasuda rebranded it as LunarNotes)
+- the owl on its perch with a pad and pencil, on moon yellow `#F4DE3C` (the owl, kept from OwlLuna, the app Lunar Notes began from)
 - a ruled note page, on Board
 - a crescent moon, on ink
 - three index cards under a STUDY stamp, on yellow

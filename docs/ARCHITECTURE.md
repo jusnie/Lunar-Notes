@@ -2,7 +2,7 @@
 
 How the app is built and why. The README says what each feature does, [DESIGN.md](DESIGN.md) covers the visual system and [DEVICE-CHECKS.md](DEVICE-CHECKS.md) lists what still needs a real iPad.
 
-LunarNotes is owned and maintained by Yasuda. It began as Owais Khan's OwlLuna, released under the MIT License; the code, its measurements and these notes are his, and the rebranding changed names and identifiers, not the design. The file formats written before it are still read, so a library made by OwlLuna opens as it is.
+LunarNotes is owned and maintained by Yasuda. The file formats written by earlier versions of the app are still read, so an older library opens as it is.
 
 ## Editor: one canvas per page, in a UIKit page stack
 

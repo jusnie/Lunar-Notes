@@ -81,7 +81,7 @@ final class BackupTests: XCTestCase {
 
     func testTheRestorePickerAcceptsBackupsReportedAsGenericFiles() throws {
         let unknown = try XCTUnwrap(UTType(filenameExtension: "unregistered-lunarnotes-backup", conformingTo: .data))
-        for type in [UTType.lunarNotesBackup, .legacyBackup, .appleArchive, .data, unknown] {
+        for type in [UTType.lunarNotesBackup, .appleArchive, .data, unknown] {
             XCTAssertTrue(LibraryBackup.importContentTypes.contains { type.conforms(to: $0) },
                           "a backup reported as \(type.identifier) must be selectable")
         }

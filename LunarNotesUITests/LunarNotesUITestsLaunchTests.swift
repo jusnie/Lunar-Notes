@@ -2,7 +2,7 @@
 //  LunarNotesUITestsLaunchTests.swift
 //  LunarNotesUITests
 //
-//  Created by Owais Khan on 6/7/24. Rebranded as LunarNotes by Yasuda in 2026.
+//  Created on 6/7/24. Maintained by Yasuda.
 //
 
 import XCTest

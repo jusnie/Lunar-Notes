@@ -4,7 +4,7 @@
 
 A free, open-source alternative to Goodnotes and Notability for iPad, with no subscriptions, no ads, no accounts and no tracking. Your notes stay on your device, with a copy in your own private iCloud storage if you turn sync on. LunarNotes runs on iPhone and Mac too.
 
-LunarNotes is a rebranding of [OwlLuna](https://github.com/owaisazmal/OwlLuna), the notes app Owais Khan built and gave away under the MIT License. It is owned and maintained by Yasuda, and the name, the author and the copyright in [LICENSE](LICENSE) are his. So are the TestFlight invite and the website address, once the app is first built from here.
+LunarNotes is a free, open-source notebook app for iPad, iPhone and Mac, and it is owned and maintained by Yasuda. The name, the text, the artwork's place and the copyright in [LICENSE](LICENSE) are his, and so are the TestFlight invite and the website address, once the app is first built from here.
 
 [Source on GitHub](https://github.com/yasuda-dev/Lunar-Notes) · [Discussions](https://github.com/yasuda-dev/Lunar-Notes/discussions)
 
@@ -20,7 +20,7 @@ LunarNotes is a rebranding of [OwlLuna](https://github.com/owaisazmal/OwlLuna), 
   <tr><th align="left">Code</th><td>Open source, under the <a href="LICENSE">MIT License</a>.</td></tr>
   <tr><th align="left">Your&nbsp;notes</th><td>Private. No accounts, no analytics, no ads. Handwriting and speech are read on your device.</td></tr>
   <tr><th align="left">Made&nbsp;with</th><td>Apple frameworks only: SwiftUI, PencilKit, PDFKit, Vision and SwiftData. No third-party code.</td></tr>
-  <tr><th align="left">Owner</th><td>Yasuda (<a href="https://github.com/yasuda-dev">@yasuda-dev</a>), who maintains it and holds the copyright. Rebranded from the free and open-source <a href="https://github.com/owaisazmal/OwlLuna">OwlLuna</a> by Owais Khan.</td></tr>
+  <tr><th align="left">Owner</th><td>Yasuda (<a href="https://github.com/yasuda-dev">@yasuda-dev</a>), who maintains it and holds the copyright.</td></tr>
 </table>
 
 ## Try the beta

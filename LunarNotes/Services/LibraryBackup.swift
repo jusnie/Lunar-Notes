@@ -7,18 +7,17 @@ import os
 extension UTType {
     static let lunarNotesBackup = UTType(exportedAs: "com.yasuda.lunarnotes.backup")
     static let lunarNotesNotebooks = UTType(exportedAs: "com.yasuda.lunarnotes.notebooks")
-    static let legacyBackup = UTType(importedAs: "com.owais.swiftscribe.backup")
 }
 
 /// The whole library as one file: every notebook package, the folders, the smart shelves, the writing history and
 /// your own stickers and paper, in an Apple Archive. Thumbnails are left out; they are made again when needed.
 enum LibraryBackup {
     static let fileExtension = "lunarnotesbackup"
-    /// Backups OwlLuna (the app LunarNotes is rebranded from) wrote. They changed only the words, not the archive.
+    /// Extensions earlier versions of the app wrote. Only the words changed, not the archive.
     static let earlierBackupExtensions: [String] = ["owllunabackup", "scribebackup"]
     /// Files providers can report a backup as generic data, including after it was saved by this app.
     /// Let it be selected; restore checks the archive and backup.json before adding anything to the library.
-    static let importContentTypes: [UTType] = [.lunarNotesBackup, .legacyBackup, .appleArchive, .data]
+    static let importContentTypes: [UTType] = [.lunarNotesBackup, .appleArchive, .data]
     static let infoFile = "backup.json"
     static let currentVersion = 1
     /// What backup.json calls a file that holds chosen notebooks and nothing else of the library.
