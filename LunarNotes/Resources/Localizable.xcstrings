@@ -1,6 +1,78 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
+    "%@ icon" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@-Symbol"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ icon"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Icono %@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Icône %@"
+          }
+        }
+      }
+    },
+    "The app uses this icon on the Home Screen, in light and in dark." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : { "state" : "translated", "value" : "Die App benutzt dieses Symbol auf dem Home-Bildschirm, hell wie dunkel." }
+        },
+        "en" : {
+          "stringUnit" : { "state" : "translated", "value" : "The app uses this icon on the Home Screen, in light and in dark." }
+        },
+        "es" : {
+          "stringUnit" : { "state" : "translated", "value" : "La app usa este icono en la pantalla de inicio, en claro y en oscuro." }
+        },
+        "fr" : {
+          "stringUnit" : { "state" : "translated", "value" : "L’app utilise cette icône sur l’écran d’accueil, en clair comme en sombre." }
+        }
+      }
+    },
+    "Mono icon" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Monogramm-Symbol"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mono icon"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Icono monograma"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Icône monogramme"
+          }
+        }
+      }
+    },
     "Lunar Notes" : {
       "localizations" : {
         "de" : {
@@ -1236,28 +1308,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@ retiré des outils"
-          }
-        }
-      }
-    },
-    "%@ sky icon" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Himmel-Symbol in %@"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Icono de cielo %@"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Icône ciel %@"
           }
         }
       }
@@ -21354,6 +21404,12 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
+            "value" : "Monogramm"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
             "value" : "Mono"
           }
         },
@@ -28701,28 +28757,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Titres des couvertures imprimées"
-          }
-        }
-      }
-    },
-    "Print icon" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Druck-Symbol"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Icono impreso"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Icône imprimé"
           }
         }
       }

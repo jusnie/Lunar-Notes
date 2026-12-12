@@ -18,24 +18,14 @@ struct LunarNotesRGBA: Sendable, Hashable {
     var cgColor: CGColor { CGColor(srgbRed: r, green: g, blue: b, alpha: a) }
 
     func with(alpha: CGFloat) -> LunarNotesRGBA { var copy = self; copy.a = alpha; return copy }
-
-    /// The colour as the grey of its luminance, for the tinted icon.
-    var grey: LunarNotesRGBA { LunarNotesRGBA(white: 0.2126 * r + 0.7152 * g + 0.0722 * b, alpha: a) }
 }
 
-enum LunarNotesTheme: String, CaseIterable, Sendable {
-    case cobalt, tomato, moss, oxblood, mustard, print
-}
-
-enum LunarNotesAppearance: String, CaseIterable, Sendable {
-    case light, dark, tinted
-}
-
-/// Every colour of the owl on its moon. Sky and glow are optional: the dark and tinted icons sit on the system's own backdrop.
+/// Every colour of the owl on its moon. Sky and glow are optional: the mark on paper has neither, and the splash sets
+/// its own ground.
 struct LunarNotesPalette: Sendable {
     var skyTop: LunarNotesRGBA?
     var skyBottom: LunarNotesRGBA?
-    /// Riso halftone dots over the sky, for the Print icon.
+    /// Riso halftone dots over a printed sky.
     var skyDots: LunarNotesRGBA?
     var glow: LunarNotesRGBA?
     var moon, moonHighlight, moonShade, star: LunarNotesRGBA
@@ -45,45 +35,8 @@ struct LunarNotesPalette: Sendable {
     var pad, padLine, padSpiral: LunarNotesRGBA
     var pencil, pencilShade, pencilWood, pencilTip, eraser, ferrule: LunarNotesRGBA
 
-    static func icon(_ theme: LunarNotesTheme, _ appearance: LunarNotesAppearance) -> LunarNotesPalette {
-        var palette = owl
-        switch theme {
-        case .cobalt: palette.sky(0x4F2DD3, 0x3E20B5, moon: 0xF4DE3C, light: 0xFBF07A, shade: 0xD9B92E, star: 0xF8E85A)
-        case .tomato: palette.sky(0xB83A2A, 0xE8793A, moon: 0xFFEFA8, light: 0xFFF8D6, shade: 0xEDCB6E, star: 0xFFF6CF)
-        case .moss: palette.sky(0x163D2E, 0x0E2A20, moon: 0xF4DE3C, light: 0xFBF07A, shade: 0xD9B92E, star: 0xF8E85A)
-        case .oxblood: palette.sky(0x5E1F30, 0x3A1020, moon: 0xF4DE3C, light: 0xFBF07A, shade: 0xD9B92E, star: 0xF8E85A)
-        case .mustard: palette.sky(0xE09A1E, 0xF2C04E, moon: 0xFFF3C4, light: 0xFFFBE6, shade: 0xEBCB7A, star: 0xFFFBE8)
-        case .print:
-            palette.sky(0xF7F4EC, 0xF7F4EC, moon: 0xFFE800, light: 0xFFF27A, shade: 0xF5B000, star: 0xFF48B0)
-            palette.skyDots = LunarNotesRGBA(hex: 0x0078BF)
-            palette.glow = nil
-        }
-        switch appearance {
-        case .light: return palette
-        case .dark:
-            palette.skyTop = nil; palette.skyBottom = nil; palette.skyDots = nil
-            return palette
-        case .tinted: return palette.tinted
-        }
-    }
-
-    /// The in-app mark on light paper: the primary icon's violet sky.
-    static var launchLight: LunarNotesPalette { icon(.cobalt, .light) }
-
-    /// The in-app mark at night: a midnight navy-violet sky.
-    static var launchDark: LunarNotesPalette {
-        var palette = icon(.cobalt, .light)
-        palette.skyTop = LunarNotesRGBA(hex: 0x1E1449)
-        palette.skyBottom = LunarNotesRGBA(hex: 0x140D33)
-        return palette
-    }
-
-    private mutating func sky(_ top: UInt32, _ bottom: UInt32, moon: UInt32, light: UInt32, shade: UInt32, star: UInt32) {
-        skyTop = LunarNotesRGBA(hex: top); skyBottom = LunarNotesRGBA(hex: bottom)
-        self.moon = LunarNotesRGBA(hex: moon); moonHighlight = LunarNotesRGBA(hex: light); moonShade = LunarNotesRGBA(hex: shade)
-        self.star = LunarNotesRGBA(hex: star)
-        glow = LunarNotesRGBA(hex: light)
-    }
+    /// The owl by day, on paper.
+    static var launchLight: LunarNotesPalette { var palette = owl; palette.skyTop = nil; palette.skyBottom = nil; return palette }
 
     private static let owl = LunarNotesPalette(
         skyTop: nil, skyBottom: nil, skyDots: nil, glow: nil,
@@ -98,21 +51,6 @@ struct LunarNotesPalette: Sendable {
         pencil: LunarNotesRGBA(hex: 0xF2A531), pencilShade: LunarNotesRGBA(hex: 0xD4821C), pencilWood: LunarNotesRGBA(hex: 0xE8C08A),
         pencilTip: LunarNotesRGBA(hex: 0x4A4A4A), eraser: LunarNotesRGBA(hex: 0xF2A4B2), ferrule: LunarNotesRGBA(hex: 0xC9CCD2))
 
-    /// Greys by luminance, except that the moon drops to mid-grey and the stars, pad, belly and face lift, so the owl's silhouette stays clear.
-    private var tinted: LunarNotesPalette {
-        var p = self
-        p.skyTop = nil; p.skyBottom = nil; p.skyDots = nil; p.glow = nil
-        p.moon = LunarNotesRGBA(white: 0.72); p.moonHighlight = LunarNotesRGBA(white: 0.80); p.moonShade = LunarNotesRGBA(white: 0.60)
-        p.star = LunarNotesRGBA(white: 0.92)
-        p.body = body.grey; p.bodyDark = bodyDark.grey; p.face = LunarNotesRGBA(white: 0.82); p.belly = LunarNotesRGBA(white: 0.88)
-        p.bellyLine = bellyLine.grey
-        p.glassesRim = glassesRim.grey; p.irisRing = irisRing.grey; p.iris = iris.grey; p.pupil = pupil.grey; p.highlight = highlight.grey
-        p.beak = beak.grey; p.beakLight = beakLight.grey; p.feet = feet.grey; p.feetLine = feetLine.grey
-        p.pad = LunarNotesRGBA(white: 0.95); p.padLine = padLine.grey; p.padSpiral = padSpiral.grey
-        p.pencil = pencil.grey; p.pencilShade = pencilShade.grey; p.pencilWood = pencilWood.grey; p.pencilTip = pencilTip.grey
-        p.eraser = eraser.grey; p.ferrule = ferrule.grey
-        return p
-    }
 }
 
 /// The layers of the icon, in draw order.

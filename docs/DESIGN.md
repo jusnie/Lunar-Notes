@@ -136,12 +136,23 @@ At night the cover boards dim about 10% and labels stay light; paper and ink nev
 
 ## App icon
 
-A brown owl in round glasses on a crescent moon, with a pad and a pencil. `Shared/LunarNotesArt.swift` draws it without UIKit or AppKit, as layers in draw order (`LunarNotesLayer`), so the icons, the Settings previews and the About mark share one source.
+Yasuda's LN monogram: one continuous rounded ribbon, an L and an N, black on white. The drawing is the icon — it is
+not redrawn, restretched or re-spaced anywhere in the app or the tooling.
 
-- Six skies in Settings › App Icon: Cobalt (the primary, violet `#4F2DD3` to `#3E20B5`), Tomato, Moss, Oxblood, Mustard and Print. The alternates are in `ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES`, checked by `AppIconTests`. The picker uses `IconPreview-*` tiles.
-- Light has the sky and a glow kept 80 px inside the edge, and no alpha. Dark is the same art on transparent. Tinted is greyscale with the moon dropped to mid-grey, so the owl stands off it.
-- To redraw: `swiftc -O Scripts/AppIcon/*.swift Shared/LunarNotesArt.swift -o .build/make-icon && .build/make-icon LunarNotes/Assets.xcassets docs`. It rewrites every icon set, the previews and `docs/icon-sheet.png`. The output is deterministic and committed.
-- `LunarNotesMark` (`Design/LunarNotesMark.swift`) is the icon as a SwiftUI tile for Settings › About, built from `LunarNotesArt.parts` (`LunarNotesMarkGroups`). Violet by day, midnight navy-violet (`#1E1449` to `#140D33`) at night.
+- The artwork is `Scripts/AppIcon/monogram.png`, the drawing at 2048 square. The app carries it as the `Monogram`
+  asset, a stencil so the mark can take any ink colour.
+- One icon, declared as the primary in `AppIcon.appiconset`: nothing to switch to, so no `CFBundleAlternateIcons`
+  and no `ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES`. Settings › App Icon shows the one tile and says so.
+- Light is the drawing as drawn, black on white, opaque, the mark where the drawing puts it (about 63% of the square
+  across, its top edge 30% down). Dark is the same silhouette, white on `#0B0B0C`. Tinted is the same silhouette at
+  0.20 ink on a 0.94 ground, which is what the system paints with the user's tint. Only the two colours change between
+  the three: no edge moves.
+- To rebuild the icon set, the previews and `docs/icon-sheet.png`:
+  `python3 Scripts/AppIcon/make_icon.py LunarNotes/Assets.xcassets docs`. It needs Pillow, and the output is
+  deterministic and committed.
+- `LunarNotesMark` (`Design/LunarNotesMark.swift`) is the icon as a SwiftUI tile for Settings › About: the `Monogram`
+  stencil over the appearance's ground, cornered at 22.37% like the Home Screen cuts it. It is the same artwork as the
+  icon, so the two can't drift apart.
 
 ## Launch
 

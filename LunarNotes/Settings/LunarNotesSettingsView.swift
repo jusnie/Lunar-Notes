@@ -69,9 +69,7 @@ struct LunarNotesSettingsView: View {
                 if !Device.isMac { fingerSection }
                 penTraySection
                 paperSection
-                if UIApplication.shared.supportsAlternateIcons {
-                    SettingsSection("App Icon") { AppIconPicker().settingsRow() }
-                }
+                SettingsSection("App Icon") { AppIconPicker().settingsRow() }
                 recordingsSection
                 journalSection
                 historySection

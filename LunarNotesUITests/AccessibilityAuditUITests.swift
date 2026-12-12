@@ -235,7 +235,7 @@ final class AccessibilityAuditUITests: XCTestCase {
         XCTAssertTrue(app.navigationBars["Settings"].waitForExistence(timeout: 10))
         sleep(1)
         try checkSheet("settings", scrolling: app.scrollViews.firstMatch,
-                       formText: ["Cobalt", "Tomato", "Moss", "Oxblood", "Mustard", "Print",
+                       formText: ["Mono", "The app uses this icon on the Home Screen",
                                   "Stop Using Daily Journal", "About", "Sync with iCloud", "iCloud isn't available", "Sync Now",
                                   "Back Up Library", "Restore from a Backup", "Straighten Shapes", "Print Today's Events",
                                   "Find Notebooks in Spotlight", "Notebooks can be found", "Touch and hold a notebook", "A backup is one file",

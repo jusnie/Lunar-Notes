@@ -543,7 +543,7 @@
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 57A1DE70000000000000000F /* Signing.xcconfig */;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = "AppIcon-Tomato AppIcon-Moss AppIcon-Oxblood AppIcon-Mustard AppIcon-Print";
+				
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = "$(APP_ENTITLEMENTS)";
@@ -589,7 +589,7 @@
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 57A1DE70000000000000000F /* Signing.xcconfig */;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = "AppIcon-Tomato AppIcon-Moss AppIcon-Oxblood AppIcon-Mustard AppIcon-Print";
+				
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = "$(APP_ENTITLEMENTS)";

@@ -78,15 +78,14 @@ final class LaunchOverlayTests: XCTestCase {
         XCTAssertFalse(WindowMemory.reopens(in: scene, fallback: notebook.uuidString), "back in the library: what is kept here wins over an older note")
     }
 
-    func testEveryGroupHasPartsInBothLaunchPalettes() {
-        for (name, groups) in [("light", LunarNotesMarkGroups.launchLight), ("dark", .launchDark)] {
-            XCTAssertNotNil(groups.skyTop, "\(name) tile")
-            XCTAssertNotNil(groups.glow, "\(name) halo")
-            for group in LunarNotesMarkGroups.Group.allCases {
-                XCTAssertFalse(groups.parts(group).isEmpty, "\(name) \(group)")
-            }
+    func testTheOwlIsDrawnOnPaper() {
+        let palette = LunarNotesPalette.launchLight
+        XCTAssertNil(palette.skyTop, "the splash lays its own paper; the owl brings no sky")
+        XCTAssertNil(palette.skyBottom, "the owl sits on one colour, not a gradient")
+        let parts = LunarNotesArt.parts(palette, includesSky: false)
+        for layer in LunarNotesLayer.allCases where layer != .sky {
+            XCTAssertFalse(parts.filter { $0.layer == layer }.isEmpty, "\(layer.rawValue)")
         }
-        XCTAssertNotEqual(LunarNotesMarkGroups.launchLight.skyTop, LunarNotesMarkGroups.launchDark.skyTop)
     }
 }
 
