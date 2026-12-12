@@ -25,7 +25,7 @@ struct QuickNoteControl: ControlWidget {
             }
         }
         .displayName("Quick Note")
-        .description("Starts a new note in LunarNotes, ready to write.")
+        .description("Starts a new note in Lunar Notes, ready to write.")
     }
 }
 
@@ -101,7 +101,7 @@ struct TodayPageWidget: Widget {
 
 struct QuickNoteWidget: Widget {
     var body: some WidgetConfiguration {
-        snapshotWidget(kind: "QuickNote", name: "Quick Note", description: "Starts a new note in LunarNotes, ready to write.",
+        snapshotWidget(kind: "QuickNote", name: "Quick Note", description: "Starts a new note in Lunar Notes, ready to write.",
                        families: [.systemSmall, .accessoryCircular, .accessoryInline]) { _ in QuickNoteView() }
     }
 }

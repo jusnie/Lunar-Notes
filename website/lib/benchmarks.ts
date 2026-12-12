@@ -167,7 +167,7 @@ export function setupLine(area: Area, lead: BenchResult, kind: Run['kind']): str
 
 export function appLine(run: Run): string {
   const { version, build, configuration } = run.app
-  const app = version && build ? `LunarNotes ${version} (${build})` : version ? `LunarNotes ${version}` : 'LunarNotes'
+  const app = version && build ? `Lunar Notes ${version} (${build})` : version ? `Lunar Notes ${version}` : 'Lunar Notes'
   return run.kind === 'automated' && configuration ? `${app}, ${configuration} build` : app
 }
 

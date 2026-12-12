@@ -9,7 +9,7 @@ enum StickerCutout {
 
         var errorDescription: String? {
             switch self {
-            case .noSubject: String(localized: "LunarNotes couldn't find a clear subject in this photo.")
+            case .noSubject: String(localized: "Lunar Notes couldn't find a clear subject in this photo.")
             case .unreadable: String(localized: "This photo couldn't be read.")
             }
         }

@@ -15,7 +15,7 @@ Procedure: [procedures/pencil-latency.md](../../procedures/pencil-latency.md)
 
 ### Time to start writing
 
-How long from opening LunarNotes to the first stroke?
+How long from opening Lunar Notes to the first stroke?
 
 Conditions for every row: configuration: Debug
 

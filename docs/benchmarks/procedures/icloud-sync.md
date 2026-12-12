@@ -6,11 +6,11 @@ Use a test Apple Account. These steps make, change and delete notebooks in iClou
 
 ## You need
 
-- iPads A and B on the same LunarNotes build, signed in to the test account, iCloud Drive on, automatic date and time.
+- iPads A and B on the same Lunar Notes build, signed in to the test account, iCloud Drive on, automatic date and time.
 - A phone or camera that films both screens and a clock in one shot. A clock with tenths of a second on a laptop works. Film at 30 fps or more.
 - Write down the network for each iPad: same or different Wi-Fi, or cellular. Use one setup for the whole run; to compare another, make a second run. Run a speed test (download, upload, ping) before you start.
 
-Sync starts by itself. A notebook is sent a few seconds after you stop writing, changes made offline go up when the network is back, and the other iPad brings them in as soon as iCloud tells it files changed. It also syncs when LunarNotes comes to the front. So keep LunarNotes open and in front on both iPads, and don't tap Sync Now while timing.
+Sync starts by itself. A notebook is sent a few seconds after you stop writing, changes made offline go up when the network is back, and the other iPad brings them in as soon as iCloud tells it files changed. It also syncs when Lunar Notes comes to the front. So keep Lunar Notes open and in front on both iPads, and don't tap Sync Now while timing.
 
 ## Set up
 

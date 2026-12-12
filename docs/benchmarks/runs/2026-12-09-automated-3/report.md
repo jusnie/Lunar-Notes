@@ -1,7 +1,7 @@
 # Benchmark run 2026-12-09-automated-3
 
 - Date: 2026-12-09
-- LunarNotes version: 1.0
+- Lunar Notes version: 1.0
 - Build: 10
 - Commit: 33a35c9 (with uncommitted changes)
 - Configuration: Debug
@@ -19,7 +19,7 @@ Procedure: [procedures/pencil-latency.md](../../procedures/pencil-latency.md)
 
 ### Time to start writing
 
-How long from opening LunarNotes to the first stroke?
+How long from opening Lunar Notes to the first stroke?
 
 Not run this time.
 

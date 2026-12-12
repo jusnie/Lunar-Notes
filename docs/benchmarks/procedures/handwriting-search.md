@@ -1,10 +1,10 @@
 # Handwriting recognition and search
 
-Can you find a handwritten phrase later? This measures how long a new page takes to become searchable, how much of its handwriting is read, and whether a search for its words lists it. Every result is split by style (print, cursive) and language (English, German, French and Spanish, the languages LunarNotes is in).
+Can you find a handwritten phrase later? This measures how long a new page takes to become searchable, how much of its handwriting is read, and whether a search for its words lists it. Every result is split by style (print, cursive) and language (English, German, French and Spanish, the languages Lunar Notes is in).
 
 ## What is timed and scored
 
-LunarNotes reads a notebook's handwriting when the notebook is closed: the save finishes, the library indexes the notebook, and Vision reads each page whose ink changed. `HandwritingSearchBench` takes the same path: `LibraryStore.indexHandwriting`, `HandwritingIndexer`, then the library search (`PageSearch.notebookIDs`, then `PageSearch.hits`). When no notebook on the shelf has the words exactly, the search looks again for whole words a letter or two off (one at 5 letters or more, two at 8 or more), as handwriting is often misread. Runs before 2026-12-08 searched for exact words only.
+Lunar Notes reads a notebook's handwriting when the notebook is closed: the save finishes, the library indexes the notebook, and Vision reads each page whose ink changed. `HandwritingSearchBench` takes the same path: `LibraryStore.indexHandwriting`, `HandwritingIndexer`, then the library search (`PageSearch.notebookIDs`, then `PageSearch.hits`). When no notebook on the shelf has the words exactly, the search looks again for whole words a letter or two off (one at 5 letters or more, two at 8 or more), as handwriting is often misread. Runs before 2026-12-08 searched for exact words only.
 
 - `searchable-time-<style>-<language>` starts when the new page's save is written and stops when a library search for one of the page's words returns it. The library's 250 ms pause after typing isn't included. A page over 30 s counts in `stalls over 30 s`. One with no text after 240 s fails `searchable-pages-…`, as does one none of its words find.
 - `word-accuracy-…` is the share of transcript words read exactly, in order, per page. Both texts are lower-cased and anything not a letter or digit becomes a space. Accents are kept. Words are matched along the cheapest word-by-word alignment.
@@ -29,7 +29,7 @@ python3 Scripts/benchmarks/run.py <destination> --only handwriting-search
 ```
 
 ```bash
-TEST_RUNNER_LUNARNOTES_BENCH=1 xcodebuild test -project LunarNotes.xcodeproj -scheme LunarNotes -destination '<destination>' -parallel-testing-enabled NO -only-testing:LunarNotesTests/HandwritingSearchBench
+TEST_RUNNER_LUNARNOTES_BENCH=1 xcodebuild test -project LunarNotes.xcodeproj -scheme Lunar Notes -destination '<destination>' -parallel-testing-enabled NO -only-testing:LunarNotesTests/HandwritingSearchBench
 ```
 
 ## By hand: real handwriting
@@ -40,10 +40,10 @@ TEST_RUNNER_LUNARNOTES_BENCH=1 xcodebuild test -project LunarNotes.xcodeproj -sc
 4. Settings › Backup › Back Up Library…, and save the file to a Mac. Extract it with `aa extract -i <file>.lunarnotesbackup -d ~/hw-real`, then:
 
 ```bash
-TEST_RUNNER_LUNARNOTES_BENCH=1 TEST_RUNNER_LUNARNOTES_BENCH_REAL_LIBRARY=$HOME/hw-real xcodebuild test -project LunarNotes.xcodeproj -scheme LunarNotes -destination '<destination>' -parallel-testing-enabled NO -only-testing:LunarNotesTests/HandwritingSearchBench/testRealHandwritingLibrary
+TEST_RUNNER_LUNARNOTES_BENCH=1 TEST_RUNNER_LUNARNOTES_BENCH_REAL_LIBRARY=$HOME/hw-real xcodebuild test -project LunarNotes.xcodeproj -scheme Lunar Notes -destination '<destination>' -parallel-testing-enabled NO -only-testing:LunarNotesTests/HandwritingSearchBench/testRealHandwritingLibrary
 ```
 
-It scores the text LunarNotes read when the notebook was closed, reading again only a page that has none, and runs every search in the table. Its results have `-real-` in the id and `handwriting=real`; hand the log in with your CSV. Put the stopwatch times in the CSV from [manual-run.md](manual-run.md) as `timing` rows in ms with the id `searchable-time-hand-<style>-<language>`, such as `searchable-time-hand-cursive-de`, and `handwriting=real` in `conditions`. Don't share handwriting you wouldn't want in a public repository.
+It scores the text Lunar Notes read when the notebook was closed, reading again only a page that has none, and runs every search in the table. Its results have `-real-` in the id and `handwriting=real`; hand the log in with your CSV. Put the stopwatch times in the CSV from [manual-run.md](manual-run.md) as `timing` rows in ms with the id `searchable-time-hand-<style>-<language>`, such as `searchable-time-hand-cursive-de`, and `handwriting=real` in `conditions`. Don't share handwriting you wouldn't want in a public repository.
 
 | Page | Write | Search for |
 | --- | --- | --- |
@@ -64,7 +64,7 @@ It scores the text LunarNotes read when the notebook was closed, reading again o
 
 - Synthetic handwriting shows how recognition reads these faces, not how it reads a person. Label it so, and set real runs beside it.
 - Times depend on the hardware Vision runs on and on what else is running.
-- LunarNotes doesn't tell Vision the language. Vision picks one, and now and then reads a line in the wrong script.
+- Lunar Notes doesn't tell Vision the language. Vision picks one, and now and then reads a line in the wrong script.
 - The synthetic pen is 2.6 pt wide. A heavier line read noticeably worse in cursive, so a writer's pen width matters.
 - A page can only be found from the library once its notebook is closed. Find in Notebook reads open pages on its own and isn't timed here.
 - Search ignores accents but word accuracy doesn't, so a search can find a word scored as wrong.

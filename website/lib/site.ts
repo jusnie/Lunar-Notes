@@ -3,7 +3,7 @@ import type { Metadata } from 'next'
 const repo = 'https://github.com/yasuda-dev/Lunar-Notes'
 
 export const site = {
-  name: 'LunarNotes',
+  name: 'Lunar Notes',
   description:
     'A free, open-source alternative to Goodnotes and Notability for iPad. Handwritten notes with no subscriptions, no ads, no accounts and no tracking.',
   url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://yasuda-dev.github.io/Lunar-Notes',
@@ -45,7 +45,7 @@ export const openGraph = {
       width: 1200,
       height: 630,
       type: 'image/png',
-      alt: 'LunarNotes: an owl writing on a notepad beside the words Handwritten notes for iPad. Free, for good.',
+      alt: 'Lunar Notes: an owl writing on a notepad beside the words Handwritten notes for iPad. Free, for good.',
     },
   ],
 } satisfies Metadata['openGraph']

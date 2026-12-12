@@ -12,7 +12,7 @@ How long from the Pencil tip touching the glass to ink on the screen. Record the
 
 1. Charge the iPad above 50% and turn Low Power Mode off. On ProMotion iPads, turn off Settings › Accessibility › Motion › Limit Frame Rate.
 2. Close other apps. Set brightness to about 75% so the ink stands out.
-3. In LunarNotes pick the Pen, black, at its default width. Turn Handwriting to Text off and don't record audio.
+3. In Lunar Notes pick the Pen, black, at its default width. Turn Handwriting to Text off and don't record audio.
 4. Make the three pages:
    - Blank: a new notebook on the default paper.
    - Dense: write a full page, about 150 strokes. ⋯ › Select Ink Across Pages, drag corner to corner, tap the ink, Duplicate, drag the copy over and tap Done. Repeat to about 600 strokes, then ⋯ › Page › Duplicate Page to 30 pages. Measure on page 15, writing in a gap between lines.

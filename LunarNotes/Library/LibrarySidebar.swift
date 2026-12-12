@@ -115,7 +115,7 @@ struct LibrarySidebar: View {
         .scrollContentBackground(.hidden)
         .background(Color.surface)
         .tint(Color.sidebarTint)
-        .navigationTitle("LunarNotes")
+        .navigationTitle("Lunar Notes")
         // With a board button of its own, the system's is taken out here as well as over the shelves: iPadOS 27 keeps it otherwise.
         .toolbar(removing: hideSidebar == nil ? nil : .sidebarToggle)
         .modifier(SidebarHeader {
@@ -407,7 +407,7 @@ private struct SidebarHeader<Buttons: View>: ViewModifier {
                     HStack(spacing: Space.x2) {
                         // On a Mac the traffic lights are here.
                         if !Device.isMac {
-                            Text("LunarNotes")
+                            Text("Lunar Notes")
                                 .font(.headline)
                                 .foregroundStyle(Color.ink)
                                 .lineLimit(1)

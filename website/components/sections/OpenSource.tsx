@@ -16,7 +16,7 @@ export function OpenSource() {
         <div className={styles.intro}>
           <SectionHeading id="open-source-title" eyebrow="Open source" title="Read the code, or help write it.">
             <p>
-              LunarNotes is released under the MIT License, and the whole project is on GitHub. Clone it, build it
+              Lunar Notes is released under the MIT License, and the whole project is on GitHub. Clone it, build it
               yourself, and see what it does with your notes.
             </p>
           </SectionHeading>
@@ -35,7 +35,7 @@ export function OpenSource() {
 
         <Reveal className={styles.shelf} tilt={5} rise={40}>
           <div className={styles.cover} aria-hidden="true">
-            <ClothCover title="LunarNotes" meta="MIT License" color="mustard" ribbon />
+            <ClothCover title="Lunar Notes" meta="MIT License" color="mustard" ribbon />
           </div>
         </Reveal>
 

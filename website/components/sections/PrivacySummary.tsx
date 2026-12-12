@@ -10,7 +10,7 @@ export function PrivacySummary() {
     <section id="privacy" className="section" aria-labelledby="privacy-summary-title">
       <div className={`wrap ${styles.grid}`}>
         <div className={styles.words}>
-          <SectionHeading eyebrow="Privacy" title="What LunarNotes knows about you: nothing." id="privacy-summary-title">
+          <SectionHeading eyebrow="Privacy" title="What Lunar Notes knows about you: nothing." id="privacy-summary-title">
             <p>
               There is no account to make and no server of mine behind the app. Your notebooks are files on your device,
               and iCloud sync, which asks before it starts, keeps a copy in your own iCloud.

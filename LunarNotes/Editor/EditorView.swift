@@ -908,7 +908,7 @@ fileprivate struct EditorContent: View {
             exportRow("Text…", "doc.plaintext", spoken: "Notebook as Text…") {
                 export = ExportJob(document: document, format: .text, choosing: true, current: here)
             }
-            exportRow("LunarNotes Notebook…", "book.closed", spoken: "Notebook as a LunarNotes File…") {
+            exportRow("Lunar Notes Notebook…", "book.closed", spoken: "Notebook as a Lunar Notes File…") {
                 let id = document.id, store = store
                 export = ExportJob(notebooks: 1) { try await store.makeNotebookFile(of: [id], progress: $0) }
             }

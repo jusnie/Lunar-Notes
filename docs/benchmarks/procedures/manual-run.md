@@ -7,7 +7,7 @@ How to write down a run measured by hand and send it in. It applies to [Pencil l
 For every run:
 
 - The date.
-- LunarNotes's version and build, and whether it is Release (TestFlight or App Store) or Debug (run from Xcode). The app shows only the version, in Settings › About. The TestFlight app shows the build in brackets after it. For a build from Xcode, write down the commit (`git rev-parse --short HEAD`).
+- Lunar Notes's version and build, and whether it is Release (TestFlight or App Store) or Debug (run from Xcode). The app shows only the version, in Settings › About. The TestFlight app shows the build in brackets after it. For a build from Xcode, write down the commit (`git rev-parse --short HEAD`).
 - The iPad model (Settings › General › About › Model Name) and iPadOS version.
 - The Pencil model, and the display's refresh rate.
 - How you measured: camera and frame rate, clock, tools.
@@ -53,5 +53,5 @@ A published run is never edited. If you find a mistake later, make a new run.
 
 Either way, say which areas you ran and anything that went wrong.
 
-- Pull request: fork [LunarNotes](https://github.com/yasuda-dev/Lunar-Notes), add the new run folder and your CSV beside it, and open a pull request. Change nothing else.
-- Discussion: if you'd rather not make a pull request, post in [LunarNotes Discussions](https://github.com/yasuda-dev/Lunar-Notes/discussions) with the CSV attached and the details from "What to write down". It will be turned into a run for you.
+- Pull request: fork [Lunar Notes](https://github.com/yasuda-dev/Lunar-Notes), add the new run folder and your CSV beside it, and open a pull request. Change nothing else.
+- Discussion: if you'd rather not make a pull request, post in [Lunar Notes Discussions](https://github.com/yasuda-dev/Lunar-Notes/discussions) with the CSV attached and the details from "What to write down". It will be turned into a run for you.

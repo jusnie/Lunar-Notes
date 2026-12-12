@@ -79,7 +79,7 @@ export function BentoHero() {
   }, [])
 
   return (
-    <section className={styles.stage} ref={stage} aria-label="LunarNotes" data-ready={ready === 'no' ? undefined : ''}>
+    <section className={styles.stage} ref={stage} aria-label="Lunar Notes" data-ready={ready === 'no' ? undefined : ''}>
       <noscript>
         <style>{`[data-tile],[data-tile] [style]{transform:none!important;opacity:1!important;stroke-dasharray:none!important;clip-path:none!important}`}</style>
       </noscript>
@@ -161,7 +161,7 @@ function Pitch() {
       <div className={styles.pitchWords}>
         <h1 className={`display ${styles.pitchTitle}`}>Handwritten notes for iPad. Free, for good.</h1>
         <p className={styles.pitchLede}>
-          No subscription, no ads, no account and no tracking. LunarNotes is open source, and your notes stay on your
+          No subscription, no ads, no account and no tracking. Lunar Notes is open source, and your notes stay on your
           iPad, and in your own iCloud if you turn sync on.
         </p>
       </div>

@@ -34,15 +34,15 @@ export function Story() {
                 </p>
                 <p className={styles.noted}>
                   I wasn&rsquo;t the only one asking. Someone else had the same question and answered it the long way
-                  round: they built the app, from scratch, and gave it away as OwlLuna, under the MIT License.
+                  round: they built the app, from scratch, and gave it away, under the MIT License.
                   <TickBox ticked={false} className={`${styles.doodle} ${styles.doodleLast}`} />
                 </p>
                 <p>
-                  I came across OwlLuna while looking for exactly that app, and found one already made: handwritten
+                  I came across it while looking for exactly that app, and found one already made: handwritten
                   notes for the iPad, no subscription, no ads, no account, and nothing collected about me. It was too
                   good to leave under a name of its own.
                 </p>
-                <p>So I took it up, under the licence it came with, and named it LunarNotes. The idea behind it was simple enough to fit on an index card:</p>
+                <p>So I took it up, under the licence it came with, and named it Lunar Notes. The idea behind it was simple enough to fit on an index card:</p>
 
                 <div className={styles.slot}>
                   <Tape color="sage" className={styles.slotTape} />
@@ -74,7 +74,7 @@ export function Story() {
 
                 <p className={styles.noted}>
                   <TickBox className={`${styles.doodle} ${styles.doodleFirst}`} delay={0.2} />
-                  The app was the one I was looking for back then. LunarNotes is my attempt to keep it that way.
+                  The app was the one I was looking for back then. Lunar Notes is my attempt to keep it that way.
                 </p>
                 <div className={styles.signed}>
                   <Signature className={styles.signature} />
@@ -90,7 +90,7 @@ export function Story() {
                   <LedgerRow label="iPad">Bought.</LedgerRow>
                   <LedgerRow label="Apple Pencil">Bought. Charged, too.</LedgerRow>
                   <LedgerRow label="A notes app">A subscription. Or a one-time fee, if you were lucky.</LedgerRow>
-                  <LedgerRow label="LunarNotes">Nothing.</LedgerRow>
+                  <LedgerRow label="Lunar Notes">Nothing.</LedgerRow>
                 </Ledger>
               </Stamped>
             </div>

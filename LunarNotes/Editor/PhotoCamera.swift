@@ -60,9 +60,9 @@ struct PhotoCamera: View {
         ZStack {
             switch feed.state {
             case .denied:
-                blocked("LunarNotes can't use the camera", Device.isMac
-                        ? "Allow LunarNotes to use the camera in System Settings › Privacy & Security › Camera to take photos for your pages."
-                        : "Turn on Camera for LunarNotes in Settings to take photos for your pages.", settings: true)
+                blocked("Lunar Notes can't use the camera", Device.isMac
+                        ? "Allow Lunar Notes to use the camera in System Settings › Privacy & Security › Camera to take photos for your pages."
+                        : "Turn on Camera for Lunar Notes in Settings to take photos for your pages.", settings: true)
             case .failed:
                 blocked("The camera couldn't start", "Close the camera and try again.", settings: false)
             case .starting, .running, .paused:

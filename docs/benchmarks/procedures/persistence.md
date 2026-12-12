@@ -50,7 +50,7 @@ python3 Scripts/benchmarks/run.py <destination> --only persistence
 Or with xcodebuild:
 
 ```bash
-TEST_RUNNER_LUNARNOTES_BENCH=1 NSUnbufferedIO=YES xcodebuild test -project LunarNotes.xcodeproj -scheme LunarNotes -destination '<destination>' -parallel-testing-enabled NO -only-testing:LunarNotesTests/PersistenceBench -only-testing:LunarNotesUITests/SaveReopenBench -only-testing:LunarNotesUITests/SaveInterruptionBench -only-testing:LunarNotesUITests/SaveInterruptionLateBench
+TEST_RUNNER_LUNARNOTES_BENCH=1 NSUnbufferedIO=YES xcodebuild test -project LunarNotes.xcodeproj -scheme Lunar Notes -destination '<destination>' -parallel-testing-enabled NO -only-testing:LunarNotesTests/PersistenceBench -only-testing:LunarNotesUITests/SaveReopenBench -only-testing:LunarNotesUITests/SaveInterruptionBench -only-testing:LunarNotesUITests/SaveInterruptionLateBench
 ```
 
 Nothing needs doing by hand. Screenshots are in the result bundle; `TEST_RUNNER_LUNARNOTES_BENCH_SHOTS=<folder>` also writes them to a folder the test runner can reach.

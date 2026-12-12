@@ -100,7 +100,7 @@ struct NotebookQuery: EntityStringQuery {
         records.filter { !$0.isLocked && (string.map($0.title.localizedCaseInsensitiveContains) ?? true) }
     }
 
-    /// The names Siri learns for "Open ‹notebook› in LunarNotes".
+    /// The names Siri learns for "Open ‹notebook› in Lunar Notes".
     @MainActor
     static func suggested(_ library: LibraryStore) -> [NotebookEntity] {
         offered(recent(library)).prefix(24).map(NotebookEntity.init)
@@ -128,7 +128,7 @@ struct NotebookQuery: EntityStringQuery {
     }
 }
 
-/// Tells Siri the names "Open ‹notebook› in LunarNotes" can take: once the library is ready, then after a run of index
+/// Tells Siri the names "Open ‹notebook› in Lunar Notes" can take: once the library is ready, then after a run of index
 /// saves that changes them. UI-test libraries never reach Siri.
 @MainActor
 final class ShortcutParameters {

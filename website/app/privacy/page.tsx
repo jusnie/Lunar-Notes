@@ -11,7 +11,7 @@ import styles from './privacy.module.css'
 export const metadata: Metadata = {
   title: 'Privacy Policy',
   description:
-    'LunarNotes collects nothing. What the app keeps on your device, what iCloud sync copies to your own iCloud storage, what each permission is for, and how to remove it all.',
+    'Lunar Notes collects nothing. What the app keeps on your device, what iCloud sync copies to your own iCloud storage, what each permission is for, and how to remove it all.',
 }
 
 const apple = {
@@ -69,9 +69,9 @@ function Out({ href, children }: { href: string; children: ReactNode }) {
 export default function PrivacyPolicy() {
   return (
     <div className={`wrap ${styles.page}`}>
-      <SectionHeading as="h1" eyebrow={`Privacy Policy · Last updated ${formatDate(site.policyUpdated)}`} title="LunarNotes collects nothing.">
+      <SectionHeading as="h1" eyebrow={`Privacy Policy · Last updated ${formatDate(site.policyUpdated)}`} title="Lunar Notes collects nothing.">
         <p>
-          LunarNotes is a notebook. It has no accounts, no analytics, no ads and no server of mine behind it, so it never
+          Lunar Notes is a notebook. It has no accounts, no analytics, no ads and no server of mine behind it, so it never
           sends me your notes or anything about you. This page says exactly what the app keeps, where it keeps it, and
           how to remove it.
         </p>
@@ -118,9 +118,9 @@ export default function PrivacyPolicy() {
 
           <Part id="who">
             <p>
-              LunarNotes is owned and made by <Out href={site.owner.url}>{site.owner.name}</Out>, an independent
+              Lunar Notes is owned and made by <Out href={site.owner.url}>{site.owner.name}</Out>, an independent
               developer, who holds its copyright. On this
-              page &ldquo;I&rdquo; means me, and &ldquo;the app&rdquo; means LunarNotes for iPad and iPhone. The app also
+              page &ldquo;I&rdquo; means me, and &ldquo;the app&rdquo; means Lunar Notes for iPad and iPhone. The app also
               runs on a Mac, and it keeps and syncs your data the same way there. The Settings paths on this page, and
               what happens when the app is deleted, describe iPadOS and iOS.
             </p>
@@ -162,7 +162,7 @@ export default function PrivacyPolicy() {
           </Part>
 
           <Part id="on-your-ipad">
-            <p>Everything you make in LunarNotes is saved as files in the app&rsquo;s own storage on your device:</p>
+            <p>Everything you make in Lunar Notes is saved as files in the app&rsquo;s own storage on your device:</p>
             <ul className={styles.list} role="list">
               <li>
                 <strong>Your notebooks.</strong> Handwriting (with the moment each stroke was made, which replay and
@@ -218,15 +218,15 @@ export default function PrivacyPolicy() {
 
           <Part id="icloud">
             <p>
-              iCloud sync is the one way LunarNotes itself copies your notebooks off your device without you sending them
+              iCloud sync is the one way Lunar Notes itself copies your notebooks off your device without you sending them
               somewhere yourself.
             </p>
             <Stamp title="It asks first" className={styles.note}>
               <p>
-                On a device that has never synced, LunarNotes copies nothing until you say yes. If the device is signed in
+                On a device that has never synced, Lunar Notes copies nothing until you say yes. If the device is signed in
                 to iCloud with iCloud Drive on, it asks once when it opens. Settings › iCloud in the app has the switch,
                 and you can set it at any time, also before you sign in to iCloud. A device that was already syncing
-                with an earlier version of LunarNotes carries on without being asked.
+                with an earlier version of Lunar Notes carries on without being asked.
               </p>
             </Stamp>
             <h3 className={`display ${styles.sub}`}>What is copied</h3>
@@ -252,17 +252,17 @@ export default function PrivacyPolicy() {
             <h3 className={`display ${styles.sub}`}>Where it goes</h3>
             <p>
               Into the app&rsquo;s private container in your own iCloud storage, under your Apple Account. It is
-              Apple&rsquo;s service: Apple moves the files between your devices, and I have no access to them. LunarNotes
+              Apple&rsquo;s service: Apple moves the files between your devices, and I have no access to them. Lunar Notes
               does not encrypt the copy itself; it is protected as the rest of your iCloud Drive is. Apple&rsquo;s
               handling of it is covered by <Out href={apple.privacy}>Apple&rsquo;s Privacy Policy</Out> and described in
               its <Out href={apple.icloud}>iCloud data security overview</Out>.
             </p>
             <p>
-              Sync runs only while LunarNotes is running. It works the same way on an iPad, an iPhone and a Mac signed in
+              Sync runs only while Lunar Notes is running. It works the same way on an iPad, an iPhone and a Mac signed in
               to the same Apple Account.
             </p>
             <p>
-              LunarNotes syncs with the Apple Account the device is signed in to. If a different account signs in while
+              Lunar Notes syncs with the Apple Account the device is signed in to. If a different account signs in while
               sync is on, sync stops and asks before it copies your notebooks to that account&rsquo;s iCloud storage or
               brings anything in from it. A sync already under way at that moment stops after the notebook it is
               copying. If you say yes, the notebooks on the device are copied there and the notebooks that account
@@ -277,7 +277,7 @@ export default function PrivacyPolicy() {
             </p>
             <p>
               To remove the iCloud copy, first turn sync off on every device, because a device that still has it on will
-              put the notebooks back. Then delete LunarNotes&rsquo;s data from your iCloud storage: in iPadOS and iOS,
+              put the notebooks back. Then delete Lunar Notes&rsquo;s data from your iCloud storage: in iPadOS and iOS,
               Settings › your name › iCloud lists the apps that keep data there (Apple renames those screens from time
               to time). If you turn sync on again afterwards, the device sees that the copy is gone and uploads its
               notebooks, folders and stickers again. Nothing is removed from the device.
@@ -335,7 +335,7 @@ export default function PrivacyPolicy() {
               </LedgerRow>
             </Ledger>
             <p>
-              You can withdraw them in Settings on your iPad or iPhone, on LunarNotes&rsquo;s own page under Apps or under
+              You can withdraw them in Settings on your iPad or iPhone, on Lunar Notes&rsquo;s own page under Apps or under
               Privacy &amp; Security (Face ID is under Face ID &amp; Passcode). The rest of the app keeps working, and recording,
               transcripts and Today&rsquo;s Events tell you when their permission is off.
             </p>
@@ -363,7 +363,7 @@ export default function PrivacyPolicy() {
               <li>
                 <strong>Study guides.</strong> Only when you open Study Guide. The words already read from your pages,
                 or a recording&rsquo;s transcript, are given to Apple&rsquo;s on-device language model, the one behind
-                Apple Intelligence, through Apple&rsquo;s framework. LunarNotes has no other model and no server of its own,
+                Apple Intelligence, through Apple&rsquo;s framework. Lunar Notes has no other model and no server of its own,
                 so on a device without Apple Intelligence there is no study guide.
               </li>
               <li>
@@ -469,7 +469,7 @@ export default function PrivacyPolicy() {
 
           <Part id="children">
             <p>
-              LunarNotes has no accounts, no ads, nothing to buy and no data collection, for children or for anyone else. I
+              Lunar Notes has no accounts, no ads, nothing to buy and no data collection, for children or for anyone else. I
               do not knowingly collect personal information from children, because I do not collect it from anybody.
             </p>
           </Part>
@@ -479,19 +479,19 @@ export default function PrivacyPolicy() {
               If you have agreed to share analytics with app developers (in iPadOS and iOS, Settings › Privacy &amp;
               Security › Analytics &amp; Improvements), Apple may send me crash reports and usage figures for the app,
               and the App Store shows me totals such as how many times it was downloaded. Apple says these do not
-              identify you. They come from the operating system and the App Store, not from any code in LunarNotes, and
+              identify you. They come from the operating system and the App Store, not from any code in Lunar Notes, and
               you can switch the sharing off in the same place.
             </p>
           </Part>
 
           <Part id="testflight">
             <p>
-              The beta comes through TestFlight, which is Apple&rsquo;s service, not code in LunarNotes. While you test,
+              The beta comes through TestFlight, which is Apple&rsquo;s service, not code in Lunar Notes. While you test,
               Apple collects the following and passes it to me. You cannot opt out of it.
             </p>
             <ul className={styles.list} role="list">
               <li>
-                <strong>Crash reports.</strong> When the app crashes, the crash log, which shows where in LunarNotes&rsquo;s
+                <strong>Crash reports.</strong> When the app crashes, the crash log, which shows where in Lunar Notes&rsquo;s
                 code it happened and how long the app had been running.
               </li>
               <li>
@@ -501,7 +501,7 @@ export default function PrivacyPolicy() {
               </li>
             </ul>
             <p>
-              Feedback is up to you. If you send it from the TestFlight app, by taking a screenshot in LunarNotes, or when
+              Feedback is up to you. If you send it from the TestFlight app, by taking a screenshot in Lunar Notes, or when
               TestFlight asks after a crash, I also get your comments and any screenshot. With them come the
               device&rsquo;s battery level, free storage, screen resolution, time zone, processor type, connection type
               and mobile carrier, and how long the app had been open. A screenshot shows whatever is on the screen, your
@@ -516,7 +516,7 @@ export default function PrivacyPolicy() {
               Apple lets me use all of this only to improve the app, and not share it with anyone else. Apple keeps
               feedback for a year, and may keep crash logs and usage until the bugs are fixed, as its{' '}
               <Out href={apple.testflight}>TestFlight &amp; Privacy notice</Out> describes. To leave the beta, open
-              LunarNotes in the TestFlight app and tap Stop Testing. Apple asks you to bring requests to see or delete your
+              Lunar Notes in the TestFlight app and tap Stop Testing. Apple asks you to bring requests to see or delete your
               TestFlight data to the owner, so ask me as under <a href="#contact">Questions and requests</a>. To see
               what Apple itself holds, go to <Out href={apple.data}>privacy.apple.com</Out>.
             </p>

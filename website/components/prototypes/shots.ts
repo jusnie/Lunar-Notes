@@ -231,7 +231,7 @@ export const entries: Entry[] = [
   {
     id: 'owl',
     title: 'A name and an owl',
-    note: 'Here the app became LunarNotes and got its owl: brown, in round glasses, on a crescent moon, with a pad under one wing and a pencil in the other.',
+    note: 'Here the app became Lunar Notes and got its owl: brown, in round glasses, on a crescent moon, with a pad under one wing and a pencil in the other.',
     credit: { lead: 'The owl was designed by', ...site.logoDesigner },
     shots: [
       {
@@ -245,7 +245,7 @@ export const entries: Entry[] = [
         name: 'icon-sheet',
         width: 1594,
         height: 1876,
-        alt: 'A sheet titled LunarNotes app icon: Cobalt, Tomato, Moss, Oxblood, Mustard and Print, each in light, dark and tinted, and at five Home Screen sizes.',
+        alt: 'A sheet titled Lunar Notes app icon: Cobalt, Tomato, Moss, Oxblood, Mustard and Print, each in light, dark and tinted, and at five Home Screen sizes.',
         caption: 'The review sheet. Six skies, each in light, dark and tinted, and down to 40 pixels, where the glasses still have to read.',
       },
       {
@@ -318,7 +318,7 @@ export const entries: Entry[] = [
         name: 'splash-wordmark',
         width: 1600,
         height: 1200,
-        alt: 'Nine storyboard frames timed from 0 to 2,200 milliseconds: a violet sheet rises over the library, the word LunarNotes comes up in yellow, and the sheet drops away.',
+        alt: 'Nine storyboard frames timed from 0 to 2,200 milliseconds: a violet sheet rises over the library, the word Lunar Notes comes up in yellow, and the sheet drops away.',
         caption: 'First go: a violet curtain and the name, over in 2.2 seconds.',
         verdict: 'dropped',
       },

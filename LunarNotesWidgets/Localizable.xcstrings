@@ -433,24 +433,24 @@
         }
       }
     },
-    "Starts a new note in LunarNotes, ready to write." : {
+    "Starts a new note in Lunar Notes, ready to write." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Beginnt eine neue Notiz in LunarNotes, bereit zum Schreiben."
+            "value" : "Beginnt eine neue Notiz in Lunar Notes, bereit zum Schreiben."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Empieza una nota nueva en LunarNotes, lista para escribir."
+            "value" : "Empieza una nota nueva en Lunar Notes, lista para escribir."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Commence une nouvelle note dans LunarNotes, prête à écrire."
+            "value" : "Commence une nouvelle note dans Lunar Notes, prête à écrire."
           }
         }
       }

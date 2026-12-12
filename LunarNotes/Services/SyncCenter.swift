@@ -159,8 +159,8 @@ final class SyncCenter {
         }
         #endif
         let signedOut = (Device.isMac
-            ? String(localized: "iCloud isn't available. Sign in to iCloud and turn on iCloud Drive in System Settings; this copy of LunarNotes also has to be built with the iCloud capability.")
-            : String(localized: "iCloud isn't available. Sign in to iCloud and turn on iCloud Drive in Settings; this copy of LunarNotes also has to be built with the iCloud capability."))
+            ? String(localized: "iCloud isn't available. Sign in to iCloud and turn on iCloud Drive in System Settings; this copy of Lunar Notes also has to be built with the iCloud capability.")
+            : String(localized: "iCloud isn't available. Sign in to iCloud and turn on iCloud Drive in Settings; this copy of Lunar Notes also has to be built with the iCloud capability."))
         // A test's storage root never syncs with real iCloud.
         guard !LaunchOptions.usesTestStorage else { return leave(signedOut) }
         if identityObserver == nil {
@@ -171,7 +171,7 @@ final class SyncCenter {
         guard let token = FileManager.default.ubiquityIdentityToken else { return leave(signedOut) }
         let container = await Task.detached(priority: .utility) { FileManager.default.url(forUbiquityContainerIdentifier: nil) }.value
         guard let container else {
-            return leave(String(localized: "This copy of LunarNotes was built without the iCloud capability, so it can't sync."))
+            return leave(String(localized: "This copy of Lunar Notes was built without the iCloud capability, so it can't sync."))
         }
         await use(CloudFolder(url: container.appending(path: "Sync", directoryHint: .isDirectory), isUbiquitous: true), account: Self.marker(for: token))
     }

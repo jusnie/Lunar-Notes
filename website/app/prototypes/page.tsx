@@ -12,7 +12,7 @@ import styles from './prototypes.module.css'
 export const metadata: Metadata = {
   title: 'Prototypes',
   description:
-    'Screenshots from the making of LunarNotes, in the order they were saved: first tries, options side by side, and the ones that were dropped.',
+    'Screenshots from the making of Lunar Notes, in the order they were saved: first tries, options side by side, and the ones that were dropped.',
 }
 
 /** Three prints off the pile, fanned under the heading. Each leads to its part of the log. */

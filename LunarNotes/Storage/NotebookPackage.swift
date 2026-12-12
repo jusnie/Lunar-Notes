@@ -11,7 +11,7 @@ enum PackageError: LocalizedError, Equatable {
         switch self {
         case .missing: String(localized: "The notebook's files couldn't be found.")
         case .unreadable: String(localized: "The notebook's files couldn't be read.")
-        case .readOnly: String(localized: "This notebook was saved by a newer version of LunarNotes and can't be changed here.")
+        case .readOnly: String(localized: "This notebook was saved by a newer version of Lunar Notes and can't be changed here.")
         }
     }
 }

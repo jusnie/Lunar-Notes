@@ -138,10 +138,10 @@ final class NotebookDocument {
             notices.append(DocumentNotice(kind: .recovered, message: String(localized: "Recovered \(load.recoveredPageIDs.count) pages written just before the app last quit. They're at the end.")))
         }
         if !manifest.opaquePages.isEmpty {
-            notices.append(DocumentNotice(kind: .unreadablePages, message: String(localized: "\(manifest.opaquePages.count) pages were made by a newer version of LunarNotes and are hidden here. They're kept unchanged.")))
+            notices.append(DocumentNotice(kind: .unreadablePages, message: String(localized: "\(manifest.opaquePages.count) pages were made by a newer version of Lunar Notes and are hidden here. They're kept unchanged.")))
         }
         if isReadOnly {
-            notices.append(DocumentNotice(kind: .readOnly, message: String(localized: "This notebook was saved by a newer version of LunarNotes, so it opens read-only.")))
+            notices.append(DocumentNotice(kind: .readOnly, message: String(localized: "This notebook was saved by a newer version of Lunar Notes, so it opens read-only.")))
         }
         for recording in load.adoptedRecordings {
             notices.append(DocumentNotice(kind: .recordingStopped, message: RecordingStop.quit.message(at: recording.duration)))
@@ -882,7 +882,7 @@ final class NotebookDocument {
             failures += 1
             let wait = min(retryBase * (1 << min(failures - 1, 6)), .seconds(60))
             saveState = .failed(error.localizedDescription, retryIn: wait)
-            noteOnce(.saveFailed, String(localized: "Couldn't save your latest changes. LunarNotes will keep trying; nothing has been lost."))
+            noteOnce(.saveFailed, String(localized: "Couldn't save your latest changes. Lunar Notes will keep trying; nothing has been lost."))
             signposter.endInterval("Save", interval)
             pendingSave = Task { [self] in
                 try? await Task.sleep(for: wait)

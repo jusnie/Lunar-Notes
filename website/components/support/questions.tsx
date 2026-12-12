@@ -35,10 +35,10 @@ export const groups: Group[] = [
     questions: [
       {
         id: 'cost',
-        question: 'What does LunarNotes cost?',
+        question: 'What does Lunar Notes cost?',
         answer: (
           <p>
-            Nothing. LunarNotes is free and open source, released under the <a href={site.license}>MIT License</a>. There
+            Nothing. Lunar Notes is free and open source, released under the <a href={site.license}>MIT License</a>. There
             are no subscriptions, no ads and no accounts.
           </p>
         ),
@@ -60,7 +60,7 @@ export const groups: Group[] = [
         answer: (
           <p>
             It is a free beta for iPad (iPadOS 18 or later), through Apple’s TestFlight app. Install TestFlight from the
-            App Store, then open <a href={site.testFlightUrl}>the LunarNotes beta on TestFlight</a> on your iPad. No Mac is
+            App Store, then open <a href={site.testFlightUrl}>the Lunar Notes beta on TestFlight</a> on your iPad. No Mac is
             needed. The App Store version follows. You can also build the app yourself from{' '}
             <a href={site.repo}>its source on GitHub</a>, with a Mac and Xcode.
           </p>
@@ -99,7 +99,7 @@ export const groups: Group[] = [
         answer: (
           <p>
             On your device. With iCloud sync on, your notebooks, folders and stickers are also copied to the app’s
-            private container in your own iCloud storage, which Apple syncs between your devices. LunarNotes asks before
+            private container in your own iCloud storage, which Apple syncs between your devices. Lunar Notes asks before
             it syncs for the first time. Sync has been tested on real iCloud, between iPads on one Apple Account.
           </p>
         ),
@@ -146,7 +146,7 @@ export const groups: Group[] = [
     questions: [
       {
         id: 'collection',
-        question: 'Does LunarNotes collect anything about me?',
+        question: 'Does Lunar Notes collect anything about me?',
         answer: (
           <p>
             No. There are no accounts and no analytics, and handwriting and speech are recognised on your device. The{' '}
@@ -212,7 +212,7 @@ export const groups: Group[] = [
           <p>
             A recording is transcribed on your device, never on a server, and only if the device can do that for the
             language spoken. If it can’t, the app says so and sends nothing. If the app says speech recognition is off,
-            turn it on for LunarNotes in the device’s{' '}
+            turn it on for Lunar Notes in the device’s{' '}
             <Path steps={['Settings', 'Privacy & Security', 'Speech Recognition']} /> (System Settings on a Mac).
           </p>
         ),

@@ -12,8 +12,8 @@ enum AgendaError: LocalizedError {
 
     var errorDescription: String? {
         (Device.isMac
-            ? String(localized: "LunarNotes isn't allowed to read your calendar. Allow it in System Settings › Privacy & Security › Calendars.")
-            : String(localized: "LunarNotes isn't allowed to read your calendar. Allow it in Settings › Privacy & Security › Calendars."))
+            ? String(localized: "Lunar Notes isn't allowed to read your calendar. Allow it in System Settings › Privacy & Security › Calendars.")
+            : String(localized: "Lunar Notes isn't allowed to read your calendar. Allow it in Settings › Privacy & Security › Calendars."))
     }
 }
 

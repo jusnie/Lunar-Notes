@@ -89,7 +89,7 @@ struct ExportSheet: View {
                     }
                     .sheet(isPresented: $sharing) { ShareSheet(items: job.shared).presentationCornerRadius(Radius.sheet).appModels() }
                     if job.format == .notebook {
-                        Text("The file holds every page, recording and flashcard. Open it on a device with LunarNotes, or choose Import Notebooks… in the library's New menu.")
+                        Text("The file holds every page, recording and flashcard. Open it on a device with Lunar Notes, or choose Import Notebooks… in the library's New menu.")
                             .font(.footnote)
                             .foregroundStyle(Color.textSecondary)
                             .multilineTextAlignment(.center)

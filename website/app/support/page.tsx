@@ -14,7 +14,7 @@ import styles from './support.module.css'
 export const metadata: Metadata = {
   title: 'Support',
   description:
-    'How to get help with LunarNotes: where to reach its owner, what to put in a report, and answers about getting started, your notes and iCloud, privacy and troubleshooting.',
+    'How to get help with Lunar Notes: where to reach its owner, what to put in a report, and answers about getting started, your notes and iCloud, privacy and troubleshooting.',
 }
 
 export default function Support() {
@@ -25,7 +25,7 @@ export default function Support() {
       <section className="section-tight">
         <div className={`wrap ${styles.intro}`}>
           <div className={styles.lead}>
-            <SectionHeading as="h1" eyebrow="Support" title="Help with LunarNotes">
+            <SectionHeading as="h1" eyebrow="Support" title="Help with Lunar Notes">
               <p>How to reach the owner, and short answers for when something is unclear or goes wrong.</p>
             </SectionHeading>
             <Stamp
@@ -88,7 +88,7 @@ export default function Support() {
           ))}
           <div className={styles.closing}>
             <p>
-              For what LunarNotes keeps on your device and what it copies to your own iCloud, read the{' '}
+              For what Lunar Notes keeps on your device and what it copies to your own iCloud, read the{' '}
               <Link href="/privacy/">Privacy Policy</Link>.
             </p>
           </div>

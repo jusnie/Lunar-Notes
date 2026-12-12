@@ -10,7 +10,7 @@ import { openGraph, site } from '@/lib/site'
 
 export const metadata: Metadata = {
   metadataBase: new URL(`${site.url}/`),
-  title: { default: 'LunarNotes: handwritten notes for iPad, free and open source', template: '%s · LunarNotes' },
+  title: { default: 'Lunar Notes: handwritten notes for iPad, free and open source', template: '%s · Lunar Notes' },
   description: site.description,
   applicationName: site.name,
   authors: [{ name: site.author.name, url: site.author.url }],

@@ -61,7 +61,7 @@ representative at an online or offline event.
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
 reported to the community leaders responsible for enforcement: the repository
 owner, Yasuda ([@yasuda-dev](https://github.com/yasuda-dev)), who owns and
-maintains LunarNotes. To report privately, choose
+maintains Lunar Notes. To report privately, choose
 **Report a vulnerability** under this repository's
 [Security](https://github.com/yasuda-dev/Lunar-Notes/security) tab; only the owner
 can read what you send there.

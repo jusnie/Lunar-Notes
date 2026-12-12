@@ -1,7 +1,7 @@
 # Benchmark run 2026-12-08-automated
 
 - Date: 2026-12-08
-- LunarNotes version: 1.0
+- Lunar Notes version: 1.0
 - Build: 9
 - Commit: deddc60
 - Configuration: Debug
@@ -19,7 +19,7 @@ Procedure: [procedures/pencil-latency.md](../../procedures/pencil-latency.md)
 
 ### Time to start writing
 
-How long from opening LunarNotes to the first stroke?
+How long from opening Lunar Notes to the first stroke?
 
 Conditions for every row: cold launch: terminated from the background, launched again; the notebook reopens by itself, input: finger, -drawingInput anyInput, return: Home Screen for 2 s, then back to the app, runs: 5, stroke: one XCUITest drag on page 1
 
@@ -333,7 +333,7 @@ Do my notes survive a save that is cut short?
 
 | Measure | Median | Range | p95 | n | Conditions |
 |---|---|---|---|---|---|
-| Recovered recording length against what was written | 53 ms | 51 to 54 ms | 54 ms | 24 | adopted: 8/8, level: unit (sound file copied while still open, opened in the same process), notices: Recording stopped at 0:01 when LunarNotes quit. What came before is kept. / Recording stopped at 0:02 when LunarNotes quit. What came before is kept. / Recording stopped at 0:03 when LunarNotes quit. What came before is kept., seconds: 2 to 4 |
+| Recovered recording length against what was written | 53 ms | 51 to 54 ms | 54 ms | 24 | adopted: 8/8, level: unit (sound file copied while still open, opened in the same process), notices: Recording stopped at 0:01 when Lunar Notes quit. What came before is kept. / Recording stopped at 0:02 when Lunar Notes quit. What came before is kept. / Recording stopped at 0:03 when Lunar Notes quit. What came before is kept., seconds: 2 to 4 |
 | Save of 5 edited pages, small notebook | 25 ms | 18 to 34 ms | 33 ms | 30 | editedPages: 5, fileCache: warm, same process, inkBytesPerPage: 165367, pages: 10, strokesAddedPerPage: 20, strokesPerPage: 150+ |
 | Reopen until the first page's ink is loaded, small notebook | 2.6 ms | 2.2 to 3.3 ms | 3.0 ms | 30 | editedPages: 5, fileCache: warm, same process, inkBytesPerPage: 165367, pages: 10, strokesAddedPerPage: 20, strokesPerPage: 150+ |
 | Reopen until every page's ink is loaded, small notebook | 11 ms | 9.3 to 14 ms | 13 ms | 30 | editedPages: 5, fileCache: warm, same process, inkBytesPerPage: 165367, pages: 10, strokesAddedPerPage: 20, strokesPerPage: 150+ |
@@ -352,7 +352,7 @@ Do my notes survive a save that is cut short?
 
 | Check | Passed | Conditions |
 |---|---|---|
-| Recording cut off before Stop, then reopened | 24 of 24 | adopted: 8/8, level: unit (sound file copied while still open, opened in the same process), notices: Recording stopped at 0:01 when LunarNotes quit. What came before is kept. / Recording stopped at 0:02 when LunarNotes quit. What came before is kept. / Recording stopped at 0:03 when LunarNotes quit. What came before is kept., seconds: 2 to 4 |
+| Recording cut off before Stop, then reopened | 24 of 24 | adopted: 8/8, level: unit (sound file copied while still open, opened in the same process), notices: Recording stopped at 0:01 when Lunar Notes quit. What came before is kept. / Recording stopped at 0:02 when Lunar Notes quit. What came before is kept. / Recording stopped at 0:03 when Lunar Notes quit. What came before is kept., seconds: 2 to 4 |
 | Saved edits found on reopening, small notebook | 30 of 30 | editedPages: 5, fileCache: warm, same process, inkBytesPerPage: 165367, pages: 10, strokesAddedPerPage: 20, strokesPerPage: 150+ |
 | Saved edits found on reopening, heavy notebook | 30 of 30 | editedPages: 5, fileCache: warm, same process, inkBytesPerPage: 328523, pages: 100, strokesAddedPerPage: 20, strokesPerPage: 500+ |
 | Save cut short at before-ink, unit level | 60 of 60 | inkAddedKept: 0/60, level: unit (files copied at the point, opened in the same process), newPageKept: 0/20, newPageRecoveredAtEnd: 0/20, notices: , pageClearedKept: 0/20, pending: ink added on 3 pages, 1 page cleared, a new page with ink, a picture, a new title, pictureKept: 0/20, recoveredPaperDiffers: 0/20, titleKept: 0/20 |

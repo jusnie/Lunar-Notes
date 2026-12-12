@@ -1,4 +1,4 @@
-# LunarNotes design notes
+# Lunar Notes design notes
 
 The look is Clothbound: the library is a shelf of cloth-bound notebooks, and the editor a quiet, warm desk round the page. Print is a second cover style, taken from riso printing. Of the other directions we tried, only Drafting Table's tabular numerals stayed.
 
@@ -147,7 +147,7 @@ A brown owl in round glasses on a crescent moon, with a pad and a pencil. `Share
 
 `BentoSplash` (`Launch/BentoSplash.swift`) fills the window with seven flat, ink-outlined tiles on Paper, on a twelve-column grid under the status bar:
 
-- the owl on its perch with a pad and pencil, on moon yellow `#F4DE3C` (the owl, kept from OwlLuna, the app Lunar Notes began from)
+- the owl on its perch with a pad and pencil, on moon yellow `#F4DE3C` (the owl, the mark of Lunar Notes since its first build)
 - a ruled note page, on Board
 - a crescent moon, on ink
 - three index cards under a STUDY stamp, on yellow
@@ -174,7 +174,7 @@ Every value is a pure function of one millisecond clock (`SplashClock`, `SplashB
 
 From 2.15 s, once the library is ready, each tile gets a paper plate under it, the library appears beneath at 1.05 scale and settles over 0.5 s, and the tiles peel off 26 ms apart, wordmark first and moon last, each to its nearest edge (0.27 to 0.32 s). If the library isn't ready, the splash holds with its loops running.
 
-`LaunchOverlay` (`App/LaunchOverlay.swift`) moves the clock on by at most 50 ms a frame, so a busy main thread holds the splash rather than skipping it. It takes no touches and is one VoiceOver image, "LunarNotes"; the library stays hidden from VoiceOver until the hand-over.
+`LaunchOverlay` (`App/LaunchOverlay.swift`) moves the clock on by at most 50 ms a frame, so a busy main thread holds the splash rather than skipping it. It takes no touches and is one VoiceOver image, "Lunar Notes"; the library stays hidden from VoiceOver until the hand-over.
 
 Nothing is shown from under the splash (`LaunchCurtain`). A link or shortcut that arrives mid-splash sends the tiles off once the library is ready, and runs when the last has gone. Tiles sent off early leave from where they are, ones not yet in never come, and in the first 60 ms the splash just ends.
 

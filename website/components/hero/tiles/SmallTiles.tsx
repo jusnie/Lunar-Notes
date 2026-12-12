@@ -158,7 +158,7 @@ export function WordTile() {
         </span>
         <motion.span className={styles.wordRule} style={{ originX: 0 }} {...beat({ scaleX: 0 }, { scaleX: 1 }, 470, { duration: 0.7, ease: ease.glide })} />
       </div>
-      <span className="visually-hidden">LunarNotes</span>
+      <span className="visually-hidden">Lunar Notes</span>
     </div>
   )
 }

@@ -35,7 +35,7 @@ export function Sidebar() {
 
   return (
     <figure ref={frame} className={styles.sidebar} style={{ minHeight: floor }} aria-label="The library's sidebar">
-      <p className={`app-display ${styles.title}`}>LunarNotes</p>
+      <p className={`app-display ${styles.title}`}>Lunar Notes</p>
 
       <ul className={styles.rows}>
         <li className={`cloth ${styles.row} ${styles.chosen}`}>

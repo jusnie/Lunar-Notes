@@ -12,7 +12,7 @@ enum SyncQuestion {
     static func message(_ question: SyncCenter.Question) -> String {
         switch question {
         case .firstSync:
-            String(localized: "LunarNotes can copy every notebook, folder and sticker to your private iCloud storage, so your other devices have them. Nothing is copied until you choose to, and Settings › iCloud in LunarNotes can change it later.")
+            String(localized: "Lunar Notes can copy every notebook, folder and sticker to your private iCloud storage, so your other devices have them. Nothing is copied until you choose to, and Settings › iCloud in Lunar Notes can change it later.")
         case .accountChanged: accountChangedMessage
         }
     }
@@ -70,9 +70,9 @@ extension SyncFailure.Reason {
             ? String(localized: "Its copy on this Mac can't be read.")
             : String(localized: "Its copy on this iPad can't be read."))
         case .newerVersion: (Device.isMac
-            ? String(localized: "It was saved by a newer version of LunarNotes. Update LunarNotes on this Mac to sync it.")
-            : String(localized: "It was saved by a newer version of LunarNotes. Update LunarNotes on this iPad to sync it."))
-        case .coordination(let detail): String(localized: "iCloud Drive didn't let LunarNotes reach its files: \(detail)")
+            ? String(localized: "It was saved by a newer version of Lunar Notes. Update Lunar Notes on this Mac to sync it.")
+            : String(localized: "It was saved by a newer version of Lunar Notes. Update Lunar Notes on this iPad to sync it."))
+        case .coordination(let detail): String(localized: "iCloud Drive didn't let Lunar Notes reach its files: \(detail)")
         case .other(let detail): detail
         }
     }

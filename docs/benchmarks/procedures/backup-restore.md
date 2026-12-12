@@ -73,7 +73,7 @@ python3 Scripts/benchmarks/run.py <destination> --only backup-restore
 Or with xcodebuild, which runs both libraries in about 2 to 3 minutes and needs about 4 GB free for the semester library, its backup and the unpacked copy:
 
 ```bash
-TEST_RUNNER_LUNARNOTES_BENCH=1 NSUnbufferedIO=YES xcodebuild test -project LunarNotes.xcodeproj -scheme LunarNotes -destination '<destination>' -parallel-testing-enabled NO -only-testing:LunarNotesTests/BackupRestoreBench
+TEST_RUNNER_LUNARNOTES_BENCH=1 NSUnbufferedIO=YES xcodebuild test -project LunarNotes.xcodeproj -scheme Lunar Notes -destination '<destination>' -parallel-testing-enabled NO -only-testing:LunarNotesTests/BackupRestoreBench
 ```
 
 To run only the semester library, add `/testBackupAndRestoreOfASemesterLibrary` to the `-only-testing` value.
@@ -84,7 +84,7 @@ The test restores into an empty library in the same app. To check a new install:
 
 1. On one iPad, make a library like the one above by hand: a notebook with ink, two pictures and a recording you have transcribed, a PDF you may share with notes on it, and pages moved out of order. Write down the notebook and page counts.
 2. Settings › Backup › Back Up Library…, and save the file to Files. Write down its size and how long it took.
-3. On a second iPad, delete LunarNotes, install the same build, open it once, then Settings › Backup › Restore from a Backup… and pick the file. Time it.
+3. On a second iPad, delete Lunar Notes, install the same build, open it once, then Settings › Backup › Restore from a Backup… and pick the file. Time it.
 4. Compare notebook and page counts, page order, the pictures, the PDF, and play the recording and its transcript. Write down anything missing or different, as in [manual-run.md](manual-run.md).
 
 ## Limits

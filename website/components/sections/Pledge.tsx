@@ -33,7 +33,7 @@ export function Pledge() {
     <section className="section-tight" aria-labelledby="pledge-title">
       <div className="wrap">
         <h2 id="pledge-title" className="visually-hidden">
-          LunarNotes in four lines
+          Lunar Notes in four lines
         </h2>
         <Reveal>
           <ul className={`plate ${styles.board}`}>

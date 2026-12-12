@@ -118,7 +118,7 @@ func sheet(_ icons: [LunarNotesTheme: [LunarNotesAppearance: CGImage]]) -> CGIma
         ctx.restoreGState()
     }
 
-    text("LunarNotes · app icon", size: 40, bold: true, color: ink, at: CGPoint(x: margin, y: height - margin - 40), in: ctx)
+    text("Lunar Notes · app icon", size: 40, bold: true, color: ink, at: CGPoint(x: margin, y: height - margin - 40), in: ctx)
     let columns = ["Light", "Dark", "Tinted"]
     for (index, title) in columns.enumerated() {
         text(title.uppercased(), size: 17, color: secondary,

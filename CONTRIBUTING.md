@@ -1,4 +1,4 @@
-# Contributing to LunarNotes
+# Contributing to Lunar Notes
 
 Thanks for helping. Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md).
 
@@ -26,7 +26,7 @@ CI builds with Xcode 27.2. When the app moves to a newer Xcode, change `DEVELOPE
 
 ## Privacy
 
-LunarNotes collects no data. Don't add analytics, tracking, ads, or network calls that send user content anywhere.
+Lunar Notes collects no data. Don't add analytics, tracking, ads, or network calls that send user content anywhere.
 
 ## Reporting bugs
 

@@ -1,4 +1,4 @@
-# Releasing LunarNotes
+# Releasing Lunar Notes
 
 A checklist for each build. Run commands from the repository root. The examples cut build 3 of version 1.0; use your own numbers.
 
@@ -10,10 +10,10 @@ A checklist for each build. Run commands from the repository root. The examples 
 
 ## 1. Bump the build
 
-In the project's General › Identity, raise Build on both the **LunarNotes** and **LunarNotesWidgets** targets. Change Version only when the last version is already on the App Store. The two targets must match, or the upload is rejected.
+In the project's General › Identity, raise Build on both the **Lunar Notes** and **LunarNotesWidgets** targets. Change Version only when the last version is already on the App Store. The two targets must match, or the upload is rejected.
 
 ```bash
-for t in LunarNotes LunarNotesWidgets; do xcodebuild -project LunarNotes.xcodeproj -target "$t" -configuration Release -showBuildSettings 2>/dev/null | grep -E ' (MARKETING_VERSION|CURRENT_PROJECT_VERSION) = '; done
+for t in Lunar Notes LunarNotesWidgets; do xcodebuild -project LunarNotes.xcodeproj -target "$t" -configuration Release -showBuildSettings 2>/dev/null | grep -E ' (MARKETING_VERSION|CURRENT_PROJECT_VERSION) = '; done
 ```
 
 ## 2. Update the changelog
@@ -45,7 +45,7 @@ Skip this step once the tag uploads the build: see [Uploading from CI](#uploadin
 ## 4. Tag the build
 
 ```bash
-git tag -a v1.0.0-build.3 -m "LunarNotes 1.0 (build 3)"
+git tag -a v1.0.0-build.3 -m "Lunar Notes 1.0 (build 3)"
 ```
 
 ```bash
@@ -57,7 +57,7 @@ The tag runs the Release workflow. It fails if the changelog has no section for 
 When the build is approved for the App Store, tag the same commit with the version:
 
 ```bash
-git tag -a v1.0.0 'v1.0.0-build.3^{}' -m "LunarNotes 1.0"
+git tag -a v1.0.0 'v1.0.0-build.3^{}' -m "Lunar Notes 1.0"
 ```
 
 ```bash
@@ -83,7 +83,7 @@ python3 .github/scripts/release-notes.py v1.0.0 "$TMPDIR/notes.md"
 ```
 
 ```bash
-gh release create v1.0.0 --verify-tag --title "LunarNotes 1.0" --notes-file "$TMPDIR/notes.md"
+gh release create v1.0.0 --verify-tag --title "Lunar Notes 1.0" --notes-file "$TMPDIR/notes.md"
 ```
 
 ## Uploading from CI

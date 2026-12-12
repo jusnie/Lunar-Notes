@@ -1,6 +1,6 @@
 # Benchmarks
 
-How LunarNotes is measured, and every run's results. The website's [Benchmarks page](https://yasuda-dev.github.io/Lunar-Notes/benchmarks/) shows the newest figures from here.
+How Lunar Notes is measured, and every run's results. The website's [Benchmarks page](https://yasuda-dev.github.io/Lunar-Notes/benchmarks/) shows the newest figures from here.
 
 Every run is listed in [runs/README.md](runs/README.md), newest first.
 
@@ -9,7 +9,7 @@ Every run is listed in [runs/README.md](runs/README.md), newest first.
 | Area | Question | How |
 |---|---|---|
 | [Apple Pencil responsiveness](procedures/pencil-latency.md) | How quickly does ink appear under the Pencil? | By hand |
-| [Time to start writing](procedures/start-writing.md) | How long from opening LunarNotes to the first stroke? | Automated |
+| [Time to start writing](procedures/start-writing.md) | How long from opening Lunar Notes to the first stroke? | Automated |
 | [Battery use during a lecture](procedures/battery.md) | How much battery does an hour of note-taking use? | By hand |
 | [Handwriting recognition and search](procedures/handwriting-search.md) | Can I find a handwritten phrase later? | Automated |
 | [Memory and canvas recycling](procedures/memory-canvas.md) | Does a long, ink-heavy notebook stay light on memory? | Automated |

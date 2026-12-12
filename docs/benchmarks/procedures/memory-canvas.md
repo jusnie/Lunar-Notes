@@ -36,7 +36,7 @@ python3 Scripts/benchmarks/run.py <destination> --only memory-canvas
 Or with xcodebuild:
 
 ```bash
-TEST_RUNNER_LUNARNOTES_BENCH=1 NSUnbufferedIO=YES xcodebuild test -project LunarNotes.xcodeproj -scheme LunarNotes -destination '<destination>' -parallel-testing-enabled NO -only-testing:LunarNotesTests/MemoryCanvasBench
+TEST_RUNNER_LUNARNOTES_BENCH=1 NSUnbufferedIO=YES xcodebuild test -project LunarNotes.xcodeproj -scheme Lunar Notes -destination '<destination>' -parallel-testing-enabled NO -only-testing:LunarNotesTests/MemoryCanvasBench
 ```
 
 `<destination>` is any iPad that Xcode lists. It takes about 2 min 30 s.

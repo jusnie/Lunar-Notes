@@ -30,7 +30,7 @@ enum RecordingStop: Sendable {
             : String(localized: "Recording stopped at \(time) when the iPad's cover was closed."))
         case .interrupted: String(localized: "Recording stopped at \(time) when another app needed the microphone.")
         case .failed: String(localized: "Recording stopped at \(time) because the audio couldn't be written. What came before is kept.")
-        case .quit: String(localized: "Recording stopped at \(time) when LunarNotes quit. What came before is kept.")
+        case .quit: String(localized: "Recording stopped at \(time) when Lunar Notes quit. What came before is kept.")
         }
     }
 

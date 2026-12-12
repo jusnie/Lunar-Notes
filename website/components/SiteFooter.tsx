@@ -18,14 +18,14 @@ export function SiteFooter() {
               loading="lazy"
               className={styles.icon}
             />
-            <span className={styles.name}>LunarNotes</span>
+            <span className={styles.name}>Lunar Notes</span>
           </div>
           <p className={styles.line}>Free and open source. No ads, no subscriptions, no tracking.</p>
           <p className={styles.line}>
             Owned and built by <a href={site.owner.url}>{site.owner.name}</a>.
           </p>
           <p className={styles.line}>
-            Owl logo, from OwlLuna, designed by <a href={site.logoDesigner.url}>{site.logoDesigner.name}</a>.
+            Owl logo, the mark of Lunar Notes, designed by <a href={site.logoDesigner.url}>{site.logoDesigner.name}</a>.
           </p>
         </div>
 
@@ -53,7 +53,7 @@ export function SiteFooter() {
 
       <div className={`wrap ${styles.small}`}>
         <p>
-          © {site.since} {site.owner.name}. LunarNotes is released under the MIT License. Set in Libre
+          © {site.since} {site.owner.name}. Lunar Notes is released under the MIT License. Set in Libre
           Franklin, Fraunces, Archivo and Bricolage Grotesque, used under the <a href={site.fontLicenses}>SIL Open Font License</a>.
         </p>
         <p>

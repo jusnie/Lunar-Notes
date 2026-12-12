@@ -328,11 +328,11 @@ struct StudyGuideSheet: View {
         switch status {
         case .ready: ""
         case .needsUpdate: (Device.isMac
-            ? String(localized: "Study guides are written by Apple Intelligence on the Mac itself, which needs macOS 26 or later. LunarNotes has no other way to write one.")
-            : String(localized: "Study guides are written by Apple Intelligence on the iPad itself, which needs iPadOS 26 or later. LunarNotes has no other way to write one."))
+            ? String(localized: "Study guides are written by Apple Intelligence on the Mac itself, which needs macOS 26 or later. Lunar Notes has no other way to write one.")
+            : String(localized: "Study guides are written by Apple Intelligence on the iPad itself, which needs iPadOS 26 or later. Lunar Notes has no other way to write one."))
         case .notEligible: (Device.isMac
-            ? String(localized: "Study guides are written by Apple Intelligence on the Mac itself, and this Mac doesn't have it. LunarNotes has no other way to write one.")
-            : String(localized: "Study guides are written by Apple Intelligence on the iPad itself, and this iPad doesn't have it. LunarNotes has no other way to write one."))
+            ? String(localized: "Study guides are written by Apple Intelligence on the Mac itself, and this Mac doesn't have it. Lunar Notes has no other way to write one.")
+            : String(localized: "Study guides are written by Apple Intelligence on the iPad itself, and this iPad doesn't have it. Lunar Notes has no other way to write one."))
         case .turnedOff: (Device.isMac
             ? String(localized: "Study guides are written by Apple Intelligence on the Mac itself. Turn it on in System Settings, under Apple Intelligence and Siri, and come back. Your notes are read on this Mac.")
             : String(localized: "Study guides are written by Apple Intelligence on the iPad itself. Turn it on in Settings, under Apple Intelligence and Siri, and come back. Your notes are read on this iPad."))

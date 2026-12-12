@@ -6,7 +6,7 @@ A run is the 60-minute routine below, once without and once with audio recording
 
 ## Before the first run
 
-1. Build the notebook "Battery" in LunarNotes:
+1. Build the notebook "Battery" in Lunar Notes:
    - Write a full page on the default paper, about 150 strokes. ⋯ › Select Ink Across Pages, drag corner to corner, tap the ink, Duplicate, drag the copy over and tap Done. Repeat to about 600 strokes, then ⋯ › Page › Duplicate Page to 30 pages.
    - + › Insert PDF… a text PDF of at least 20 pages that you may share. Name it in `conditions`.
    - + › Page at End, five times.
@@ -18,7 +18,7 @@ A run is the 60-minute routine below, once without and once with audio recording
 1. Charge to 100%, then unplug. Start within 10 minutes.
 2. Low Power Mode off. Close every other app from the app switcher.
 3. Fix brightness with Auto-Brightness off (Settings › Accessibility › Display & Text Size) and the slider at 50%. True Tone and Night Shift as you like, but the same every run.
-4. Write down the network (Wi-Fi, cellular or none), Bluetooth, and LunarNotes's Settings › iCloud › Sync with iCloud. Keep them the same for every run you compare.
+4. Write down the network (Wi-Fi, cellular or none), Bluetooth, and Lunar Notes's Settings › iCloud › Sync with iCloud. Keep them the same for every run you compare.
 5. Write down the room temperature. Keep the iPad off its charger and out of a heating case.
 6. Set Auto-Lock to Never so the screen stays on. Open "Battery" on page 31, the first blank page.
 

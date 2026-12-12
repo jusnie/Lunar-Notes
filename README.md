@@ -1,17 +1,17 @@
-# <img src="docs/readme/icon.png" width="48" align="absmiddle" alt=""> LunarNotes
+# <img src="docs/readme/icon.png" width="48" align="absmiddle" alt=""> Lunar Notes
 
 **Handwritten notes for iPad. Free, for good.**
 
-A free, open-source alternative to Goodnotes and Notability for iPad, with no subscriptions, no ads, no accounts and no tracking. Your notes stay on your device, with a copy in your own private iCloud storage if you turn sync on. LunarNotes runs on iPhone and Mac too.
+A free, open-source alternative to Goodnotes and Notability for iPad, with no subscriptions, no ads, no accounts and no tracking. Your notes stay on your device, with a copy in your own private iCloud storage if you turn sync on. Lunar Notes runs on iPhone and Mac too.
 
-LunarNotes is a free, open-source notebook app for iPad, iPhone and Mac, and it is owned and maintained by Yasuda. The name, the text, the artwork's place and the copyright in [LICENSE](LICENSE) are his, and so are the TestFlight invite and the website address, once the app is first built from here.
+Lunar Notes is a free, open-source notebook app for iPad, iPhone and Mac, and it is owned and maintained by Yasuda. The name, the text, the artwork's place and the copyright in [LICENSE](LICENSE) are his, and so are the TestFlight invite and the website address, once the app is first built from here.
 
 [Source on GitHub](https://github.com/yasuda-dev/Lunar-Notes) · [Discussions](https://github.com/yasuda-dev/Lunar-Notes/discussions)
 
 <p>
   <picture>
     <source media="(max-width: 640px)" srcset="docs/readme/write.png">
-    <img src="docs/readme/write-library-pdfs.png" alt="LunarNotes on an iPad: handwritten cell biology notes with a highlighted line and a labelled diagram, the library with its shelves, covers and journal, and a PDF with highlighted text and handwritten notes in the margin">
+    <img src="docs/readme/write-library-pdfs.png" alt="Lunar Notes on an iPad: handwritten cell biology notes with a highlighted line and a labelled diagram, the library with its shelves, covers and journal, and a PDF with highlighted text and handwritten notes in the margin">
   </picture>
 </p>
 
@@ -25,12 +25,12 @@ LunarNotes is a free, open-source notebook app for iPad, iPhone and Mac, and it 
 
 ## Try the beta
 
-LunarNotes is in a free TestFlight beta. No Mac is needed.
+Lunar Notes is in a free TestFlight beta. No Mac is needed.
 
 1. On an iPad with iPadOS 18 or later, install TestFlight from the App Store.
-2. Open <https://testflight.apple.com/join/68jmH6R7> on that iPad. TestFlight offers to install LunarNotes.
+2. Open <https://testflight.apple.com/join/68jmH6R7> on that iPad. TestFlight offers to install Lunar Notes.
 
-That invite is OwlLuna's, and points at OwlLuna's beta, until LunarNotes has a beta of its own. The App Store version comes later. To build it yourself, see [Build from source](#build-from-source).
+That invite is the beta's, and points at the app's TestFlight build, until Lunar Notes has a beta of its own. The App Store version comes later. To build it yourself, see [Build from source](#build-from-source).
 
 ## What it does
 
@@ -112,7 +112,7 @@ The whole list, area by area:
 - Study tape that hides what is under it until you tap it.
 - Typed text boxes with fonts, styles, lists, checklists and LaTeX formulas, and today's calendar events.
 - Export as PDF (vector ink, searchable handwriting, working links), as images, as SVG with every stroke a shape of its own, as text or Markdown, or a page as a time-lapse video.
-- A notebook, or several, saved whole as a LunarNotes notebook file that opens in LunarNotes on another device.
+- A notebook, or several, saved whole as a Lunar Notes notebook file that opens in Lunar Notes on another device.
 
 </details>
 
@@ -165,7 +165,7 @@ From [a note from the developer](https://github.com/yasuda-dev/Lunar-Notes) on t
 
 ## Privacy
 
-LunarNotes has no accounts and no analytics. Handwriting, speech and printed text are read on the device. Transcription runs only when you ask, and only if the device can do it without a server. Translation and study guides also run on the device. The calendar is read only for today's events, and the camera only while you scan.
+Lunar Notes has no accounts and no analytics. Handwriting, speech and printed text are read on the device. Transcription runs only when you ask, and only if the device can do it without a server. Translation and study guides also run on the device. The calendar is read only for today's events, and the camera only while you scan.
 
 On a device that has never synced, iCloud sync copies nothing until you allow it in Settings › iCloud. With it on, your library goes to the app's private container in your own iCloud. The writing history (`Library/activity.json`) is never synced, though your backups include it; Settings › Writing History turns it off or clears it.
 
@@ -233,7 +233,7 @@ The main decisions, with measurements, are in [docs/ARCHITECTURE.md](docs/ARCHIT
 
 ## Benchmarks
 
-LunarNotes is measured area by area: the time to start writing, handwriting search, memory, whiteboards, PDFs, saving, and backup and restore. The newest figures are on the website's Benchmarks page. How each is measured, and every run's results, are in [docs/benchmarks](docs/benchmarks/README.md).
+Lunar Notes is measured area by area: the time to start writing, handwriting search, memory, whiteboards, PDFs, saving, and backup and restore. The newest figures are on the website's Benchmarks page. How each is measured, and every run's results, are in [docs/benchmarks](docs/benchmarks/README.md).
 
 ## Website
 

@@ -31,9 +31,9 @@ enum NotebookFile {
 
         var errorDescription: String? {
             switch self {
-            case .notOne: String(localized: "This file isn't a LunarNotes notebook file.")
+            case .notOne: String(localized: "This file isn't a Lunar Notes notebook file.")
             case .isBackup: LibraryBackup.Failure.wholeLibrary.errorDescription
-            case .newer: String(localized: "This file was made by a newer version of LunarNotes. Update the app, then import it.")
+            case .newer: String(localized: "This file was made by a newer version of Lunar Notes. Update the app, then import it.")
             case .notWritten: String(localized: "The file couldn't be written.")
             case .unreadable: String(localized: "This file couldn't be read. It may be damaged or not fully downloaded yet.")
             case .unverified: String(localized: "The finished file didn't match your notebooks when it was checked, so it wasn't kept. Try again.")
@@ -47,7 +47,7 @@ enum NotebookFile {
             switch self {
             case .notOne: String(localized: "Isn't a notebook file")
             case .isBackup: String(localized: "Is a backup")
-            case .newer: String(localized: "Needs a newer LunarNotes")
+            case .newer: String(localized: "Needs a newer Lunar Notes")
             case .notWritten, .unreadable, .unverified, .unsaved: String(localized: "Can't be read")
             }
         }

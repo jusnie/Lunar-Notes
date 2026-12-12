@@ -741,7 +741,7 @@ struct ShelfView: View {
                     LunarNotesMenu {
                         Button { exportSelection(chosen) } label: { Label("As PDFs", systemImage: "doc.richtext") }
                             .accessibilityIdentifier("library.selection.export.pdfs")
-                        Button { exportNotebooks(chosen) } label: { Label("As LunarNotes Notebooks", systemImage: "book.closed") }
+                        Button { exportNotebooks(chosen) } label: { Label("As Lunar Notes Notebooks", systemImage: "book.closed") }
                             .accessibilityIdentifier("library.selection.export.notebooks")
                     } label: { Label("Export", systemImage: "square.and.arrow.up") }
                     .accessibilityIdentifier("library.selection.export")
@@ -1007,7 +1007,7 @@ struct ShelfView: View {
             MenuBreak()
             deleteButton(for: record)
                 .accessibilityIdentifier("notebook.menu.delete")
-            Text("Made with a newer version of LunarNotes, so it can only be read here.")
+            Text("Made with a newer version of Lunar Notes, so it can only be read here.")
                 .font(.footnote)
                 .foregroundStyle(Color.textSecondary)
                 .padding(Space.x3)
@@ -1041,7 +1041,7 @@ struct ShelfView: View {
         Button { startExport(record, as: .images) } label: { Label("Export as Images", systemImage: "photo.on.rectangle") }
         Button { startExport(record, as: .svg) } label: { Label("Export as SVG", systemImage: "scribble.variable") }
         Button { startExport(record, as: .text) } label: { Label("Export as Text", systemImage: "doc.plaintext") }
-        Button { exportNotebooks([record]) } label: { Label("Export as LunarNotes Notebook", systemImage: "book.closed") }
+        Button { exportNotebooks([record]) } label: { Label("Export as Lunar Notes Notebook", systemImage: "book.closed") }
             .accessibilityIdentifier("notebook.menu.exportNotebook")
     }
 

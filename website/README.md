@@ -1,6 +1,6 @@
-# LunarNotes website
+# Lunar Notes website
 
-The site for [LunarNotes](https://github.com/yasuda-dev/Lunar-Notes): what the app does, a note from its developer, [screenshots from its making](app/prototypes/page.tsx), the [Privacy Policy](app/privacy/page.tsx) and the [Support](app/support/page.tsx) page. It's a static Next.js export; nothing runs on a server.
+The site for [Lunar Notes](https://github.com/yasuda-dev/Lunar-Notes): what the app does, a note from its developer, [screenshots from its making](app/prototypes/page.tsx), the [Privacy Policy](app/privacy/page.tsx) and the [Support](app/support/page.tsx) page. It's a static Next.js export; nothing runs on a server.
 
 ## Running it
 
@@ -31,7 +31,7 @@ npm run build && npm run check:links && npm run check:a11y
 ```
 
 - `npm run lint`: ESLint with Next's rules and jsx-a11y. typescript-eslint can't read TypeScript 7 yet, so lint uses TypeScript 6 (`typescript6` in `package.json`) while the typecheck and build use 7. Keep `typescript6` on 6.0 until that changes.
-- `npm run check:links`: serves `out/` under the base path and follows every internal link, image, stylesheet, font and anchor, so a link missing `/LunarNotes` fails. External links aren't checked.
+- `npm run check:links`: serves `out/` under the base path and follows every internal link, image, stylesheet, font and anchor, so a link missing `/Lunar-Notes` fails. External links aren't checked.
 - `npm run check:a11y`: opens each page in Google Chrome, light and dark, with Reduce Motion on, and fails on serious or critical [axe](https://github.com/dequelabs/axe-core) findings. Needs Chrome installed.
 
 ## What to change when

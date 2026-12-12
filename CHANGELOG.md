@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to LunarNotes are listed here. Its first release under this name is 1.0.0-build.11; the entries under 1.0.0-build.10 and earlier date from before the app took its present name, and are kept as they were written.
+All notable changes to Lunar Notes are listed here. Its first release under this name is 1.0.0-build.11; the entries under 1.0.0-build.10 and earlier date from before the app took its present name, and are kept as they were written.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html). Each TestFlight build has its own section, such as 1.0.0-build.3 for build 3 of 1.0; the build that goes to the App Store also gets a section with the version alone.
 
@@ -8,7 +8,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ### Changed
 
-- The app is LunarNotes, owned and maintained by Yasuda, who holds its copyright. Notebooks, backups and exports made by earlier versions of the app (under the OwlLuna name) open as before, because the file formats and their identifiers are unchanged. Backups with the `.owllunabackup` extension, and very old `.scribebackup` files, are still read.
+- The app is Lunar Notes, owned and maintained by Yasuda, who holds its copyright. Notebooks, backups and exports made by earlier versions of the app open as before, because the file formats and their identifiers are unchanged. Backups with the `.owllunabackup` extension, and very old `.scribebackup` files, are still read.
 
 ### Added
 
@@ -27,7 +27,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Add › Page Before Current adds a page in front of the one you are on, with the same ruling, colour and size, and goes to it. In the page navigator, a page's card has Insert Page Before above Insert Page After. Undo takes the page away.
 - Search finds handwriting that was read a letter or two wrong. When nothing on the shelf has the words exactly, the library looks again for whole words one letter off, or two in longer words, and marks the near word in each page's snippet. Find in Notebook does the same when nothing matches.
 - A shape the lasso holds on its own can be changed by its points. Lasso a line, arrow, rectangle, triangle, circle or ellipse drawn from Shapes or by holding the pen at the end of a stroke, and square tabs stand on its ends, corners or rim in place of the box's handles. Drag a line's end to change its length and direction, a rectangle's corner to resize it (it stays a rectangle, the opposite corner kept), a triangle's corner on its own, or a circle's rim to change its radius. While you drag, a tag shows the length and angle, the size or the radius, in centimetres or inches, and a line's end settles level, upright or at 45° when it comes near. Rectangles, triangles and ellipses keep the knob that turns them. Each drag is one Undo, and VoiceOver can step a tab. Hand-drawn ink, and more than one stroke, keep the box.
-- A notebook, or several, can be saved whole to one file and brought into LunarNotes on another device. Hold a notebook and choose Export as LunarNotes Notebook, or choose Select and then Export › As LunarNotes Notebooks. In the editor it is Export › LunarNotes Notebook…. The file holds every page with its ink, pictures, recordings and flashcards. To bring one in, open it with LunarNotes from Files or AirDrop, or choose Import Notebooks… in the library's New menu. Nothing in the library is replaced: a notebook that differs from the one you have comes in beside it as a copy, and one waiting in Recently Deleted is put back on the shelf.
+- A notebook, or several, can be saved whole to one file and brought into Lunar Notes on another device. Hold a notebook and choose Export as Lunar Notes Notebook, or choose Select and then Export › As Lunar Notes Notebooks. In the editor it is Export › Lunar Notes Notebook…. The file holds every page with its ink, pictures, recordings and flashcards. To bring one in, open it with Lunar Notes from Files or AirDrop, or choose Import Notebooks… in the library's New menu. Nothing in the library is replaced: a notebook that differs from the one you have comes in beside it as a copy, and one waiting in Recently Deleted is put back on the shelf.
 - Settings shows how far a backup or a restore has got. Under the Backup rows a line counts the notebooks, such as "Restoring 4 of 8 notebooks", over a row of ticks that fill in as it goes. With a single notebook the row keeps its small busy mark.
 
 ### Changed
@@ -36,7 +36,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - The library comes up sooner after a launch, and a notebook opens sooner, most of all the first one after a launch.
 - After a pinch out on a large whiteboard, its ink is drawn sharp straight away. Before, it could stay blank or blurred for a few seconds.
 - A notebook left open when the app closed is ready to write on sooner at the next launch.
-- With notebooks selected in the library, Export as PDFs is now Export, which offers As PDFs and As LunarNotes Notebooks.
+- With notebooks selected in the library, Export as PDFs is now Export, which offers As PDFs and As Lunar Notes Notebooks.
 - Backing up a large library takes about half the time. The backup file is a little larger: about 1% for a library of PDFs, recordings and pictures, and up to a third for one of handwriting alone. Backups made by earlier builds restore as before.
 
 ### Fixed
@@ -66,9 +66,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 ### Fixed
 
 - On an iPhone Duo, Ruler, Shapes and Handwriting to Text can be reached from a Tools plate after Lasso in the rail or in the band across the top. Its card has Ruler, Shapes, Handwriting to Text and Zoom Window, then Picture, Text Box, Sticker, Link and Study Tape, and the plate turns mustard while Ruler, Shapes or Handwriting to Text is on. The shapes stand in a column beside the rail, or in a row under the band. Before, these were only shortcuts in the tray, which the Duo doesn't have.
-- Closing a sheet in a notebook, such as the Whiteboard Guide or Pages, and tapping beside it straight away no longer drops you back to the library without saving. If iOS ever closes a notebook some other way, LunarNotes saves it first.
+- Closing a sheet in a notebook, such as the Whiteboard Guide or Pages, and tapping beside it straight away no longer drops you back to the library without saving. If iOS ever closes a notebook some other way, Lunar Notes saves it first.
 - On a folded iPhone Duo with a large text size, holding a shelf's tab in the column shows its whole name, as the column's buttons already did, and the word in the search field over the shelf is no longer cut off.
-- On an iPhone Duo opened out, LunarNotes no longer freezes while you scroll between pages, which happened most when zoomed out. iOS 27 shrinks the bar at the top as you scroll, the pages scrolled back to keep their place on the screen, and the bar came back for that, over and over, until LunarNotes stopped answering and could only be closed. The editor's bar now stays as it is.
+- On an iPhone Duo opened out, Lunar Notes no longer freezes while you scroll between pages, which happened most when zoomed out. iOS 27 shrinks the bar at the top as you scroll, the pages scrolled back to keep their place on the screen, and the bar came back for that, over and over, until Lunar Notes stopped answering and could only be closed. The editor's bar now stays as it is.
 - On a folded iPhone Duo, a recording started from More can be stopped from the rail, where a Stop button stands while it runs. Before, the only way to stop it was to leave the notebook.
 - On an iPhone Duo, notices such as "One finger writes" come down under the notebook's title and page number instead of behind them.
 - A shape drawn from the Shapes strip starts exactly where the pen touches the page. Before, it started a little way along the drag, about 10 points, and further the faster you drew. A line or arrow drawn nearly level or upright is now straightened by moving its end, so its start stays where you began, and a rectangle or triangle is drawn starting from the corner you began at.
@@ -78,7 +78,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ### Added
 
-- A PDF shared to LunarNotes, opened from Files or dropped on its icon can go into a notebook you already have. A card asks where it goes: New Notebook comes first and does what it always did, then the four notebooks you opened last, and Another Notebook… lists the rest with a search. The pages go after the notebook's last page, several PDFs in the order they came, and Open on the slip goes to the first of them. Tap away from the card and nothing is imported. With no notebook yet the PDF becomes one without asking. A PDF dropped on a shelf, and Import PDF, are as before.
+- A PDF shared to Lunar Notes, opened from Files or dropped on its icon can go into a notebook you already have. A card asks where it goes: New Notebook comes first and does what it always did, then the four notebooks you opened last, and Another Notebook… lists the rest with a search. The pages go after the notebook's last page, several PDFs in the order they came, and Open on the slip goes to the first of them. Tap away from the card and nothing is imported. With no notebook yet the PDF becomes one without asking. A PDF dropped on a shelf, and Import PDF, are as before.
 - The editor's ⋯ › View card has System, Light and Dark and a Keep Paper Light row, the same choices as Settings › Appearance, so the look can be changed without leaving a notebook. The pages that are open change at once, paper and ink together. Keep Paper Light is dimmed while the app is light, where paper is light anyway.
 - Change Area in the editor of a flashcard made from study tape opens its page under the crop frame, to choose how much of the page the card shows. Both sides are cut again when you save. It works on cards you already have, while the page and its tape are still there.
 - Finishing a flashcard sitting shows a slip with the cards you studied, how many you knew the first time, and the days of this week you studied. The study days are kept with the writing history, which Settings › Writing History turns off or clears.
@@ -102,8 +102,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - A text box of one line keeps its size and its type when it is moved, turned or pinched, and its corner handle makes it smaller as well as larger. Before, any touch set small type back to about 19 pt and widened the box, which undid a size chosen in Text Style, and the box could not be made smaller. A drag past the smallest or largest type now stops there with the box's shape kept.
 - The handles of a picture, a sticker, a text box, a link and a strip of tape stay on the page. One whose place is past the page's edge slides along its side of the box to the edge, and a text box's knob stands under the box where the bar over the first page would cover it. Before, a handle past the edge was cut off and could not be touched, so a text box grown as wide as the page could not be resized again.
 - The New menu opens under New after the iPad is turned, or the sidebar is hidden or shown. Before, its card could open in the top-left corner of the screen, over the sidebar, and kept opening there. A menu or panel that is open when its button moves, as when the iPad is turned, now goes with the button.
-- A button whose options or menu are opened with a click of a trackpad or mouse loses its highlight when they close, and keeps its place when you leave LunarNotes and come back. Before, the highlight stayed on the button, and after a visit to the Home Screen the button could be drawn in a corner: a pen at the start of the tool tray with its own slot left empty, the eraser's icon at the top left of the screen, or the notebook's title over the back button. It stayed that way until the tools were hidden and shown again.
-- The launch animation plays through again when LunarNotes opens to the library. Since build 6 its tiles were sent off the moment the library was ready, so they flashed past or never showed.
+- A button whose options or menu are opened with a click of a trackpad or mouse loses its highlight when they close, and keeps its place when you leave Lunar Notes and come back. Before, the highlight stayed on the button, and after a visit to the Home Screen the button could be drawn in a corner: a pen at the start of the tool tray with its own slot left empty, the eraser's icon at the top left of the screen, or the notebook's title over the back button. It stayed that way until the tools were hidden and shown again.
+- The launch animation plays through again when Lunar Notes opens to the library. Since build 6 its tiles were sent off the moment the library was ready, so they flashed past or never showed.
 
 ## [1.0.0-build.7] - 2026-11-17
 
@@ -111,7 +111,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 - Text boxes set formulas written in LaTeX: `$…$` or `\(…\)` within a line, and `$$…$$` or `\[…\]` set larger, with fractions, roots, sums, integrals, matrices and cases. The box shows the source while you type in it. A formula it can't read stays as typed, prices such as "$5 or $10" are left alone, and `\$` writes a dollar sign. VoiceOver reads a formula as it is said, such as "x squared" or "1 over 2", not as its source.
 - Favourite notebooks stand first on each shelf in All notebooks, folders, tags and smart shelves, in the order chosen, with the rest after them. Search results, Favourites and Recently Deleted are as before.
-- LunarNotes runs on the Mac, on macOS 26 or later. The app's bar is the top of the window, beside the traffic lights, and a right-click opens the menus a held tap opens on the iPad. The pointer draws from the start and the Apple Pencil's settings are left out. Messages and notes say Mac and point to System Settings, in English, French, German and Spanish.
+- Lunar Notes runs on the Mac, on macOS 26 or later. The app's bar is the top of the window, beside the traffic lights, and a right-click opens the menus a held tap opens on the iPad. The pointer draws from the start and the Apple Pencil's settings are left out. Messages and notes say Mac and point to System Settings, in English, French, German and Spanish.
 - Ink the lasso has caught can be resized, stretched and turned. Its box has a tab on each corner that resizes it in proportion, a bar on each side that stretches it one way, and a knob that turns it, settling on the quarter turns. Lines grow and shrink with a resize and keep their thickness in a stretch. The Pencil and a finger both work the handles, each drag is one undo step, and VoiceOver steps them.
 - A PDF that came with a table of contents has a Contents tab in the page navigator. Chapters fold, the one you are in is open and marked, and a tap goes to its page. Before, the contents were a flat list at the foot of the Outline tab.
 - The eraser has a Highlighter Only switch. With it on, the eraser takes highlighter, whole strokes or part of one, and leaves the writing under it.
@@ -139,7 +139,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 ### Added
 
 - Pages can be shown one at a time, turned with a swipe left or right, from ⋯ › Pages › One Page at a Time. Writing, find, select and the zoom window all work as before, and Continuous brings the scrolling stack back. The choice is kept for every notebook.
-- A PDF can be shared to LunarNotes from Files or another app, dragged from Files onto the shelf, or dropped on LunarNotes's icon in the Dock. It comes in as Import PDF does, into the shelf on show, asking for a password if it has one and saying so if it can't be read. The original file is left where it was.
+- A PDF can be shared to Lunar Notes from Files or another app, dragged from Files onto the shelf, or dropped on Lunar Notes's icon in the Dock. It comes in as Import PDF does, into the shelf on show, asking for a password if it has one and saying so if it can't be read. The original file is left where it was.
 - Add Notebooks… puts notebooks you already have on a shelf. It is in the shelf's held menu in the sidebar, in New's choices while the shelf is on show, and on the shelf while it is empty. It lists the notebooks not on that shelf, those on no shelf first, and a search narrows them by title, tag or shelf. The ones you tick move together, and Undo puts them back.
 - Move to Shelf, beside Tags… in the editor's ⋯ menu and in a tab's held menu, moves the open notebook onto any shelf or off them all.
 - A notebook dragged over a shelf in the sidebar and held there opens that shelf, so it can be dropped among the notebooks on it. On a folded iPhone Duo a notebook can be dropped on a shelf's tab.
@@ -159,9 +159,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ### Added
 
-- A password-protected PDF now opens with its password. Import it or insert it and LunarNotes asks for the password, again if it's wrong, or you can skip it. The notebook keeps the PDF without its lock, so it opens, exports and syncs like any other, and the password isn't kept.
+- A password-protected PDF now opens with its password. Import it or insert it and Lunar Notes asks for the password, again if it's wrong, or you can skip it. The notebook keeps the PDF without its lock, so it opens, exports and syncs like any other, and the password isn't kept.
 - Importing a large PDF, or several, shows how far it has got at the foot of the shelf.
-- LunarNotes runs on iPhone as well as iPad, with the same library and iCloud sync, so a notebook written on one opens on the other.
+- Lunar Notes runs on iPhone as well as iPad, with the same library and iCloud sync, so a notebook written on one opens on the other.
 - On iPhone a finger draws and two fingers scroll and zoom, and the first time a finger writes a note says so. Once an Apple Pencil touches the pages, it works as on an iPad: only the Pencil draws, and Settings shows its choices.
 - On iPhone the page sits right under the bar, and Add Page fills the room under the last page. The Continue Writing book spans the screen, and the list's sort tabs close up so no name breaks.
 - On a folded iPhone Duo the library's places are tabs down the right-hand column, with New at the top and Settings at the foot. In the editor the same column holds back, Undo, Redo, the pens, Eraser, Lasso, Add and More, and the title and page count sit over the top of the page.
@@ -242,7 +242,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - iCloud sync uses less space and data. It downloads only what changed, leaves uploaded pictures, PDFs and recordings in iCloud, compares files by content rather than date, and no longer waits a minute offline before sending.
 - Dark Paper in Dark Mode is now Keep Paper Light, in Settings › Appearance. Exports always keep the page's own colours.
 - The language picked in a recording's transcript is now for that recording only.
-- A notebook made with a newer version of LunarNotes can now go into Recently Deleted and come back out.
+- A notebook made with a newer version of Lunar Notes can now go into Recently Deleted and come back out.
 - A notebook deleted for good on another iPad now goes into Recently Deleted here, unless it was in there already.
 - On a Mac, fingers and the pointer draw from the start.
 - A recording carries on when the iPad locks or you switch apps. In a locked notebook it still stops when the iPad locks.
@@ -261,7 +261,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - In the zoom window, Next Line on Cornell and Checklist paper now moves down by one rule, so writing stays on the lines.
 - Today's events on a journal page are no longer replaced on a new day once you have edited them.
 - A notebook you close no longer stays in memory until the app quits.
-- A recording is kept if LunarNotes quits, crashes or runs out of battery before Stop. It appears the next time the notebook opens.
+- A recording is kept if Lunar Notes quits, crashes or runs out of battery before Stop. It appears the next time the notebook opens.
 - If a recording stops without Stop, the editor says when and why.
 - The first time a finger tries to draw when only the Pencil draws, a notice explains why, with a Let Fingers Draw button.
 - A resting palm or thumb no longer spoils draw and hold.
@@ -348,7 +348,7 @@ The first build for TestFlight testers. No accounts, no ads and no tracking.
 
 ### Changed
 
-- The app is now called LunarNotes. Notebooks and backups from before the rename still open.
+- The app is now called Lunar Notes. Notebooks and backups from before the rename still open.
 
 [Unreleased]: https://github.com/yasuda-dev/Lunar-Notes/compare/v1.0.0-build.10...HEAD
 [1.0.0-build.10]: https://github.com/yasuda-dev/Lunar-Notes/compare/v1.0.0-build.9...v1.0.0-build.10

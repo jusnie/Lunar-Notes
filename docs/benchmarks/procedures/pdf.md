@@ -1,6 +1,6 @@
 # PDF handling and document management
 
-How quickly LunarNotes imports, opens, marks up and exports a PDF, and whether the export comes out right. Test class: `LunarNotesTests/Bench/PDFBench.swift`, fixtures in `PDFBenchFixture.swift`.
+How quickly Lunar Notes imports, opens, marks up and exports a PDF, and whether the export comes out right. Test class: `LunarNotesTests/Bench/PDFBench.swift`, fixtures in `PDFBenchFixture.swift`.
 
 ## What a run does
 
@@ -45,7 +45,7 @@ Every check is `successes out of attempts`; a failure is described in a sentence
 
 The same through xcodebuild:
 
-    TEST_RUNNER_LUNARNOTES_BENCH=1 NSUnbufferedIO=YES xcodebuild test -project LunarNotes.xcodeproj -scheme LunarNotes -destination '<destination>' -parallel-testing-enabled NO -only-testing:LunarNotesTests/PDFBench
+    TEST_RUNNER_LUNARNOTES_BENCH=1 NSUnbufferedIO=YES xcodebuild test -project LunarNotes.xcodeproj -scheme Lunar Notes -destination '<destination>' -parallel-testing-enabled NO -only-testing:LunarNotesTests/PDFBench
 
 Each `BENCH` line is printed in the log. Set `TEST_RUNNER_LUNARNOTES_BENCH_KEEP=<folder>` to keep each run's exported PDF there.
 

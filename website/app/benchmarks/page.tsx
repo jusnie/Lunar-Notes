@@ -9,7 +9,7 @@ import styles from './benchmarks.module.css'
 export const metadata: Metadata = {
   title: 'Benchmarks',
   description:
-    'How quickly LunarNotes opens, whether a handwritten phrase can be found later, and whether notes survive a cut-short save, a backup and a restore. Each figure links to its method and full results on GitHub.',
+    'How quickly Lunar Notes opens, whether a handwritten phrase can be found later, and whether notes survive a cut-short save, a backup and a restore. Each figure links to its method and full results on GitHub.',
 }
 
 export default function Benchmarks() {
@@ -23,7 +23,7 @@ export default function Benchmarks() {
     <div className={`wrap ${styles.page}`}>
       <SectionHeading as="h1" eyebrow="Benchmarks" title="Can you rely on it for a semester?">
         <p>
-          How quickly LunarNotes opens, whether you can find a handwritten phrase later, and whether your notes survive a
+          How quickly Lunar Notes opens, whether you can find a handwritten phrase later, and whether your notes survive a
           cut-short save. Each figure links to its method and full results on GitHub.
         </p>
       </SectionHeading>

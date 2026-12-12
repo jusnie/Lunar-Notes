@@ -1,6 +1,6 @@
 # Security
 
-LunarNotes keeps your notes on your iPad, and in your own iCloud if you turn sync on. If you find a way for them to reach anyone else, or a way past a notebook lock, please report it privately.
+Lunar Notes keeps your notes on your iPad, and in your own iCloud if you turn sync on. If you find a way for them to reach anyone else, or a way past a notebook lock, please report it privately.
 
 ## Supported versions
 
@@ -32,6 +32,6 @@ Not security problems:
 
 ## What happens next
 
-LunarNotes has one owner and developer, Yasuda ([@yasuda-dev](https://github.com/yasuda-dev)), working on it alongside other things. Expect a first reply within two weeks. You'll hear how it's going in the report, and before anything is made public.
+Lunar Notes has one owner and developer, Yasuda ([@yasuda-dev](https://github.com/yasuda-dev)), working on it alongside other things. Expect a first reply within two weeks. You'll hear how it's going in the report, and before anything is made public.
 
 Please keep the problem private until a fix is out. If you'd like credit in the advisory, say how you'd like to be named.

@@ -102,7 +102,7 @@ struct EditorScreen: View {
             Task { await open() }
         }
         .notice("Your latest changes aren't saved yet", isPresented: Binding(isPresent: $unsavedReason),
-                message: Text("LunarNotes couldn't write to this device: \(unsavedReason ?? ""). If you close now, it keeps trying in the background, but changes that haven't been saved are lost if the app quits first.")) {
+                message: Text("Lunar Notes couldn't write to this device: \(unsavedReason ?? ""). If you close now, it keeps trying in the background, but changes that haven't been saved are lost if the app quits first.")) {
             Button("Keep Editing", role: .cancel) {}
             Button("Close Anyway", role: .destructive) { closeWhileSaving() }
             Button("Try Again") { close() }

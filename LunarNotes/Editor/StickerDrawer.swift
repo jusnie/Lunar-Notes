@@ -26,7 +26,7 @@ struct StickerDrawer: View {
                             ForEach(Array(own.enumerated()), id: \.element.id) { index, sticker in ownTile(sticker, number: own.count - index) }
                         }
                         if own.isEmpty {
-                            Text("Pick a photo and LunarNotes lifts its subject out as a sticker you can use in any notebook.")
+                            Text("Pick a photo and Lunar Notes lifts its subject out as a sticker you can use in any notebook.")
                                 .font(.footnote)
                                 .foregroundStyle(Color.textSecondary)
                         }
@@ -61,7 +61,7 @@ struct StickerDrawer: View {
         }
         .task { await reload() }
         .notice("No Subject Found", isPresented: Binding(isPresent: $uncut),
-                message: Text("LunarNotes couldn't find a clear subject to lift out of this photo. You can use the whole photo as a sticker instead.")) {
+                message: Text("Lunar Notes couldn't find a clear subject to lift out of this photo. You can use the whole photo as a sticker instead.")) {
             Button("Cancel", role: .cancel) {}
             Button("Use Whole Photo") { if let uncut { keepWhole(uncut) } }
         }

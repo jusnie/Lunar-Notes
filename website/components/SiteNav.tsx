@@ -47,9 +47,9 @@ export function SiteNav() {
   return (
     <header className={styles.bar}>
       <div className={`wrap ${styles.inner}`}>
-        <Link href="/" className={styles.brand} aria-label="LunarNotes, home">
+        <Link href="/" className={styles.brand} aria-label="Lunar Notes, home">
           <img src={asset('/lunar-notes-icon-32.webp')} srcSet={iconSet} sizes="32px" alt="" width={32} height={32} className={styles.icon} />
-          <span className={styles.name}>LunarNotes</span>
+          <span className={styles.name}>Lunar Notes</span>
         </Link>
 
         <nav className={styles.links} aria-label="Site">

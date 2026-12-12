@@ -1,6 +1,34 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
+    "Lunar Notes" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lunar Notes"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lunar Notes"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lunar Notes"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lunar Notes"
+          }
+        }
+      }
+    },
     "Easier" : {
       "localizations" : {
         "de" : {
@@ -5840,7 +5868,7 @@
         }
       }
     },
-    "%lld pages were made by a newer version of LunarNotes and are hidden here. They're kept unchanged." : {
+    "%lld pages were made by a newer version of Lunar Notes and are hidden here. They're kept unchanged." : {
       "localizations" : {
         "de" : {
           "variations" : {
@@ -5848,13 +5876,13 @@
               "one" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%lld Seite wurde mit einer neueren Version von LunarNotes erstellt und ist hier ausgeblendet. Sie bleibt unverändert erhalten."
+                  "value" : "%lld Seite wurde mit einer neueren Version von Lunar Notes erstellt und ist hier ausgeblendet. Sie bleibt unverändert erhalten."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%lld Seiten wurden mit einer neueren Version von LunarNotes erstellt und sind hier ausgeblendet. Sie bleiben unverändert erhalten."
+                  "value" : "%lld Seiten wurden mit einer neueren Version von Lunar Notes erstellt und sind hier ausgeblendet. Sie bleiben unverändert erhalten."
                 }
               }
             }
@@ -5866,13 +5894,13 @@
               "one" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%lld page was made by a newer version of LunarNotes and is hidden here. It's kept unchanged."
+                  "value" : "%lld page was made by a newer version of Lunar Notes and is hidden here. It's kept unchanged."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%lld pages were made by a newer version of LunarNotes and are hidden here. They're kept unchanged."
+                  "value" : "%lld pages were made by a newer version of Lunar Notes and are hidden here. They're kept unchanged."
                 }
               }
             }
@@ -5884,13 +5912,13 @@
               "one" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%lld página se creó con una versión más reciente de LunarNotes y aquí está oculta. Se conserva sin cambios."
+                  "value" : "%lld página se creó con una versión más reciente de Lunar Notes y aquí está oculta. Se conserva sin cambios."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%lld páginas se crearon con una versión más reciente de LunarNotes y aquí están ocultas. Se conservan sin cambios."
+                  "value" : "%lld páginas se crearon con una versión más reciente de Lunar Notes y aquí están ocultas. Se conservan sin cambios."
                 }
               }
             }
@@ -5902,13 +5930,13 @@
               "one" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%lld page a été créée avec une version plus récente de LunarNotes et est masquée ici. Elle est conservée telle quelle."
+                  "value" : "%lld page a été créée avec une version plus récente de Lunar Notes et est masquée ici. Elle est conservée telle quelle."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%lld pages ont été créées avec une version plus récente de LunarNotes et sont masquées ici. Elles sont conservées telles quelles."
+                  "value" : "%lld pages ont été créées avec une version plus récente de Lunar Notes et sont masquées ici. Elles sont conservées telles quelles."
                 }
               }
             }
@@ -9130,24 +9158,24 @@
         }
       }
     },
-    "Allow LunarNotes to use the camera in System Settings › Privacy & Security › Camera to take photos for your pages." : {
+    "Allow Lunar Notes to use the camera in System Settings › Privacy & Security › Camera to take photos for your pages." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Erlaube LunarNotes unter Systemeinstellungen › Datenschutz & Sicherheit › Kamera, die Kamera zu verwenden, um Fotos für deine Seiten aufzunehmen."
+            "value" : "Erlaube Lunar Notes unter Systemeinstellungen › Datenschutz & Sicherheit › Kamera, die Kamera zu verwenden, um Fotos für deine Seiten aufzunehmen."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Permite que LunarNotes use la cámara en Ajustes del Sistema › Privacidad y seguridad › Cámara para hacer fotos para tus páginas."
+            "value" : "Permite que Lunar Notes use la cámara en Ajustes del Sistema › Privacidad y seguridad › Cámara para hacer fotos para tus páginas."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autorisez LunarNotes à utiliser la caméra dans Réglages Système › Confidentialité et sécurité › Caméra pour prendre des photos pour vos pages."
+            "value" : "Autorisez Lunar Notes à utiliser la caméra dans Réglages Système › Confidentialité et sécurité › Caméra pour prendre des photos pour vos pages."
           }
         }
       }
@@ -9630,24 +9658,24 @@
         }
       }
     },
-    "As LunarNotes Notebooks" : {
+    "As Lunar Notes Notebooks" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Als LunarNotes-Notizbücher"
+            "value" : "Als Lunar Notes-Notizbücher"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Como cuadernos de LunarNotes"
+            "value" : "Como cuadernos de Lunar Notes"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En carnets LunarNotes"
+            "value" : "En carnets Lunar Notes"
           }
         }
       }
@@ -12234,24 +12262,24 @@
         }
       }
     },
-    "Couldn't save your latest changes. LunarNotes will keep trying; nothing has been lost." : {
+    "Couldn't save your latest changes. Lunar Notes will keep trying; nothing has been lost." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Deine letzten Änderungen konnten nicht gesichert werden. LunarNotes versucht es weiter. Es ist nichts verloren gegangen."
+            "value" : "Deine letzten Änderungen konnten nicht gesichert werden. Lunar Notes versucht es weiter. Es ist nichts verloren gegangen."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No se pudieron guardar tus últimos cambios. LunarNotes seguirá intentándolo; no se ha perdido nada."
+            "value" : "No se pudieron guardar tus últimos cambios. Lunar Notes seguirá intentándolo; no se ha perdido nada."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Impossible d’enregistrer vos dernières modifications. LunarNotes va réessayer ; rien n’a été perdu."
+            "value" : "Impossible d’enregistrer vos dernières modifications. Lunar Notes va réessayer ; rien n’a été perdu."
           }
         }
       }
@@ -14589,46 +14617,46 @@
         }
       }
     },
-    "Each notebook is copied whole to your private iCloud storage and from there to your other devices, with your folders, smart shelves, stickers and pens. A notebook open here is sent a few seconds after you stop writing, and one open on another device then shows the newer version, unless it has changes of its own. If one was changed on two devices before they could sync, the newer version is kept and the older is saved beside it as a conflicted copy. Writing history is not synced. Turning sync off leaves the copy in iCloud. To remove it, turn sync off on every device, then delete LunarNotes's data in Settings › your name › iCloud." : {
+    "Each notebook is copied whole to your private iCloud storage and from there to your other devices, with your folders, smart shelves, stickers and pens. A notebook open here is sent a few seconds after you stop writing, and one open on another device then shows the newer version, unless it has changes of its own. If one was changed on two devices before they could sync, the newer version is kept and the older is saved beside it as a conflicted copy. Writing history is not synced. Turning sync off leaves the copy in iCloud. To remove it, turn sync off on every device, then delete Lunar Notes's data in Settings › your name › iCloud." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jedes Notizbuch wird als Ganzes in deinen privaten iCloud-Speicher kopiert und von dort auf deine anderen Geräte, zusammen mit deinen Ordnern, intelligenten Regalen, Stickern und Stiften. Ein hier geöffnetes Notizbuch wird einige Sekunden, nachdem du aufhörst zu schreiben, gesendet, und ist es auf einem anderen Gerät geöffnet, zeigt es dort die neuere Version, sofern es dort keine eigenen Änderungen hat. Wurde eines auf zwei Geräten geändert, bevor sie synchronisieren konnten, bleibt die neuere Version erhalten und die ältere wird als Konfliktkopie daneben gesichert. Der Schreibverlauf wird nicht synchronisiert. Wenn du die Synchronisierung ausschaltest, bleibt die Kopie in iCloud. Um sie zu entfernen, schalte die Synchronisierung auf jedem Gerät aus und lösche dann die Daten von LunarNotes unter Einstellungen › dein Name › iCloud."
+            "value" : "Jedes Notizbuch wird als Ganzes in deinen privaten iCloud-Speicher kopiert und von dort auf deine anderen Geräte, zusammen mit deinen Ordnern, intelligenten Regalen, Stickern und Stiften. Ein hier geöffnetes Notizbuch wird einige Sekunden, nachdem du aufhörst zu schreiben, gesendet, und ist es auf einem anderen Gerät geöffnet, zeigt es dort die neuere Version, sofern es dort keine eigenen Änderungen hat. Wurde eines auf zwei Geräten geändert, bevor sie synchronisieren konnten, bleibt die neuere Version erhalten und die ältere wird als Konfliktkopie daneben gesichert. Der Schreibverlauf wird nicht synchronisiert. Wenn du die Synchronisierung ausschaltest, bleibt die Kopie in iCloud. Um sie zu entfernen, schalte die Synchronisierung auf jedem Gerät aus und lösche dann die Daten von Lunar Notes unter Einstellungen › dein Name › iCloud."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cada cuaderno se copia entero en tu almacenamiento privado de iCloud y, desde allí, en tus otros dispositivos, junto con tus carpetas, estantes inteligentes, pegatinas y bolígrafos. Un cuaderno abierto aquí se envía unos segundos después de que dejes de escribir, y si está abierto en otro dispositivo, allí muestra la versión más reciente, salvo que tenga cambios propios. Si se modificó en dos dispositivos antes de que pudieran sincronizarse, se conserva la versión más reciente y la anterior se guarda a su lado como copia en conflicto. El historial de escritura no se sincroniza. Al desactivar la sincronización, la copia se queda en iCloud. Para eliminarla, desactiva la sincronización en todos los dispositivos y luego borra los datos de LunarNotes en Ajustes › tu nombre › iCloud."
+            "value" : "Cada cuaderno se copia entero en tu almacenamiento privado de iCloud y, desde allí, en tus otros dispositivos, junto con tus carpetas, estantes inteligentes, pegatinas y bolígrafos. Un cuaderno abierto aquí se envía unos segundos después de que dejes de escribir, y si está abierto en otro dispositivo, allí muestra la versión más reciente, salvo que tenga cambios propios. Si se modificó en dos dispositivos antes de que pudieran sincronizarse, se conserva la versión más reciente y la anterior se guarda a su lado como copia en conflicto. El historial de escritura no se sincroniza. Al desactivar la sincronización, la copia se queda en iCloud. Para eliminarla, desactiva la sincronización en todos los dispositivos y luego borra los datos de Lunar Notes en Ajustes › tu nombre › iCloud."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chaque carnet est copié en entier dans votre espace de stockage iCloud privé, puis de là vers vos autres appareils, avec vos dossiers, étagères intelligentes, autocollants et stylos. Un carnet ouvert ici est envoyé quelques secondes après que vous avez cessé d’écrire, et s’il est ouvert sur un autre appareil, il y affiche la version la plus récente, sauf s’il a des modifications qui lui sont propres. S’il a été modifié sur deux appareils avant qu’ils aient pu se synchroniser, la version la plus récente est conservée et l’ancienne est enregistrée à côté sous forme de copie en conflit. L’historique d’écriture n’est pas synchronisé. Désactiver la synchronisation laisse la copie dans iCloud. Pour la supprimer, désactivez la synchronisation sur chaque appareil, puis supprimez les données d’LunarNotes dans Réglages › votre nom › iCloud."
+            "value" : "Chaque carnet est copié en entier dans votre espace de stockage iCloud privé, puis de là vers vos autres appareils, avec vos dossiers, étagères intelligentes, autocollants et stylos. Un carnet ouvert ici est envoyé quelques secondes après que vous avez cessé d’écrire, et s’il est ouvert sur un autre appareil, il y affiche la version la plus récente, sauf s’il a des modifications qui lui sont propres. S’il a été modifié sur deux appareils avant qu’ils aient pu se synchroniser, la version la plus récente est conservée et l’ancienne est enregistrée à côté sous forme de copie en conflit. L’historique d’écriture n’est pas synchronisé. Désactiver la synchronisation laisse la copie dans iCloud. Pour la supprimer, désactivez la synchronisation sur chaque appareil, puis supprimez les données d’Lunar Notes dans Réglages › votre nom › iCloud."
           }
         }
       }
     },
-    "Each notebook is copied whole to your private iCloud storage and from there to your other devices, with your folders, smart shelves, stickers and pens. A notebook open here is sent a few seconds after you stop writing, and one open on another device then shows the newer version, unless it has changes of its own. If one was changed on two devices before they could sync, the newer version is kept and the older is saved beside it as a conflicted copy. Writing history is not synced. Turning sync off leaves the copy in iCloud. To remove it, turn sync off on every device, then delete LunarNotes's data in System Settings › your name › iCloud." : {
+    "Each notebook is copied whole to your private iCloud storage and from there to your other devices, with your folders, smart shelves, stickers and pens. A notebook open here is sent a few seconds after you stop writing, and one open on another device then shows the newer version, unless it has changes of its own. If one was changed on two devices before they could sync, the newer version is kept and the older is saved beside it as a conflicted copy. Writing history is not synced. Turning sync off leaves the copy in iCloud. To remove it, turn sync off on every device, then delete Lunar Notes's data in System Settings › your name › iCloud." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jedes Notizbuch wird als Ganzes in deinen privaten iCloud-Speicher kopiert und von dort auf deine anderen Geräte, zusammen mit deinen Ordnern, intelligenten Regalen, Stickern und Stiften. Ein hier geöffnetes Notizbuch wird einige Sekunden, nachdem du aufhörst zu schreiben, gesendet, und ist es auf einem anderen Gerät geöffnet, zeigt es dort die neuere Version, sofern es dort keine eigenen Änderungen hat. Wurde eines auf zwei Geräten geändert, bevor sie synchronisieren konnten, bleibt die neuere Version erhalten und die ältere wird als Konfliktkopie daneben gesichert. Der Schreibverlauf wird nicht synchronisiert. Wenn du die Synchronisierung ausschaltest, bleibt die Kopie in iCloud. Um sie zu entfernen, schalte die Synchronisierung auf jedem Gerät aus und lösche dann die Daten von LunarNotes unter Systemeinstellungen › dein Name › iCloud."
+            "value" : "Jedes Notizbuch wird als Ganzes in deinen privaten iCloud-Speicher kopiert und von dort auf deine anderen Geräte, zusammen mit deinen Ordnern, intelligenten Regalen, Stickern und Stiften. Ein hier geöffnetes Notizbuch wird einige Sekunden, nachdem du aufhörst zu schreiben, gesendet, und ist es auf einem anderen Gerät geöffnet, zeigt es dort die neuere Version, sofern es dort keine eigenen Änderungen hat. Wurde eines auf zwei Geräten geändert, bevor sie synchronisieren konnten, bleibt die neuere Version erhalten und die ältere wird als Konfliktkopie daneben gesichert. Der Schreibverlauf wird nicht synchronisiert. Wenn du die Synchronisierung ausschaltest, bleibt die Kopie in iCloud. Um sie zu entfernen, schalte die Synchronisierung auf jedem Gerät aus und lösche dann die Daten von Lunar Notes unter Systemeinstellungen › dein Name › iCloud."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cada cuaderno se copia entero en tu almacenamiento privado de iCloud y, desde allí, en tus otros dispositivos, junto con tus carpetas, estantes inteligentes, pegatinas y bolígrafos. Un cuaderno abierto aquí se envía unos segundos después de que dejes de escribir, y si está abierto en otro dispositivo, allí muestra la versión más reciente, salvo que tenga cambios propios. Si se modificó en dos dispositivos antes de que pudieran sincronizarse, se conserva la versión más reciente y la anterior se guarda a su lado como copia en conflicto. El historial de escritura no se sincroniza. Al desactivar la sincronización, la copia se queda en iCloud. Para eliminarla, desactiva la sincronización en todos los dispositivos y luego borra los datos de LunarNotes en Ajustes del Sistema › tu nombre › iCloud."
+            "value" : "Cada cuaderno se copia entero en tu almacenamiento privado de iCloud y, desde allí, en tus otros dispositivos, junto con tus carpetas, estantes inteligentes, pegatinas y bolígrafos. Un cuaderno abierto aquí se envía unos segundos después de que dejes de escribir, y si está abierto en otro dispositivo, allí muestra la versión más reciente, salvo que tenga cambios propios. Si se modificó en dos dispositivos antes de que pudieran sincronizarse, se conserva la versión más reciente y la anterior se guarda a su lado como copia en conflicto. El historial de escritura no se sincroniza. Al desactivar la sincronización, la copia se queda en iCloud. Para eliminarla, desactiva la sincronización en todos los dispositivos y luego borra los datos de Lunar Notes en Ajustes del Sistema › tu nombre › iCloud."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chaque carnet est copié en entier dans votre espace de stockage iCloud privé, puis de là vers vos autres appareils, avec vos dossiers, étagères intelligentes, autocollants et stylos. Un carnet ouvert ici est envoyé quelques secondes après que vous avez cessé d’écrire, et s’il est ouvert sur un autre appareil, il y affiche la version la plus récente, sauf s’il a des modifications qui lui sont propres. S’il a été modifié sur deux appareils avant qu’ils aient pu se synchroniser, la version la plus récente est conservée et l’ancienne est enregistrée à côté sous forme de copie en conflit. L’historique d’écriture n’est pas synchronisé. Désactiver la synchronisation laisse la copie dans iCloud. Pour la supprimer, désactivez la synchronisation sur chaque appareil, puis supprimez les données d’LunarNotes dans Réglages Système › votre nom › iCloud."
+            "value" : "Chaque carnet est copié en entier dans votre espace de stockage iCloud privé, puis de là vers vos autres appareils, avec vos dossiers, étagères intelligentes, autocollants et stylos. Un carnet ouvert ici est envoyé quelques secondes après que vous avez cessé d’écrire, et s’il est ouvert sur un autre appareil, il y affiche la version la plus récente, sauf s’il a des modifications qui lui sont propres. S’il a été modifié sur deux appareils avant qu’ils aient pu se synchroniser, la version la plus récente est conservée et l’ancienne est enregistrée à côté sous forme de copie en conflit. L’historique d’écriture n’est pas synchronisé. Désactiver la synchronisation laisse la copie dans iCloud. Pour la supprimer, désactivez la synchronisation sur chaque appareil, puis supprimez les données d’Lunar Notes dans Réglages Système › votre nom › iCloud."
           }
         }
       }
@@ -15489,24 +15517,24 @@
         }
       }
     },
-    "Export as LunarNotes Notebook" : {
+    "Export as Lunar Notes Notebook" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Als LunarNotes-Notizbuch exportieren"
+            "value" : "Als Lunar Notes-Notizbuch exportieren"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Exportar como cuaderno de LunarNotes"
+            "value" : "Exportar como cuaderno de Lunar Notes"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Exporter en carnet LunarNotes"
+            "value" : "Exporter en carnet Lunar Notes"
           }
         }
       }
@@ -17865,24 +17893,24 @@
         }
       }
     },
-    "iCloud Drive didn't let LunarNotes reach its files: %@" : {
+    "iCloud Drive didn't let Lunar Notes reach its files: %@" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iCloud Drive hat LunarNotes nicht an seine Dateien gelassen: %@"
+            "value" : "iCloud Drive hat Lunar Notes nicht an seine Dateien gelassen: %@"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iCloud Drive no dejó que LunarNotes accediera a sus archivos: %@"
+            "value" : "iCloud Drive no dejó que Lunar Notes accediera a sus archivos: %@"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iCloud Drive n’a pas laissé LunarNotes accéder à ses fichiers : %@"
+            "value" : "iCloud Drive n’a pas laissé Lunar Notes accéder à ses fichiers : %@"
           }
         }
       }
@@ -17909,46 +17937,46 @@
         }
       }
     },
-    "iCloud isn't available. Sign in to iCloud and turn on iCloud Drive in Settings; this copy of LunarNotes also has to be built with the iCloud capability." : {
+    "iCloud isn't available. Sign in to iCloud and turn on iCloud Drive in Settings; this copy of Lunar Notes also has to be built with the iCloud capability." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iCloud ist nicht verfügbar. Melde dich bei iCloud an und aktiviere iCloud Drive in den Einstellungen. Außerdem muss diese Kopie von LunarNotes mit der iCloud-Funktion erstellt sein."
+            "value" : "iCloud ist nicht verfügbar. Melde dich bei iCloud an und aktiviere iCloud Drive in den Einstellungen. Außerdem muss diese Kopie von Lunar Notes mit der iCloud-Funktion erstellt sein."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iCloud no está disponible. Inicia sesión en iCloud y activa iCloud Drive en Ajustes; además, esta copia de LunarNotes debe estar compilada con la capacidad de iCloud."
+            "value" : "iCloud no está disponible. Inicia sesión en iCloud y activa iCloud Drive en Ajustes; además, esta copia de Lunar Notes debe estar compilada con la capacidad de iCloud."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iCloud n’est pas disponible. Connectez-vous à iCloud et activez iCloud Drive dans Réglages ; cette copie d’LunarNotes doit aussi être compilée avec la fonctionnalité iCloud."
+            "value" : "iCloud n’est pas disponible. Connectez-vous à iCloud et activez iCloud Drive dans Réglages ; cette copie d’Lunar Notes doit aussi être compilée avec la fonctionnalité iCloud."
           }
         }
       }
     },
-    "iCloud isn't available. Sign in to iCloud and turn on iCloud Drive in System Settings; this copy of LunarNotes also has to be built with the iCloud capability." : {
+    "iCloud isn't available. Sign in to iCloud and turn on iCloud Drive in System Settings; this copy of Lunar Notes also has to be built with the iCloud capability." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iCloud ist nicht verfügbar. Melde dich bei iCloud an und aktiviere iCloud Drive in den Systemeinstellungen. Außerdem muss diese Kopie von LunarNotes mit der iCloud-Funktion erstellt sein."
+            "value" : "iCloud ist nicht verfügbar. Melde dich bei iCloud an und aktiviere iCloud Drive in den Systemeinstellungen. Außerdem muss diese Kopie von Lunar Notes mit der iCloud-Funktion erstellt sein."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iCloud no está disponible. Inicia sesión en iCloud y activa iCloud Drive en Ajustes del Sistema; además, esta copia de LunarNotes debe estar compilada con la capacidad de iCloud."
+            "value" : "iCloud no está disponible. Inicia sesión en iCloud y activa iCloud Drive en Ajustes del Sistema; además, esta copia de Lunar Notes debe estar compilada con la capacidad de iCloud."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iCloud n’est pas disponible. Connectez-vous à iCloud et activez iCloud Drive dans Réglages Système ; cette copie d’LunarNotes doit aussi être compilée avec la fonctionnalité iCloud."
+            "value" : "iCloud n’est pas disponible. Connectez-vous à iCloud et activez iCloud Drive dans Réglages Système ; cette copie d’Lunar Notes doit aussi être compilée avec la fonctionnalité iCloud."
           }
         }
       }
@@ -18908,7 +18936,7 @@
         }
       }
     },
-    "It was saved by a newer version of LunarNotes. Update LunarNotes on this iPad to sync it." : {
+    "It was saved by a newer version of Lunar Notes. Update Lunar Notes on this iPad to sync it." : {
       "localizations" : {
         "de" : {
           "variations" : {
@@ -18916,31 +18944,31 @@
               "applevision" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Es wurde mit einer neueren Version von LunarNotes gesichert. Aktualisiere LunarNotes auf diesem iPad, um es zu synchronisieren."
+                  "value" : "Es wurde mit einer neueren Version von Lunar Notes gesichert. Aktualisiere Lunar Notes auf diesem iPad, um es zu synchronisieren."
                 }
               },
               "ipad" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Es wurde mit einer neueren Version von LunarNotes gesichert. Aktualisiere LunarNotes auf diesem iPad, um es zu synchronisieren."
+                  "value" : "Es wurde mit einer neueren Version von Lunar Notes gesichert. Aktualisiere Lunar Notes auf diesem iPad, um es zu synchronisieren."
                 }
               },
               "iphone" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Es wurde mit einer neueren Version von LunarNotes gesichert. Aktualisiere LunarNotes auf diesem iPhone, um es zu synchronisieren."
+                  "value" : "Es wurde mit einer neueren Version von Lunar Notes gesichert. Aktualisiere Lunar Notes auf diesem iPhone, um es zu synchronisieren."
                 }
               },
               "mac" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Es wurde mit einer neueren Version von LunarNotes gesichert. Aktualisiere LunarNotes auf diesem Mac, um es zu synchronisieren."
+                  "value" : "Es wurde mit einer neueren Version von Lunar Notes gesichert. Aktualisiere Lunar Notes auf diesem Mac, um es zu synchronisieren."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Es wurde mit einer neueren Version von LunarNotes gesichert. Aktualisiere LunarNotes auf diesem iPad, um es zu synchronisieren."
+                  "value" : "Es wurde mit einer neueren Version von Lunar Notes gesichert. Aktualisiere Lunar Notes auf diesem iPad, um es zu synchronisieren."
                 }
               }
             }
@@ -18952,31 +18980,31 @@
               "applevision" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "It was saved by a newer version of LunarNotes. Update LunarNotes on this iPad to sync it."
+                  "value" : "It was saved by a newer version of Lunar Notes. Update Lunar Notes on this iPad to sync it."
                 }
               },
               "ipad" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "It was saved by a newer version of LunarNotes. Update LunarNotes on this iPad to sync it."
+                  "value" : "It was saved by a newer version of Lunar Notes. Update Lunar Notes on this iPad to sync it."
                 }
               },
               "iphone" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "It was saved by a newer version of LunarNotes. Update LunarNotes on this iPhone to sync it."
+                  "value" : "It was saved by a newer version of Lunar Notes. Update Lunar Notes on this iPhone to sync it."
                 }
               },
               "mac" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "It was saved by a newer version of LunarNotes. Update LunarNotes on this Mac to sync it."
+                  "value" : "It was saved by a newer version of Lunar Notes. Update Lunar Notes on this Mac to sync it."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "It was saved by a newer version of LunarNotes. Update LunarNotes on this iPad to sync it."
+                  "value" : "It was saved by a newer version of Lunar Notes. Update Lunar Notes on this iPad to sync it."
                 }
               }
             }
@@ -18988,31 +19016,31 @@
               "applevision" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Se guardó con una versión más reciente de LunarNotes. Actualiza LunarNotes en este iPad para sincronizarlo."
+                  "value" : "Se guardó con una versión más reciente de Lunar Notes. Actualiza Lunar Notes en este iPad para sincronizarlo."
                 }
               },
               "ipad" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Se guardó con una versión más reciente de LunarNotes. Actualiza LunarNotes en este iPad para sincronizarlo."
+                  "value" : "Se guardó con una versión más reciente de Lunar Notes. Actualiza Lunar Notes en este iPad para sincronizarlo."
                 }
               },
               "iphone" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Se guardó con una versión más reciente de LunarNotes. Actualiza LunarNotes en este iPhone para sincronizarlo."
+                  "value" : "Se guardó con una versión más reciente de Lunar Notes. Actualiza Lunar Notes en este iPhone para sincronizarlo."
                 }
               },
               "mac" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Se guardó con una versión más reciente de LunarNotes. Actualiza LunarNotes en este Mac para sincronizarlo."
+                  "value" : "Se guardó con una versión más reciente de Lunar Notes. Actualiza Lunar Notes en este Mac para sincronizarlo."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Se guardó con una versión más reciente de LunarNotes. Actualiza LunarNotes en este iPad para sincronizarlo."
+                  "value" : "Se guardó con una versión más reciente de Lunar Notes. Actualiza Lunar Notes en este iPad para sincronizarlo."
                 }
               }
             }
@@ -19024,31 +19052,31 @@
               "applevision" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Il a été enregistré par une version plus récente d’LunarNotes. Mettez à jour LunarNotes sur cet iPad pour le synchroniser."
+                  "value" : "Il a été enregistré par une version plus récente d’Lunar Notes. Mettez à jour Lunar Notes sur cet iPad pour le synchroniser."
                 }
               },
               "ipad" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Il a été enregistré par une version plus récente d’LunarNotes. Mettez à jour LunarNotes sur cet iPad pour le synchroniser."
+                  "value" : "Il a été enregistré par une version plus récente d’Lunar Notes. Mettez à jour Lunar Notes sur cet iPad pour le synchroniser."
                 }
               },
               "iphone" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Il a été enregistré par une version plus récente d’LunarNotes. Mettez à jour LunarNotes sur cet iPhone pour le synchroniser."
+                  "value" : "Il a été enregistré par une version plus récente d’Lunar Notes. Mettez à jour Lunar Notes sur cet iPhone pour le synchroniser."
                 }
               },
               "mac" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Il a été enregistré par une version plus récente d’LunarNotes. Mettez à jour LunarNotes sur ce Mac pour le synchroniser."
+                  "value" : "Il a été enregistré par une version plus récente d’Lunar Notes. Mettez à jour Lunar Notes sur ce Mac pour le synchroniser."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Il a été enregistré par une version plus récente d’LunarNotes. Mettez à jour LunarNotes sur cet iPad pour le synchroniser."
+                  "value" : "Il a été enregistré par une version plus récente d’Lunar Notes. Mettez à jour Lunar Notes sur cet iPad pour le synchroniser."
                 }
               }
             }
@@ -19056,24 +19084,24 @@
         }
       }
     },
-    "It was saved by a newer version of LunarNotes. Update LunarNotes on this Mac to sync it." : {
+    "It was saved by a newer version of Lunar Notes. Update Lunar Notes on this Mac to sync it." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Es wurde mit einer neueren Version von LunarNotes gesichert. Aktualisiere LunarNotes auf diesem Mac, um es zu synchronisieren."
+            "value" : "Es wurde mit einer neueren Version von Lunar Notes gesichert. Aktualisiere Lunar Notes auf diesem Mac, um es zu synchronisieren."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se guardó con una versión más reciente de LunarNotes. Actualiza LunarNotes en este Mac para sincronizarlo."
+            "value" : "Se guardó con una versión más reciente de Lunar Notes. Actualiza Lunar Notes en este Mac para sincronizarlo."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Il a été enregistré par une version plus récente d’LunarNotes. Mettez à jour LunarNotes sur ce Mac pour le synchroniser."
+            "value" : "Il a été enregistré par une version plus récente d’Lunar Notes. Mettez à jour Lunar Notes sur ce Mac pour le synchroniser."
           }
         }
       }
@@ -21029,24 +21057,24 @@
         }
       }
     },
-    "Made with a newer version of LunarNotes, so it can only be read here." : {
+    "Made with a newer version of Lunar Notes, so it can only be read here." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mit einer neueren Version von LunarNotes erstellt und hier daher nur lesbar."
+            "value" : "Mit einer neueren Version von Lunar Notes erstellt und hier daher nur lesbar."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Creado con una versión más reciente de LunarNotes, así que aquí solo se puede leer."
+            "value" : "Creado con una versión más reciente de Lunar Notes, así que aquí solo se puede leer."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Créé avec une version plus récente de LunarNotes : il ne peut être que consulté ici."
+            "value" : "Créé avec une version plus récente de Lunar Notes : il ne peut être que consulté ici."
           }
         }
       }
@@ -22917,24 +22945,24 @@
         }
       }
     },
-    "Needs a newer LunarNotes" : {
+    "Needs a newer Lunar Notes" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Braucht ein neueres LunarNotes"
+            "value" : "Braucht ein neueres Lunar Notes"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Necesita un LunarNotes más reciente"
+            "value" : "Necesita un Lunar Notes más reciente"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nécessite un LunarNotes plus récent"
+            "value" : "Nécessite un Lunar Notes plus récent"
           }
         }
       }
@@ -24231,24 +24259,24 @@
         }
       }
     },
-    "Notebook as a LunarNotes File…" : {
+    "Notebook as a Lunar Notes File…" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Notizbuch als LunarNotes-Datei …"
+            "value" : "Notizbuch als Lunar Notes-Datei …"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cuaderno como archivo de LunarNotes…"
+            "value" : "Cuaderno como archivo de Lunar Notes…"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Carnet en fichier LunarNotes…"
+            "value" : "Carnet en fichier Lunar Notes…"
           }
         }
       }
@@ -26193,51 +26221,29 @@
         }
       }
     },
-    "LunarNotes" : {
+    "Lunar Notes can copy every notebook, folder and sticker to your private iCloud storage, so your other devices have them. Nothing is copied until you choose to, and Settings › iCloud in Lunar Notes can change it later." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes"
+            "value" : "Lunar Notes kann alle Notizbücher, Ordner und Sticker in deinen privaten iCloud-Speicher kopieren, damit deine anderen Geräte sie haben. Nichts wird kopiert, bevor du dich dafür entscheidest, und unter Einstellungen › iCloud in Lunar Notes lässt es sich später ändern."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes"
+            "value" : "Lunar Notes puede copiar todos los cuadernos, carpetas y pegatinas en tu almacenamiento privado de iCloud para que tus otros dispositivos los tengan. No se copia nada hasta que tú lo decidas, y puedes cambiarlo más adelante en Ajustes › iCloud, dentro de Lunar Notes."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes"
+            "value" : "Lunar Notes peut copier tous vos carnets, dossiers et autocollants dans votre espace de stockage iCloud privé, pour que vos autres appareils les aient. Rien n’est copié tant que vous ne l’avez pas choisi, et Réglages › iCloud dans Lunar Notes permet de changer d’avis."
           }
         }
       }
     },
-    "LunarNotes can copy every notebook, folder and sticker to your private iCloud storage, so your other devices have them. Nothing is copied until you choose to, and Settings › iCloud in LunarNotes can change it later." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "LunarNotes kann alle Notizbücher, Ordner und Sticker in deinen privaten iCloud-Speicher kopieren, damit deine anderen Geräte sie haben. Nichts wird kopiert, bevor du dich dafür entscheidest, und unter Einstellungen › iCloud in LunarNotes lässt es sich später ändern."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "LunarNotes puede copiar todos los cuadernos, carpetas y pegatinas en tu almacenamiento privado de iCloud para que tus otros dispositivos los tengan. No se copia nada hasta que tú lo decidas, y puedes cambiarlo más adelante en Ajustes › iCloud, dentro de LunarNotes."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "LunarNotes peut copier tous vos carnets, dossiers et autocollants dans votre espace de stockage iCloud privé, pour que vos autres appareils les aient. Rien n’est copié tant que vous ne l’avez pas choisi, et Réglages › iCloud dans LunarNotes permet de changer d’avis."
-          }
-        }
-      }
-    },
-    "LunarNotes can write down what was said, so you can read it, search for it and jump to any moment. The recording is transcribed on this iPad." : {
+    "Lunar Notes can write down what was said, so you can read it, search for it and jump to any moment. The recording is transcribed on this iPad." : {
       "localizations" : {
         "de" : {
           "variations" : {
@@ -26245,31 +26251,31 @@
               "applevision" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes kann aufschreiben, was gesagt wurde, damit du es lesen, durchsuchen und zu jedem Moment springen kannst. Die Aufnahme wird auf diesem iPad transkribiert."
+                  "value" : "Lunar Notes kann aufschreiben, was gesagt wurde, damit du es lesen, durchsuchen und zu jedem Moment springen kannst. Die Aufnahme wird auf diesem iPad transkribiert."
                 }
               },
               "ipad" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes kann aufschreiben, was gesagt wurde, damit du es lesen, durchsuchen und zu jedem Moment springen kannst. Die Aufnahme wird auf diesem iPad transkribiert."
+                  "value" : "Lunar Notes kann aufschreiben, was gesagt wurde, damit du es lesen, durchsuchen und zu jedem Moment springen kannst. Die Aufnahme wird auf diesem iPad transkribiert."
                 }
               },
               "iphone" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes kann aufschreiben, was gesagt wurde, damit du es lesen, durchsuchen und zu jedem Moment springen kannst. Die Aufnahme wird auf diesem iPhone transkribiert."
+                  "value" : "Lunar Notes kann aufschreiben, was gesagt wurde, damit du es lesen, durchsuchen und zu jedem Moment springen kannst. Die Aufnahme wird auf diesem iPhone transkribiert."
                 }
               },
               "mac" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes kann aufschreiben, was gesagt wurde, damit du es lesen, durchsuchen und zu jedem Moment springen kannst. Die Aufnahme wird auf diesem Mac transkribiert."
+                  "value" : "Lunar Notes kann aufschreiben, was gesagt wurde, damit du es lesen, durchsuchen und zu jedem Moment springen kannst. Die Aufnahme wird auf diesem Mac transkribiert."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes kann aufschreiben, was gesagt wurde, damit du es lesen, durchsuchen und zu jedem Moment springen kannst. Die Aufnahme wird auf diesem iPad transkribiert."
+                  "value" : "Lunar Notes kann aufschreiben, was gesagt wurde, damit du es lesen, durchsuchen und zu jedem Moment springen kannst. Die Aufnahme wird auf diesem iPad transkribiert."
                 }
               }
             }
@@ -26281,31 +26287,31 @@
               "applevision" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes can write down what was said, so you can read it, search for it and jump to any moment. The recording is transcribed on this iPad."
+                  "value" : "Lunar Notes can write down what was said, so you can read it, search for it and jump to any moment. The recording is transcribed on this iPad."
                 }
               },
               "ipad" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes can write down what was said, so you can read it, search for it and jump to any moment. The recording is transcribed on this iPad."
+                  "value" : "Lunar Notes can write down what was said, so you can read it, search for it and jump to any moment. The recording is transcribed on this iPad."
                 }
               },
               "iphone" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes can write down what was said, so you can read it, search for it and jump to any moment. The recording is transcribed on this iPhone."
+                  "value" : "Lunar Notes can write down what was said, so you can read it, search for it and jump to any moment. The recording is transcribed on this iPhone."
                 }
               },
               "mac" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes can write down what was said, so you can read it, search for it and jump to any moment. The recording is transcribed on this Mac."
+                  "value" : "Lunar Notes can write down what was said, so you can read it, search for it and jump to any moment. The recording is transcribed on this Mac."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes can write down what was said, so you can read it, search for it and jump to any moment. The recording is transcribed on this iPad."
+                  "value" : "Lunar Notes can write down what was said, so you can read it, search for it and jump to any moment. The recording is transcribed on this iPad."
                 }
               }
             }
@@ -26317,31 +26323,31 @@
               "applevision" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes puede poner por escrito lo que se dijo, para que puedas leerlo, buscarlo y saltar a cualquier momento. La grabación se transcribe en este iPad."
+                  "value" : "Lunar Notes puede poner por escrito lo que se dijo, para que puedas leerlo, buscarlo y saltar a cualquier momento. La grabación se transcribe en este iPad."
                 }
               },
               "ipad" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes puede poner por escrito lo que se dijo, para que puedas leerlo, buscarlo y saltar a cualquier momento. La grabación se transcribe en este iPad."
+                  "value" : "Lunar Notes puede poner por escrito lo que se dijo, para que puedas leerlo, buscarlo y saltar a cualquier momento. La grabación se transcribe en este iPad."
                 }
               },
               "iphone" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes puede poner por escrito lo que se dijo, para que puedas leerlo, buscarlo y saltar a cualquier momento. La grabación se transcribe en este iPhone."
+                  "value" : "Lunar Notes puede poner por escrito lo que se dijo, para que puedas leerlo, buscarlo y saltar a cualquier momento. La grabación se transcribe en este iPhone."
                 }
               },
               "mac" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes puede poner por escrito lo que se dijo, para que puedas leerlo, buscarlo y saltar a cualquier momento. La grabación se transcribe en este Mac."
+                  "value" : "Lunar Notes puede poner por escrito lo que se dijo, para que puedas leerlo, buscarlo y saltar a cualquier momento. La grabación se transcribe en este Mac."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes puede poner por escrito lo que se dijo, para que puedas leerlo, buscarlo y saltar a cualquier momento. La grabación se transcribe en este iPad."
+                  "value" : "Lunar Notes puede poner por escrito lo que se dijo, para que puedas leerlo, buscarlo y saltar a cualquier momento. La grabación se transcribe en este iPad."
                 }
               }
             }
@@ -26353,31 +26359,31 @@
               "applevision" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes peut mettre par écrit ce qui a été dit, pour que vous puissiez le lire, le rechercher et aller à n’importe quel moment. L’enregistrement est transcrit sur cet iPad."
+                  "value" : "Lunar Notes peut mettre par écrit ce qui a été dit, pour que vous puissiez le lire, le rechercher et aller à n’importe quel moment. L’enregistrement est transcrit sur cet iPad."
                 }
               },
               "ipad" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes peut mettre par écrit ce qui a été dit, pour que vous puissiez le lire, le rechercher et aller à n’importe quel moment. L’enregistrement est transcrit sur cet iPad."
+                  "value" : "Lunar Notes peut mettre par écrit ce qui a été dit, pour que vous puissiez le lire, le rechercher et aller à n’importe quel moment. L’enregistrement est transcrit sur cet iPad."
                 }
               },
               "iphone" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes peut mettre par écrit ce qui a été dit, pour que vous puissiez le lire, le rechercher et aller à n’importe quel moment. L’enregistrement est transcrit sur cet iPhone."
+                  "value" : "Lunar Notes peut mettre par écrit ce qui a été dit, pour que vous puissiez le lire, le rechercher et aller à n’importe quel moment. L’enregistrement est transcrit sur cet iPhone."
                 }
               },
               "mac" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes peut mettre par écrit ce qui a été dit, pour que vous puissiez le lire, le rechercher et aller à n’importe quel moment. L’enregistrement est transcrit sur ce Mac."
+                  "value" : "Lunar Notes peut mettre par écrit ce qui a été dit, pour que vous puissiez le lire, le rechercher et aller à n’importe quel moment. L’enregistrement est transcrit sur ce Mac."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes peut mettre par écrit ce qui a été dit, pour que vous puissiez le lire, le rechercher et aller à n’importe quel moment. L’enregistrement est transcrit sur cet iPad."
+                  "value" : "Lunar Notes peut mettre par écrit ce qui a été dit, pour que vous puissiez le lire, le rechercher et aller à n’importe quel moment. L’enregistrement est transcrit sur cet iPad."
                 }
               }
             }
@@ -26385,117 +26391,117 @@
         }
       }
     },
-    "LunarNotes can write down what was said, so you can read it, search for it and jump to any moment. The recording is transcribed on this Mac." : {
+    "Lunar Notes can write down what was said, so you can read it, search for it and jump to any moment. The recording is transcribed on this Mac." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes kann aufschreiben, was gesagt wurde, damit du es lesen, durchsuchen und zu jedem Moment springen kannst. Die Aufnahme wird auf diesem Mac transkribiert."
+            "value" : "Lunar Notes kann aufschreiben, was gesagt wurde, damit du es lesen, durchsuchen und zu jedem Moment springen kannst. Die Aufnahme wird auf diesem Mac transkribiert."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes puede poner por escrito lo que se dijo, para que puedas leerlo, buscarlo y saltar a cualquier momento. La grabación se transcribe en este Mac."
+            "value" : "Lunar Notes puede poner por escrito lo que se dijo, para que puedas leerlo, buscarlo y saltar a cualquier momento. La grabación se transcribe en este Mac."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes peut mettre par écrit ce qui a été dit, pour que vous puissiez le lire, le rechercher et aller à n’importe quel moment. L’enregistrement est transcrit sur ce Mac."
+            "value" : "Lunar Notes peut mettre par écrit ce qui a été dit, pour que vous puissiez le lire, le rechercher et aller à n’importe quel moment. L’enregistrement est transcrit sur ce Mac."
           }
         }
       }
     },
-    "LunarNotes can't use the camera" : {
+    "Lunar Notes can't use the camera" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes kann die Kamera nicht verwenden"
+            "value" : "Lunar Notes kann die Kamera nicht verwenden"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes no puede usar la cámara"
+            "value" : "Lunar Notes no puede usar la cámara"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes ne peut pas utiliser l’appareil photo"
+            "value" : "Lunar Notes ne peut pas utiliser l’appareil photo"
           }
         }
       }
     },
-    "LunarNotes couldn't find a clear subject in this photo." : {
+    "Lunar Notes couldn't find a clear subject in this photo." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes konnte in diesem Foto kein eindeutiges Motiv finden."
+            "value" : "Lunar Notes konnte in diesem Foto kein eindeutiges Motiv finden."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes no encontró un sujeto claro en esta foto."
+            "value" : "Lunar Notes no encontró un sujeto claro en esta foto."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes n’a pas trouvé de sujet net dans cette photo."
+            "value" : "Lunar Notes n’a pas trouvé de sujet net dans cette photo."
           }
         }
       }
     },
-    "LunarNotes couldn't find a clear subject to lift out of this photo. You can use the whole photo as a sticker instead." : {
+    "Lunar Notes couldn't find a clear subject to lift out of this photo. You can use the whole photo as a sticker instead." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes konnte in diesem Foto kein eindeutiges Motiv zum Freistellen finden. Du kannst stattdessen das ganze Foto als Sticker verwenden."
+            "value" : "Lunar Notes konnte in diesem Foto kein eindeutiges Motiv zum Freistellen finden. Du kannst stattdessen das ganze Foto als Sticker verwenden."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes no encontró un sujeto claro que extraer de esta foto. Puedes usar la foto entera como pegatina."
+            "value" : "Lunar Notes no encontró un sujeto claro que extraer de esta foto. Puedes usar la foto entera como pegatina."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes n’a pas trouvé de sujet net à détacher de cette photo. Vous pouvez utiliser la photo entière comme autocollant."
+            "value" : "Lunar Notes n’a pas trouvé de sujet net à détacher de cette photo. Vous pouvez utiliser la photo entière comme autocollant."
           }
         }
       }
     },
-    "LunarNotes couldn't write to this device: %@. If you close now, it keeps trying in the background, but changes that haven't been saved are lost if the app quits first." : {
+    "Lunar Notes couldn't write to this device: %@. If you close now, it keeps trying in the background, but changes that haven't been saved are lost if the app quits first." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes konnte nicht auf dieses Gerät schreiben: %@. Wenn du jetzt schließt, versucht die App es im Hintergrund weiter. Noch nicht gesicherte Änderungen gehen jedoch verloren, falls die App vorher beendet wird."
+            "value" : "Lunar Notes konnte nicht auf dieses Gerät schreiben: %@. Wenn du jetzt schließt, versucht die App es im Hintergrund weiter. Noch nicht gesicherte Änderungen gehen jedoch verloren, falls die App vorher beendet wird."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes no pudo escribir en este dispositivo: %@. Si cierras ahora, seguirá intentándolo en segundo plano, pero los cambios sin guardar se perderán si la app se cierra antes."
+            "value" : "Lunar Notes no pudo escribir en este dispositivo: %@. Si cierras ahora, seguirá intentándolo en segundo plano, pero los cambios sin guardar se perderán si la app se cierra antes."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes n’a pas pu écrire sur cet appareil : %@. Si vous fermez maintenant, l’app continue d’essayer en arrière-plan, mais les modifications non enregistrées seront perdues si elle se ferme avant."
+            "value" : "Lunar Notes n’a pas pu écrire sur cet appareil : %@. Si vous fermez maintenant, l’app continue d’essayer en arrière-plan, mais les modifications non enregistrées seront perdues si elle se ferme avant."
           }
         }
       }
     },
-    "LunarNotes is free and open source. No ads, no subscriptions, no tracking. Your notes stay on your iPad, and in your own iCloud if you turn sync on." : {
+    "Lunar Notes is free and open source. No ads, no subscriptions, no tracking. Your notes stay on your iPad, and in your own iCloud if you turn sync on." : {
       "localizations" : {
         "de" : {
           "variations" : {
@@ -26503,31 +26509,31 @@
               "applevision" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes ist kostenlos und Open Source. Keine Werbung, keine Abos, kein Tracking. Deine Notizen bleiben auf deinem iPad und, wenn du die Synchronisierung aktivierst, in deinem eigenen iCloud-Speicher."
+                  "value" : "Lunar Notes ist kostenlos und Open Source. Keine Werbung, keine Abos, kein Tracking. Deine Notizen bleiben auf deinem iPad und, wenn du die Synchronisierung aktivierst, in deinem eigenen iCloud-Speicher."
                 }
               },
               "ipad" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes ist kostenlos und Open Source. Keine Werbung, keine Abos, kein Tracking. Deine Notizen bleiben auf deinem iPad und, wenn du die Synchronisierung aktivierst, in deinem eigenen iCloud-Speicher."
+                  "value" : "Lunar Notes ist kostenlos und Open Source. Keine Werbung, keine Abos, kein Tracking. Deine Notizen bleiben auf deinem iPad und, wenn du die Synchronisierung aktivierst, in deinem eigenen iCloud-Speicher."
                 }
               },
               "iphone" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes ist kostenlos und Open Source. Keine Werbung, keine Abos, kein Tracking. Deine Notizen bleiben auf deinem iPhone und, wenn du die Synchronisierung aktivierst, in deinem eigenen iCloud-Speicher."
+                  "value" : "Lunar Notes ist kostenlos und Open Source. Keine Werbung, keine Abos, kein Tracking. Deine Notizen bleiben auf deinem iPhone und, wenn du die Synchronisierung aktivierst, in deinem eigenen iCloud-Speicher."
                 }
               },
               "mac" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes ist kostenlos und Open Source. Keine Werbung, keine Abos, kein Tracking. Deine Notizen bleiben auf deinem Mac und, wenn du die Synchronisierung aktivierst, in deinem eigenen iCloud-Speicher."
+                  "value" : "Lunar Notes ist kostenlos und Open Source. Keine Werbung, keine Abos, kein Tracking. Deine Notizen bleiben auf deinem Mac und, wenn du die Synchronisierung aktivierst, in deinem eigenen iCloud-Speicher."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes ist kostenlos und Open Source. Keine Werbung, keine Abos, kein Tracking. Deine Notizen bleiben auf deinem iPad und, wenn du die Synchronisierung aktivierst, in deinem eigenen iCloud-Speicher."
+                  "value" : "Lunar Notes ist kostenlos und Open Source. Keine Werbung, keine Abos, kein Tracking. Deine Notizen bleiben auf deinem iPad und, wenn du die Synchronisierung aktivierst, in deinem eigenen iCloud-Speicher."
                 }
               }
             }
@@ -26539,31 +26545,31 @@
               "applevision" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes is free and open source. No ads, no subscriptions, no tracking. Your notes stay on your iPad, and in your own iCloud if you turn sync on."
+                  "value" : "Lunar Notes is free and open source. No ads, no subscriptions, no tracking. Your notes stay on your iPad, and in your own iCloud if you turn sync on."
                 }
               },
               "ipad" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes is free and open source. No ads, no subscriptions, no tracking. Your notes stay on your iPad, and in your own iCloud if you turn sync on."
+                  "value" : "Lunar Notes is free and open source. No ads, no subscriptions, no tracking. Your notes stay on your iPad, and in your own iCloud if you turn sync on."
                 }
               },
               "iphone" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes is free and open source. No ads, no subscriptions, no tracking. Your notes stay on your iPhone, and in your own iCloud if you turn sync on."
+                  "value" : "Lunar Notes is free and open source. No ads, no subscriptions, no tracking. Your notes stay on your iPhone, and in your own iCloud if you turn sync on."
                 }
               },
               "mac" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes is free and open source. No ads, no subscriptions, no tracking. Your notes stay on your Mac, and in your own iCloud if you turn sync on."
+                  "value" : "Lunar Notes is free and open source. No ads, no subscriptions, no tracking. Your notes stay on your Mac, and in your own iCloud if you turn sync on."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes is free and open source. No ads, no subscriptions, no tracking. Your notes stay on your iPad, and in your own iCloud if you turn sync on."
+                  "value" : "Lunar Notes is free and open source. No ads, no subscriptions, no tracking. Your notes stay on your iPad, and in your own iCloud if you turn sync on."
                 }
               }
             }
@@ -26575,31 +26581,31 @@
               "applevision" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes es gratis y de código abierto. Sin anuncios, sin suscripciones, sin rastreo. Tus notas se quedan en tu iPad y, si activas la sincronización, en tu propio iCloud."
+                  "value" : "Lunar Notes es gratis y de código abierto. Sin anuncios, sin suscripciones, sin rastreo. Tus notas se quedan en tu iPad y, si activas la sincronización, en tu propio iCloud."
                 }
               },
               "ipad" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes es gratis y de código abierto. Sin anuncios, sin suscripciones, sin rastreo. Tus notas se quedan en tu iPad y, si activas la sincronización, en tu propio iCloud."
+                  "value" : "Lunar Notes es gratis y de código abierto. Sin anuncios, sin suscripciones, sin rastreo. Tus notas se quedan en tu iPad y, si activas la sincronización, en tu propio iCloud."
                 }
               },
               "iphone" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes es gratis y de código abierto. Sin anuncios, sin suscripciones, sin rastreo. Tus notas se quedan en tu iPhone y, si activas la sincronización, en tu propio iCloud."
+                  "value" : "Lunar Notes es gratis y de código abierto. Sin anuncios, sin suscripciones, sin rastreo. Tus notas se quedan en tu iPhone y, si activas la sincronización, en tu propio iCloud."
                 }
               },
               "mac" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes es gratis y de código abierto. Sin anuncios, sin suscripciones, sin rastreo. Tus notas se quedan en tu Mac y, si activas la sincronización, en tu propio iCloud."
+                  "value" : "Lunar Notes es gratis y de código abierto. Sin anuncios, sin suscripciones, sin rastreo. Tus notas se quedan en tu Mac y, si activas la sincronización, en tu propio iCloud."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes es gratis y de código abierto. Sin anuncios, sin suscripciones, sin rastreo. Tus notas se quedan en tu iPad y, si activas la sincronización, en tu propio iCloud."
+                  "value" : "Lunar Notes es gratis y de código abierto. Sin anuncios, sin suscripciones, sin rastreo. Tus notas se quedan en tu iPad y, si activas la sincronización, en tu propio iCloud."
                 }
               }
             }
@@ -26611,31 +26617,31 @@
               "applevision" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes est gratuit et open source. Pas de publicité, pas d’abonnement, pas de suivi. Vos notes restent sur votre iPad et, si vous activez la synchronisation, dans votre propre espace iCloud."
+                  "value" : "Lunar Notes est gratuit et open source. Pas de publicité, pas d’abonnement, pas de suivi. Vos notes restent sur votre iPad et, si vous activez la synchronisation, dans votre propre espace iCloud."
                 }
               },
               "ipad" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes est gratuit et open source. Pas de publicité, pas d’abonnement, pas de suivi. Vos notes restent sur votre iPad et, si vous activez la synchronisation, dans votre propre espace iCloud."
+                  "value" : "Lunar Notes est gratuit et open source. Pas de publicité, pas d’abonnement, pas de suivi. Vos notes restent sur votre iPad et, si vous activez la synchronisation, dans votre propre espace iCloud."
                 }
               },
               "iphone" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes est gratuit et open source. Pas de publicité, pas d’abonnement, pas de suivi. Vos notes restent sur votre iPhone et, si vous activez la synchronisation, dans votre propre espace iCloud."
+                  "value" : "Lunar Notes est gratuit et open source. Pas de publicité, pas d’abonnement, pas de suivi. Vos notes restent sur votre iPhone et, si vous activez la synchronisation, dans votre propre espace iCloud."
                 }
               },
               "mac" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes est gratuit et open source. Pas de publicité, pas d’abonnement, pas de suivi. Vos notes restent sur votre Mac et, si vous activez la synchronisation, dans votre propre espace iCloud."
+                  "value" : "Lunar Notes est gratuit et open source. Pas de publicité, pas d’abonnement, pas de suivi. Vos notes restent sur votre Mac et, si vous activez la synchronisation, dans votre propre espace iCloud."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "LunarNotes est gratuit et open source. Pas de publicité, pas d’abonnement, pas de suivi. Vos notes restent sur votre iPad et, si vous activez la synchronisation, dans votre propre espace iCloud."
+                  "value" : "Lunar Notes est gratuit et open source. Pas de publicité, pas d’abonnement, pas de suivi. Vos notes restent sur votre iPad et, si vous activez la synchronisation, dans votre propre espace iCloud."
                 }
               }
             }
@@ -26643,112 +26649,112 @@
         }
       }
     },
-    "LunarNotes is free and open source. No ads, no subscriptions, no tracking. Your notes stay on your Mac, and in your own iCloud if you turn sync on." : {
+    "Lunar Notes is free and open source. No ads, no subscriptions, no tracking. Your notes stay on your Mac, and in your own iCloud if you turn sync on." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes ist kostenlos und Open Source. Keine Werbung, keine Abos, kein Tracking. Deine Notizen bleiben auf deinem Mac und, wenn du die Synchronisierung aktivierst, in deinem eigenen iCloud-Speicher."
+            "value" : "Lunar Notes ist kostenlos und Open Source. Keine Werbung, keine Abos, kein Tracking. Deine Notizen bleiben auf deinem Mac und, wenn du die Synchronisierung aktivierst, in deinem eigenen iCloud-Speicher."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes es gratis y de código abierto. Sin anuncios, sin suscripciones, sin rastreo. Tus notas se quedan en tu Mac y, si activas la sincronización, en tu propio iCloud."
+            "value" : "Lunar Notes es gratis y de código abierto. Sin anuncios, sin suscripciones, sin rastreo. Tus notas se quedan en tu Mac y, si activas la sincronización, en tu propio iCloud."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes est gratuit et open source. Pas de publicité, pas d’abonnement, pas de suivi. Vos notes restent sur votre Mac et, si vous activez la synchronisation, dans votre propre espace iCloud."
+            "value" : "Lunar Notes est gratuit et open source. Pas de publicité, pas d’abonnement, pas de suivi. Vos notes restent sur votre Mac et, si vous activez la synchronisation, dans votre propre espace iCloud."
           }
         }
       }
     },
-    "LunarNotes isn't allowed to read your calendar. Allow it in Settings › Privacy & Security › Calendars." : {
+    "Lunar Notes isn't allowed to read your calendar. Allow it in Settings › Privacy & Security › Calendars." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes darf deinen Kalender nicht lesen. Erlaube es unter Einstellungen › Datenschutz & Sicherheit › Kalender."
+            "value" : "Lunar Notes darf deinen Kalender nicht lesen. Erlaube es unter Einstellungen › Datenschutz & Sicherheit › Kalender."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes no tiene permiso para leer tu calendario. Permítelo en Ajustes › Privacidad y seguridad › Calendarios."
+            "value" : "Lunar Notes no tiene permiso para leer tu calendario. Permítelo en Ajustes › Privacidad y seguridad › Calendarios."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes n’est pas autorisé à lire votre calendrier. Autorisez-le dans Réglages › Confidentialité et sécurité › Calendriers."
+            "value" : "Lunar Notes n’est pas autorisé à lire votre calendrier. Autorisez-le dans Réglages › Confidentialité et sécurité › Calendriers."
           }
         }
       }
     },
-    "LunarNotes isn't allowed to read your calendar. Allow it in System Settings › Privacy & Security › Calendars." : {
+    "Lunar Notes isn't allowed to read your calendar. Allow it in System Settings › Privacy & Security › Calendars." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes darf deinen Kalender nicht lesen. Erlaube es unter Systemeinstellungen › Datenschutz & Sicherheit › Kalender."
+            "value" : "Lunar Notes darf deinen Kalender nicht lesen. Erlaube es unter Systemeinstellungen › Datenschutz & Sicherheit › Kalender."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes no tiene permiso para leer tu calendario. Permítelo en Ajustes del Sistema › Privacidad y seguridad › Calendarios."
+            "value" : "Lunar Notes no tiene permiso para leer tu calendario. Permítelo en Ajustes del Sistema › Privacidad y seguridad › Calendarios."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes n’est pas autorisé à lire votre calendrier. Autorisez-le dans Réglages Système › Confidentialité et sécurité › Calendriers."
+            "value" : "Lunar Notes n’est pas autorisé à lire votre calendrier. Autorisez-le dans Réglages Système › Confidentialité et sécurité › Calendriers."
           }
         }
       }
     },
-    "LunarNotes keeps a list of the days you wrote and which pages, and the days you studied flashcards and how many. It is not synced, but it is part of every backup you make." : {
+    "Lunar Notes keeps a list of the days you wrote and which pages, and the days you studied flashcards and how many. It is not synced, but it is part of every backup you make." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes führt eine Liste der Tage, an denen du geschrieben hast, und der zugehörigen Seiten sowie der Tage, an denen du Karteikarten gelernt hast, und wie viele. Sie wird nicht synchronisiert, ist aber Teil jedes Backups, das du erstellst."
+            "value" : "Lunar Notes führt eine Liste der Tage, an denen du geschrieben hast, und der zugehörigen Seiten sowie der Tage, an denen du Karteikarten gelernt hast, und wie viele. Sie wird nicht synchronisiert, ist aber Teil jedes Backups, das du erstellst."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes guarda una lista de los días en que escribiste y en qué páginas, y de los días en que estudiaste tarjetas y cuántas. No se sincroniza, pero forma parte de cada copia de seguridad que haces."
+            "value" : "Lunar Notes guarda una lista de los días en que escribiste y en qué páginas, y de los días en que estudiaste tarjetas y cuántas. No se sincroniza, pero forma parte de cada copia de seguridad que haces."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes conserve la liste des jours où vous avez écrit et des pages concernées, ainsi que des jours où vous avez étudié des cartes et leur nombre. Elle n’est pas synchronisée, mais elle fait partie de chaque sauvegarde que vous créez."
+            "value" : "Lunar Notes conserve la liste des jours où vous avez écrit et des pages concernées, ainsi que des jours où vous avez étudié des cartes et leur nombre. Elle n’est pas synchronisée, mais elle fait partie de chaque sauvegarde que vous créez."
           }
         }
       }
     },
-    "LunarNotes Notebook…" : {
+    "Lunar Notes Notebook…" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "LunarNotes-Notizbuch …"
+            "value" : "Lunar Notes-Notizbuch …"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cuaderno de LunarNotes…"
+            "value" : "Cuaderno de Lunar Notes…"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Carnet LunarNotes…"
+            "value" : "Carnet Lunar Notes…"
           }
         }
       }
@@ -27939,24 +27945,24 @@
         }
       }
     },
-    "Pick a photo and LunarNotes lifts its subject out as a sticker you can use in any notebook." : {
+    "Pick a photo and Lunar Notes lifts its subject out as a sticker you can use in any notebook." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wähle ein Foto, und LunarNotes stellt das Motiv als Sticker frei, den du in jedem Notizbuch verwenden kannst."
+            "value" : "Wähle ein Foto, und Lunar Notes stellt das Motiv als Sticker frei, den du in jedem Notizbuch verwenden kannst."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Elige una foto y LunarNotes extraerá el sujeto como una pegatina que podrás usar en cualquier cuaderno."
+            "value" : "Elige una foto y Lunar Notes extraerá el sujeto como una pegatina que podrás usar en cualquier cuaderno."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choisissez une photo : LunarNotes en détache le sujet pour en faire un autocollant utilisable dans tous vos carnets."
+            "value" : "Choisissez une photo : Lunar Notes en détache le sujet pour en faire un autocollant utilisable dans tous vos carnets."
           }
         }
       }
@@ -29492,24 +29498,24 @@
         }
       }
     },
-    "Recording stopped at %@ when LunarNotes quit. What came before is kept." : {
+    "Recording stopped at %@ when Lunar Notes quit. What came before is kept." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Die Aufnahme endete bei %@, als LunarNotes beendet wurde. Alles davor bleibt erhalten."
+            "value" : "Die Aufnahme endete bei %@, als Lunar Notes beendet wurde. Alles davor bleibt erhalten."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La grabación se detuvo en %@ cuando LunarNotes se cerró. Lo anterior se conserva."
+            "value" : "La grabación se detuvo en %@ cuando Lunar Notes se cerró. Lo anterior se conserva."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L’enregistrement s’est arrêté à %@, quand LunarNotes s’est fermé. Ce qui précède est conservé."
+            "value" : "L’enregistrement s’est arrêté à %@, quand Lunar Notes s’est fermé. Ce qui précède est conservé."
           }
         }
       }
@@ -34061,46 +34067,46 @@
         }
       }
     },
-    "Speech recognition is off for LunarNotes. Turn it on in Settings › Privacy & Security › Speech Recognition." : {
+    "Speech recognition is off for Lunar Notes. Turn it on in Settings › Privacy & Security › Speech Recognition." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Die Spracherkennung ist für LunarNotes deaktiviert. Aktiviere sie unter Einstellungen › Datenschutz & Sicherheit › Spracherkennung."
+            "value" : "Die Spracherkennung ist für Lunar Notes deaktiviert. Aktiviere sie unter Einstellungen › Datenschutz & Sicherheit › Spracherkennung."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El reconocimiento de voz está desactivado para LunarNotes. Actívalo en Ajustes › Privacidad y seguridad › Reconocimiento de voz."
+            "value" : "El reconocimiento de voz está desactivado para Lunar Notes. Actívalo en Ajustes › Privacidad y seguridad › Reconocimiento de voz."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La reconnaissance vocale est désactivée pour LunarNotes. Activez-la dans Réglages › Confidentialité et sécurité › Reconnaissance vocale."
+            "value" : "La reconnaissance vocale est désactivée pour Lunar Notes. Activez-la dans Réglages › Confidentialité et sécurité › Reconnaissance vocale."
           }
         }
       }
     },
-    "Speech recognition is off for LunarNotes. Turn it on in System Settings › Privacy & Security › Speech Recognition." : {
+    "Speech recognition is off for Lunar Notes. Turn it on in System Settings › Privacy & Security › Speech Recognition." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Die Spracherkennung ist für LunarNotes deaktiviert. Aktiviere sie unter Systemeinstellungen › Datenschutz & Sicherheit › Spracherkennung."
+            "value" : "Die Spracherkennung ist für Lunar Notes deaktiviert. Aktiviere sie unter Systemeinstellungen › Datenschutz & Sicherheit › Spracherkennung."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El reconocimiento de voz está desactivado para LunarNotes. Actívalo en Ajustes del Sistema › Privacidad y seguridad › Reconocimiento de voz."
+            "value" : "El reconocimiento de voz está desactivado para Lunar Notes. Actívalo en Ajustes del Sistema › Privacidad y seguridad › Reconocimiento de voz."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La reconnaissance vocale est désactivée pour LunarNotes. Activez-la dans Réglages Système › Confidentialité et sécurité › Reconnaissance vocale."
+            "value" : "La reconnaissance vocale est désactivée pour Lunar Notes. Activez-la dans Réglages Système › Confidentialité et sécurité › Reconnaissance vocale."
           }
         }
       }
@@ -34964,7 +34970,7 @@
         }
       }
     },
-    "Study guides are written by Apple Intelligence on the iPad itself, and this iPad doesn't have it. LunarNotes has no other way to write one." : {
+    "Study guides are written by Apple Intelligence on the iPad itself, and this iPad doesn't have it. Lunar Notes has no other way to write one." : {
       "localizations" : {
         "de" : {
           "variations" : {
@@ -34972,31 +34978,31 @@
               "applevision" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Lernhilfen werden von Apple Intelligence auf dem iPad selbst geschrieben, und dieses iPad hat es nicht. LunarNotes hat keinen anderen Weg, eine zu schreiben."
+                  "value" : "Lernhilfen werden von Apple Intelligence auf dem iPad selbst geschrieben, und dieses iPad hat es nicht. Lunar Notes hat keinen anderen Weg, eine zu schreiben."
                 }
               },
               "ipad" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Lernhilfen werden von Apple Intelligence auf dem iPad selbst geschrieben, und dieses iPad hat es nicht. LunarNotes hat keinen anderen Weg, eine zu schreiben."
+                  "value" : "Lernhilfen werden von Apple Intelligence auf dem iPad selbst geschrieben, und dieses iPad hat es nicht. Lunar Notes hat keinen anderen Weg, eine zu schreiben."
                 }
               },
               "iphone" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Lernhilfen werden von Apple Intelligence auf dem iPhone selbst geschrieben, und dieses iPhone hat es nicht. LunarNotes hat keinen anderen Weg, eine zu schreiben."
+                  "value" : "Lernhilfen werden von Apple Intelligence auf dem iPhone selbst geschrieben, und dieses iPhone hat es nicht. Lunar Notes hat keinen anderen Weg, eine zu schreiben."
                 }
               },
               "mac" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Lernhilfen werden von Apple Intelligence auf dem Mac selbst geschrieben, und dieser Mac hat es nicht. LunarNotes hat keinen anderen Weg, eine zu schreiben."
+                  "value" : "Lernhilfen werden von Apple Intelligence auf dem Mac selbst geschrieben, und dieser Mac hat es nicht. Lunar Notes hat keinen anderen Weg, eine zu schreiben."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Lernhilfen werden von Apple Intelligence auf dem iPad selbst geschrieben, und dieses iPad hat es nicht. LunarNotes hat keinen anderen Weg, eine zu schreiben."
+                  "value" : "Lernhilfen werden von Apple Intelligence auf dem iPad selbst geschrieben, und dieses iPad hat es nicht. Lunar Notes hat keinen anderen Weg, eine zu schreiben."
                 }
               }
             }
@@ -35008,31 +35014,31 @@
               "applevision" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Study guides are written by Apple Intelligence on the iPad itself, and this iPad doesn't have it. LunarNotes has no other way to write one."
+                  "value" : "Study guides are written by Apple Intelligence on the iPad itself, and this iPad doesn't have it. Lunar Notes has no other way to write one."
                 }
               },
               "ipad" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Study guides are written by Apple Intelligence on the iPad itself, and this iPad doesn't have it. LunarNotes has no other way to write one."
+                  "value" : "Study guides are written by Apple Intelligence on the iPad itself, and this iPad doesn't have it. Lunar Notes has no other way to write one."
                 }
               },
               "iphone" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Study guides are written by Apple Intelligence on the iPhone itself, and this iPhone doesn't have it. LunarNotes has no other way to write one."
+                  "value" : "Study guides are written by Apple Intelligence on the iPhone itself, and this iPhone doesn't have it. Lunar Notes has no other way to write one."
                 }
               },
               "mac" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Study guides are written by Apple Intelligence on the Mac itself, and this Mac doesn't have it. LunarNotes has no other way to write one."
+                  "value" : "Study guides are written by Apple Intelligence on the Mac itself, and this Mac doesn't have it. Lunar Notes has no other way to write one."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Study guides are written by Apple Intelligence on the iPad itself, and this iPad doesn't have it. LunarNotes has no other way to write one."
+                  "value" : "Study guides are written by Apple Intelligence on the iPad itself, and this iPad doesn't have it. Lunar Notes has no other way to write one."
                 }
               }
             }
@@ -35044,31 +35050,31 @@
               "applevision" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Las guías de estudio las escribe Apple Intelligence en el propio iPad, y este iPad no lo tiene. LunarNotes no tiene otra forma de escribirlas."
+                  "value" : "Las guías de estudio las escribe Apple Intelligence en el propio iPad, y este iPad no lo tiene. Lunar Notes no tiene otra forma de escribirlas."
                 }
               },
               "ipad" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Las guías de estudio las escribe Apple Intelligence en el propio iPad, y este iPad no lo tiene. LunarNotes no tiene otra forma de escribirlas."
+                  "value" : "Las guías de estudio las escribe Apple Intelligence en el propio iPad, y este iPad no lo tiene. Lunar Notes no tiene otra forma de escribirlas."
                 }
               },
               "iphone" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Las guías de estudio las escribe Apple Intelligence en el propio iPhone, y este iPhone no lo tiene. LunarNotes no tiene otra forma de escribirlas."
+                  "value" : "Las guías de estudio las escribe Apple Intelligence en el propio iPhone, y este iPhone no lo tiene. Lunar Notes no tiene otra forma de escribirlas."
                 }
               },
               "mac" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Las guías de estudio las escribe Apple Intelligence en el propio Mac, y este Mac no lo tiene. LunarNotes no tiene otra forma de escribirlas."
+                  "value" : "Las guías de estudio las escribe Apple Intelligence en el propio Mac, y este Mac no lo tiene. Lunar Notes no tiene otra forma de escribirlas."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Las guías de estudio las escribe Apple Intelligence en el propio iPad, y este iPad no lo tiene. LunarNotes no tiene otra forma de escribirlas."
+                  "value" : "Las guías de estudio las escribe Apple Intelligence en el propio iPad, y este iPad no lo tiene. Lunar Notes no tiene otra forma de escribirlas."
                 }
               }
             }
@@ -35080,31 +35086,31 @@
               "applevision" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Les guides d'étude sont rédigés par Apple Intelligence sur l'iPad lui-même, et cet iPad n'en dispose pas. LunarNotes n'a aucun autre moyen d'en rédiger un."
+                  "value" : "Les guides d'étude sont rédigés par Apple Intelligence sur l'iPad lui-même, et cet iPad n'en dispose pas. Lunar Notes n'a aucun autre moyen d'en rédiger un."
                 }
               },
               "ipad" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Les guides d'étude sont rédigés par Apple Intelligence sur l'iPad lui-même, et cet iPad n'en dispose pas. LunarNotes n'a aucun autre moyen d'en rédiger un."
+                  "value" : "Les guides d'étude sont rédigés par Apple Intelligence sur l'iPad lui-même, et cet iPad n'en dispose pas. Lunar Notes n'a aucun autre moyen d'en rédiger un."
                 }
               },
               "iphone" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Les guides d'étude sont rédigés par Apple Intelligence sur l'iPhone lui-même, et cet iPhone n'en dispose pas. LunarNotes n'a aucun autre moyen d'en rédiger un."
+                  "value" : "Les guides d'étude sont rédigés par Apple Intelligence sur l'iPhone lui-même, et cet iPhone n'en dispose pas. Lunar Notes n'a aucun autre moyen d'en rédiger un."
                 }
               },
               "mac" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Les guides d'étude sont rédigés par Apple Intelligence sur le Mac lui-même, et ce Mac n'en dispose pas. LunarNotes n'a aucun autre moyen d'en rédiger un."
+                  "value" : "Les guides d'étude sont rédigés par Apple Intelligence sur le Mac lui-même, et ce Mac n'en dispose pas. Lunar Notes n'a aucun autre moyen d'en rédiger un."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Les guides d'étude sont rédigés par Apple Intelligence sur l'iPad lui-même, et cet iPad n'en dispose pas. LunarNotes n'a aucun autre moyen d'en rédiger un."
+                  "value" : "Les guides d'étude sont rédigés par Apple Intelligence sur l'iPad lui-même, et cet iPad n'en dispose pas. Lunar Notes n'a aucun autre moyen d'en rédiger un."
                 }
               }
             }
@@ -35112,7 +35118,7 @@
         }
       }
     },
-    "Study guides are written by Apple Intelligence on the iPad itself, which needs iPadOS 26 or later. LunarNotes has no other way to write one." : {
+    "Study guides are written by Apple Intelligence on the iPad itself, which needs iPadOS 26 or later. Lunar Notes has no other way to write one." : {
       "localizations" : {
         "de" : {
           "variations" : {
@@ -35120,31 +35126,31 @@
               "applevision" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Lernhilfen werden von Apple Intelligence auf dem iPad selbst geschrieben, wofür iPadOS 26 oder neuer nötig ist. LunarNotes hat keinen anderen Weg, eine zu schreiben."
+                  "value" : "Lernhilfen werden von Apple Intelligence auf dem iPad selbst geschrieben, wofür iPadOS 26 oder neuer nötig ist. Lunar Notes hat keinen anderen Weg, eine zu schreiben."
                 }
               },
               "ipad" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Lernhilfen werden von Apple Intelligence auf dem iPad selbst geschrieben, wofür iPadOS 26 oder neuer nötig ist. LunarNotes hat keinen anderen Weg, eine zu schreiben."
+                  "value" : "Lernhilfen werden von Apple Intelligence auf dem iPad selbst geschrieben, wofür iPadOS 26 oder neuer nötig ist. Lunar Notes hat keinen anderen Weg, eine zu schreiben."
                 }
               },
               "iphone" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Lernhilfen werden von Apple Intelligence auf dem iPhone selbst geschrieben, wofür iOS 26 oder neuer nötig ist. LunarNotes hat keinen anderen Weg, eine zu schreiben."
+                  "value" : "Lernhilfen werden von Apple Intelligence auf dem iPhone selbst geschrieben, wofür iOS 26 oder neuer nötig ist. Lunar Notes hat keinen anderen Weg, eine zu schreiben."
                 }
               },
               "mac" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Lernhilfen werden von Apple Intelligence auf dem Mac selbst geschrieben, wofür macOS 26 oder neuer nötig ist. LunarNotes hat keinen anderen Weg, eine zu schreiben."
+                  "value" : "Lernhilfen werden von Apple Intelligence auf dem Mac selbst geschrieben, wofür macOS 26 oder neuer nötig ist. Lunar Notes hat keinen anderen Weg, eine zu schreiben."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Lernhilfen werden von Apple Intelligence auf dem iPad selbst geschrieben, wofür iPadOS 26 oder neuer nötig ist. LunarNotes hat keinen anderen Weg, eine zu schreiben."
+                  "value" : "Lernhilfen werden von Apple Intelligence auf dem iPad selbst geschrieben, wofür iPadOS 26 oder neuer nötig ist. Lunar Notes hat keinen anderen Weg, eine zu schreiben."
                 }
               }
             }
@@ -35156,31 +35162,31 @@
               "applevision" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Study guides are written by Apple Intelligence on the iPad itself, which needs iPadOS 26 or later. LunarNotes has no other way to write one."
+                  "value" : "Study guides are written by Apple Intelligence on the iPad itself, which needs iPadOS 26 or later. Lunar Notes has no other way to write one."
                 }
               },
               "ipad" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Study guides are written by Apple Intelligence on the iPad itself, which needs iPadOS 26 or later. LunarNotes has no other way to write one."
+                  "value" : "Study guides are written by Apple Intelligence on the iPad itself, which needs iPadOS 26 or later. Lunar Notes has no other way to write one."
                 }
               },
               "iphone" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Study guides are written by Apple Intelligence on the iPhone itself, which needs iOS 26 or later. LunarNotes has no other way to write one."
+                  "value" : "Study guides are written by Apple Intelligence on the iPhone itself, which needs iOS 26 or later. Lunar Notes has no other way to write one."
                 }
               },
               "mac" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Study guides are written by Apple Intelligence on the Mac itself, which needs macOS 26 or later. LunarNotes has no other way to write one."
+                  "value" : "Study guides are written by Apple Intelligence on the Mac itself, which needs macOS 26 or later. Lunar Notes has no other way to write one."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Study guides are written by Apple Intelligence on the iPad itself, which needs iPadOS 26 or later. LunarNotes has no other way to write one."
+                  "value" : "Study guides are written by Apple Intelligence on the iPad itself, which needs iPadOS 26 or later. Lunar Notes has no other way to write one."
                 }
               }
             }
@@ -35192,31 +35198,31 @@
               "applevision" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Las guías de estudio las escribe Apple Intelligence en el propio iPad, que necesita iPadOS 26 o posterior. LunarNotes no tiene otra forma de escribirlas."
+                  "value" : "Las guías de estudio las escribe Apple Intelligence en el propio iPad, que necesita iPadOS 26 o posterior. Lunar Notes no tiene otra forma de escribirlas."
                 }
               },
               "ipad" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Las guías de estudio las escribe Apple Intelligence en el propio iPad, que necesita iPadOS 26 o posterior. LunarNotes no tiene otra forma de escribirlas."
+                  "value" : "Las guías de estudio las escribe Apple Intelligence en el propio iPad, que necesita iPadOS 26 o posterior. Lunar Notes no tiene otra forma de escribirlas."
                 }
               },
               "iphone" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Las guías de estudio las escribe Apple Intelligence en el propio iPhone, que necesita iOS 26 o posterior. LunarNotes no tiene otra forma de escribirlas."
+                  "value" : "Las guías de estudio las escribe Apple Intelligence en el propio iPhone, que necesita iOS 26 o posterior. Lunar Notes no tiene otra forma de escribirlas."
                 }
               },
               "mac" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Las guías de estudio las escribe Apple Intelligence en el propio Mac, que necesita macOS 26 o posterior. LunarNotes no tiene otra forma de escribirlas."
+                  "value" : "Las guías de estudio las escribe Apple Intelligence en el propio Mac, que necesita macOS 26 o posterior. Lunar Notes no tiene otra forma de escribirlas."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Las guías de estudio las escribe Apple Intelligence en el propio iPad, que necesita iPadOS 26 o posterior. LunarNotes no tiene otra forma de escribirlas."
+                  "value" : "Las guías de estudio las escribe Apple Intelligence en el propio iPad, que necesita iPadOS 26 o posterior. Lunar Notes no tiene otra forma de escribirlas."
                 }
               }
             }
@@ -35228,31 +35234,31 @@
               "applevision" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Les guides d'étude sont rédigés par Apple Intelligence sur l'iPad lui-même, ce qui nécessite iPadOS 26 ou ultérieur. LunarNotes n'a aucun autre moyen d'en rédiger un."
+                  "value" : "Les guides d'étude sont rédigés par Apple Intelligence sur l'iPad lui-même, ce qui nécessite iPadOS 26 ou ultérieur. Lunar Notes n'a aucun autre moyen d'en rédiger un."
                 }
               },
               "ipad" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Les guides d'étude sont rédigés par Apple Intelligence sur l'iPad lui-même, ce qui nécessite iPadOS 26 ou ultérieur. LunarNotes n'a aucun autre moyen d'en rédiger un."
+                  "value" : "Les guides d'étude sont rédigés par Apple Intelligence sur l'iPad lui-même, ce qui nécessite iPadOS 26 ou ultérieur. Lunar Notes n'a aucun autre moyen d'en rédiger un."
                 }
               },
               "iphone" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Les guides d'étude sont rédigés par Apple Intelligence sur l'iPhone lui-même, ce qui nécessite iOS 26 ou ultérieur. LunarNotes n'a aucun autre moyen d'en rédiger un."
+                  "value" : "Les guides d'étude sont rédigés par Apple Intelligence sur l'iPhone lui-même, ce qui nécessite iOS 26 ou ultérieur. Lunar Notes n'a aucun autre moyen d'en rédiger un."
                 }
               },
               "mac" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Les guides d'étude sont rédigés par Apple Intelligence sur le Mac lui-même, ce qui nécessite macOS 26 ou ultérieur. LunarNotes n'a aucun autre moyen d'en rédiger un."
+                  "value" : "Les guides d'étude sont rédigés par Apple Intelligence sur le Mac lui-même, ce qui nécessite macOS 26 ou ultérieur. Lunar Notes n'a aucun autre moyen d'en rédiger un."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Les guides d'étude sont rédigés par Apple Intelligence sur l'iPad lui-même, ce qui nécessite iPadOS 26 ou ultérieur. LunarNotes n'a aucun autre moyen d'en rédiger un."
+                  "value" : "Les guides d'étude sont rédigés par Apple Intelligence sur l'iPad lui-même, ce qui nécessite iPadOS 26 ou ultérieur. Lunar Notes n'a aucun autre moyen d'en rédiger un."
                 }
               }
             }
@@ -35408,46 +35414,46 @@
         }
       }
     },
-    "Study guides are written by Apple Intelligence on the Mac itself, and this Mac doesn't have it. LunarNotes has no other way to write one." : {
+    "Study guides are written by Apple Intelligence on the Mac itself, and this Mac doesn't have it. Lunar Notes has no other way to write one." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lernhilfen werden von Apple Intelligence auf dem Mac selbst geschrieben, und dieser Mac hat es nicht. LunarNotes hat keinen anderen Weg, eine zu schreiben."
+            "value" : "Lernhilfen werden von Apple Intelligence auf dem Mac selbst geschrieben, und dieser Mac hat es nicht. Lunar Notes hat keinen anderen Weg, eine zu schreiben."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Las guías de estudio las escribe Apple Intelligence en el propio Mac, y este Mac no lo tiene. LunarNotes no tiene otra forma de escribirlas."
+            "value" : "Las guías de estudio las escribe Apple Intelligence en el propio Mac, y este Mac no lo tiene. Lunar Notes no tiene otra forma de escribirlas."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Les guides d'étude sont rédigés par Apple Intelligence sur le Mac lui-même, et ce Mac n'en dispose pas. LunarNotes n'a aucun autre moyen d'en rédiger un."
+            "value" : "Les guides d'étude sont rédigés par Apple Intelligence sur le Mac lui-même, et ce Mac n'en dispose pas. Lunar Notes n'a aucun autre moyen d'en rédiger un."
           }
         }
       }
     },
-    "Study guides are written by Apple Intelligence on the Mac itself, which needs macOS 26 or later. LunarNotes has no other way to write one." : {
+    "Study guides are written by Apple Intelligence on the Mac itself, which needs macOS 26 or later. Lunar Notes has no other way to write one." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lernhilfen werden von Apple Intelligence auf dem Mac selbst geschrieben, wofür macOS 26 oder neuer nötig ist. LunarNotes hat keinen anderen Weg, eine zu schreiben."
+            "value" : "Lernhilfen werden von Apple Intelligence auf dem Mac selbst geschrieben, wofür macOS 26 oder neuer nötig ist. Lunar Notes hat keinen anderen Weg, eine zu schreiben."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Las guías de estudio las escribe Apple Intelligence en el propio Mac, que necesita macOS 26 o posterior. LunarNotes no tiene otra forma de escribirlas."
+            "value" : "Las guías de estudio las escribe Apple Intelligence en el propio Mac, que necesita macOS 26 o posterior. Lunar Notes no tiene otra forma de escribirlas."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Les guides d'étude sont rédigés par Apple Intelligence sur le Mac lui-même, ce qui nécessite macOS 26 ou ultérieur. LunarNotes n'a aucun autre moyen d'en rédiger un."
+            "value" : "Les guides d'étude sont rédigés par Apple Intelligence sur le Mac lui-même, ce qui nécessite macOS 26 ou ultérieur. Lunar Notes n'a aucun autre moyen d'en rédiger un."
           }
         }
       }
@@ -36993,24 +36999,24 @@
         }
       }
     },
-    "The file holds every page, recording and flashcard. Open it on a device with LunarNotes, or choose Import Notebooks… in the library's New menu." : {
+    "The file holds every page, recording and flashcard. Open it on a device with Lunar Notes, or choose Import Notebooks… in the library's New menu." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Die Datei enthält alle Seiten, Aufnahmen und Karteikarten. Öffne sie auf einem Gerät mit LunarNotes oder wähle in der Bibliothek im Menü „Neu“ die Option „Notizbücher importieren …“."
+            "value" : "Die Datei enthält alle Seiten, Aufnahmen und Karteikarten. Öffne sie auf einem Gerät mit Lunar Notes oder wähle in der Bibliothek im Menü „Neu“ die Option „Notizbücher importieren …“."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El archivo contiene todas las páginas, grabaciones y tarjetas. Ábrelo en un dispositivo con LunarNotes o elige Importar cuadernos… en el menú Nuevo de la biblioteca."
+            "value" : "El archivo contiene todas las páginas, grabaciones y tarjetas. Ábrelo en un dispositivo con Lunar Notes o elige Importar cuadernos… en el menú Nuevo de la biblioteca."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Le fichier contient toutes les pages, tous les enregistrements et toutes les cartes. Ouvrez-le sur un appareil doté de LunarNotes, ou choisissez Importer des carnets… dans le menu Nouveau de la bibliothèque."
+            "value" : "Le fichier contient toutes les pages, tous les enregistrements et toutes les cartes. Ouvrez-le sur un appareil doté de Lunar Notes, ou choisissez Importer des carnets… dans le menu Nouveau de la bibliothèque."
           }
         }
       }
@@ -38981,24 +38987,24 @@
         }
       }
     },
-    "This backup was made by a newer version of LunarNotes. Update the app, then restore it." : {
+    "This backup was made by a newer version of Lunar Notes. Update the app, then restore it." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dieses Backup wurde mit einer neueren Version von LunarNotes erstellt. Aktualisiere die App und stelle es dann wieder her."
+            "value" : "Dieses Backup wurde mit einer neueren Version von Lunar Notes erstellt. Aktualisiere die App und stelle es dann wieder her."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Esta copia de seguridad se creó con una versión más reciente de LunarNotes. Actualiza la app y luego restáurala."
+            "value" : "Esta copia de seguridad se creó con una versión más reciente de Lunar Notes. Actualiza la app y luego restáurala."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cette sauvegarde a été créée avec une version plus récente de LunarNotes. Mettez l’app à jour, puis restaurez-la."
+            "value" : "Cette sauvegarde a été créée avec une version plus récente de Lunar Notes. Mettez l’app à jour, puis restaurez-la."
           }
         }
       }
@@ -39025,24 +39031,24 @@
         }
       }
     },
-    "This copy of LunarNotes was built without the iCloud capability, so it can't sync." : {
+    "This copy of Lunar Notes was built without the iCloud capability, so it can't sync." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Diese Kopie von LunarNotes wurde ohne iCloud-Funktion erstellt und kann daher nicht synchronisieren."
+            "value" : "Diese Kopie von Lunar Notes wurde ohne iCloud-Funktion erstellt und kann daher nicht synchronisieren."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Esta copia de LunarNotes se compiló sin la capacidad de iCloud, así que no puede sincronizar."
+            "value" : "Esta copia de Lunar Notes se compiló sin la capacidad de iCloud, así que no puede sincronizar."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cette copie d’LunarNotes a été compilée sans la fonctionnalité iCloud : elle ne peut donc pas se synchroniser."
+            "value" : "Cette copie d’Lunar Notes a été compilée sans la fonctionnalité iCloud : elle ne peut donc pas se synchroniser."
           }
         }
       }
@@ -39091,68 +39097,68 @@
         }
       }
     },
-    "This file isn't a LunarNotes backup." : {
+    "This file isn't a Lunar Notes backup." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Diese Datei ist kein LunarNotes-Backup."
+            "value" : "Diese Datei ist kein Lunar Notes-Backup."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Este archivo no es una copia de seguridad de LunarNotes."
+            "value" : "Este archivo no es una copia de seguridad de Lunar Notes."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ce fichier n’est pas une sauvegarde LunarNotes."
+            "value" : "Ce fichier n’est pas une sauvegarde Lunar Notes."
           }
         }
       }
     },
-    "This file isn't a LunarNotes notebook file." : {
+    "This file isn't a Lunar Notes notebook file." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Diese Datei ist keine LunarNotes-Notizbuchdatei."
+            "value" : "Diese Datei ist keine Lunar Notes-Notizbuchdatei."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Este archivo no es un archivo de cuadernos de LunarNotes."
+            "value" : "Este archivo no es un archivo de cuadernos de Lunar Notes."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ce fichier n’est pas un fichier de carnets LunarNotes."
+            "value" : "Ce fichier n’est pas un fichier de carnets Lunar Notes."
           }
         }
       }
     },
-    "This file was made by a newer version of LunarNotes. Update the app, then import it." : {
+    "This file was made by a newer version of Lunar Notes. Update the app, then import it." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Diese Datei wurde mit einer neueren Version von LunarNotes erstellt. Aktualisiere die App und importiere sie dann."
+            "value" : "Diese Datei wurde mit einer neueren Version von Lunar Notes erstellt. Aktualisiere die App und importiere sie dann."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Este archivo se creó con una versión más reciente de LunarNotes. Actualiza la app y luego impórtalo."
+            "value" : "Este archivo se creó con una versión más reciente de Lunar Notes. Actualiza la app y luego impórtalo."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ce fichier a été créé avec une version plus récente de LunarNotes. Mettez l’app à jour, puis importez-le."
+            "value" : "Ce fichier a été créé avec une version plus récente de Lunar Notes. Mettez l’app à jour, puis importez-le."
           }
         }
       }
@@ -39305,7 +39311,7 @@
         }
       }
     },
-    "This iPad can't transcribe %@ on the device. LunarNotes never sends a recording away to be transcribed, so it was left as it is." : {
+    "This iPad can't transcribe %@ on the device. Lunar Notes never sends a recording away to be transcribed, so it was left as it is." : {
       "localizations" : {
         "de" : {
           "variations" : {
@@ -39313,31 +39319,31 @@
               "applevision" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Dieses iPad kann %@ nicht auf dem Gerät transkribieren. LunarNotes sendet eine Aufnahme nie zum Transkribieren weg, daher wurde sie unverändert gelassen."
+                  "value" : "Dieses iPad kann %@ nicht auf dem Gerät transkribieren. Lunar Notes sendet eine Aufnahme nie zum Transkribieren weg, daher wurde sie unverändert gelassen."
                 }
               },
               "ipad" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Dieses iPad kann %@ nicht auf dem Gerät transkribieren. LunarNotes sendet eine Aufnahme nie zum Transkribieren weg, daher wurde sie unverändert gelassen."
+                  "value" : "Dieses iPad kann %@ nicht auf dem Gerät transkribieren. Lunar Notes sendet eine Aufnahme nie zum Transkribieren weg, daher wurde sie unverändert gelassen."
                 }
               },
               "iphone" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Dieses iPhone kann %@ nicht auf dem Gerät transkribieren. LunarNotes sendet eine Aufnahme nie zum Transkribieren weg, daher wurde sie unverändert gelassen."
+                  "value" : "Dieses iPhone kann %@ nicht auf dem Gerät transkribieren. Lunar Notes sendet eine Aufnahme nie zum Transkribieren weg, daher wurde sie unverändert gelassen."
                 }
               },
               "mac" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Dieser Mac kann %@ nicht auf dem Gerät transkribieren. LunarNotes sendet eine Aufnahme nie zum Transkribieren weg, daher wurde sie unverändert gelassen."
+                  "value" : "Dieser Mac kann %@ nicht auf dem Gerät transkribieren. Lunar Notes sendet eine Aufnahme nie zum Transkribieren weg, daher wurde sie unverändert gelassen."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Dieses iPad kann %@ nicht auf dem Gerät transkribieren. LunarNotes sendet eine Aufnahme nie zum Transkribieren weg, daher wurde sie unverändert gelassen."
+                  "value" : "Dieses iPad kann %@ nicht auf dem Gerät transkribieren. Lunar Notes sendet eine Aufnahme nie zum Transkribieren weg, daher wurde sie unverändert gelassen."
                 }
               }
             }
@@ -39349,31 +39355,31 @@
               "applevision" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "This iPad can't transcribe %@ on the device. LunarNotes never sends a recording away to be transcribed, so it was left as it is."
+                  "value" : "This iPad can't transcribe %@ on the device. Lunar Notes never sends a recording away to be transcribed, so it was left as it is."
                 }
               },
               "ipad" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "This iPad can't transcribe %@ on the device. LunarNotes never sends a recording away to be transcribed, so it was left as it is."
+                  "value" : "This iPad can't transcribe %@ on the device. Lunar Notes never sends a recording away to be transcribed, so it was left as it is."
                 }
               },
               "iphone" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "This iPhone can't transcribe %@ on the device. LunarNotes never sends a recording away to be transcribed, so it was left as it is."
+                  "value" : "This iPhone can't transcribe %@ on the device. Lunar Notes never sends a recording away to be transcribed, so it was left as it is."
                 }
               },
               "mac" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "This Mac can't transcribe %@ on the device. LunarNotes never sends a recording away to be transcribed, so it was left as it is."
+                  "value" : "This Mac can't transcribe %@ on the device. Lunar Notes never sends a recording away to be transcribed, so it was left as it is."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "This iPad can't transcribe %@ on the device. LunarNotes never sends a recording away to be transcribed, so it was left as it is."
+                  "value" : "This iPad can't transcribe %@ on the device. Lunar Notes never sends a recording away to be transcribed, so it was left as it is."
                 }
               }
             }
@@ -39385,31 +39391,31 @@
               "applevision" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Este iPad no puede transcribir %@ en el dispositivo. LunarNotes nunca envía una grabación fuera para transcribirla, así que se dejó como está."
+                  "value" : "Este iPad no puede transcribir %@ en el dispositivo. Lunar Notes nunca envía una grabación fuera para transcribirla, así que se dejó como está."
                 }
               },
               "ipad" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Este iPad no puede transcribir %@ en el dispositivo. LunarNotes nunca envía una grabación fuera para transcribirla, así que se dejó como está."
+                  "value" : "Este iPad no puede transcribir %@ en el dispositivo. Lunar Notes nunca envía una grabación fuera para transcribirla, así que se dejó como está."
                 }
               },
               "iphone" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Este iPhone no puede transcribir %@ en el dispositivo. LunarNotes nunca envía una grabación fuera para transcribirla, así que se dejó como está."
+                  "value" : "Este iPhone no puede transcribir %@ en el dispositivo. Lunar Notes nunca envía una grabación fuera para transcribirla, así que se dejó como está."
                 }
               },
               "mac" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Este Mac no puede transcribir %@ en el dispositivo. LunarNotes nunca envía una grabación fuera para transcribirla, así que se dejó como está."
+                  "value" : "Este Mac no puede transcribir %@ en el dispositivo. Lunar Notes nunca envía una grabación fuera para transcribirla, así que se dejó como está."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Este iPad no puede transcribir %@ en el dispositivo. LunarNotes nunca envía una grabación fuera para transcribirla, así que se dejó como está."
+                  "value" : "Este iPad no puede transcribir %@ en el dispositivo. Lunar Notes nunca envía una grabación fuera para transcribirla, así que se dejó como está."
                 }
               }
             }
@@ -39421,31 +39427,31 @@
               "applevision" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Cet iPad ne peut pas transcrire %@ sur l’appareil. LunarNotes n’envoie jamais un enregistrement ailleurs pour le transcrire ; il a donc été laissé tel quel."
+                  "value" : "Cet iPad ne peut pas transcrire %@ sur l’appareil. Lunar Notes n’envoie jamais un enregistrement ailleurs pour le transcrire ; il a donc été laissé tel quel."
                 }
               },
               "ipad" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Cet iPad ne peut pas transcrire %@ sur l’appareil. LunarNotes n’envoie jamais un enregistrement ailleurs pour le transcrire ; il a donc été laissé tel quel."
+                  "value" : "Cet iPad ne peut pas transcrire %@ sur l’appareil. Lunar Notes n’envoie jamais un enregistrement ailleurs pour le transcrire ; il a donc été laissé tel quel."
                 }
               },
               "iphone" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Cet iPhone ne peut pas transcrire %@ sur l’appareil. LunarNotes n’envoie jamais un enregistrement ailleurs pour le transcrire ; il a donc été laissé tel quel."
+                  "value" : "Cet iPhone ne peut pas transcrire %@ sur l’appareil. Lunar Notes n’envoie jamais un enregistrement ailleurs pour le transcrire ; il a donc été laissé tel quel."
                 }
               },
               "mac" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Ce Mac ne peut pas transcrire %@ sur l’appareil. LunarNotes n’envoie jamais un enregistrement ailleurs pour le transcrire ; il a donc été laissé tel quel."
+                  "value" : "Ce Mac ne peut pas transcrire %@ sur l’appareil. Lunar Notes n’envoie jamais un enregistrement ailleurs pour le transcrire ; il a donc été laissé tel quel."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Cet iPad ne peut pas transcrire %@ sur l’appareil. LunarNotes n’envoie jamais un enregistrement ailleurs pour le transcrire ; il a donc été laissé tel quel."
+                  "value" : "Cet iPad ne peut pas transcrire %@ sur l’appareil. Lunar Notes n’envoie jamais un enregistrement ailleurs pour le transcrire ; il a donc été laissé tel quel."
                 }
               }
             }
@@ -39837,24 +39843,24 @@
         }
       }
     },
-    "This Mac can't transcribe %@ on the device. LunarNotes never sends a recording away to be transcribed, so it was left as it is." : {
+    "This Mac can't transcribe %@ on the device. Lunar Notes never sends a recording away to be transcribed, so it was left as it is." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dieser Mac kann %@ nicht auf dem Gerät transkribieren. LunarNotes sendet eine Aufnahme nie zum Transkribieren weg, daher wurde sie unverändert gelassen."
+            "value" : "Dieser Mac kann %@ nicht auf dem Gerät transkribieren. Lunar Notes sendet eine Aufnahme nie zum Transkribieren weg, daher wurde sie unverändert gelassen."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Este Mac no puede transcribir %@ en el dispositivo. LunarNotes nunca envía una grabación fuera para transcribirla, así que se dejó como está."
+            "value" : "Este Mac no puede transcribir %@ en el dispositivo. Lunar Notes nunca envía una grabación fuera para transcribirla, así que se dejó como está."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ce Mac ne peut pas transcrire %@ sur l’appareil. LunarNotes n’envoie jamais un enregistrement ailleurs pour le transcrire ; il a donc été laissé tel quel."
+            "value" : "Ce Mac ne peut pas transcrire %@ sur l’appareil. Lunar Notes n’envoie jamais un enregistrement ailleurs pour le transcrire ; il a donc été laissé tel quel."
           }
         }
       }
@@ -40013,46 +40019,46 @@
         }
       }
     },
-    "This notebook was saved by a newer version of LunarNotes and can't be changed here." : {
+    "This notebook was saved by a newer version of Lunar Notes and can't be changed here." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dieses Notizbuch wurde mit einer neueren Version von LunarNotes gesichert und kann hier nicht geändert werden."
+            "value" : "Dieses Notizbuch wurde mit einer neueren Version von Lunar Notes gesichert und kann hier nicht geändert werden."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Este cuaderno se guardó con una versión más reciente de LunarNotes y no se puede modificar aquí."
+            "value" : "Este cuaderno se guardó con una versión más reciente de Lunar Notes y no se puede modificar aquí."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ce carnet a été enregistré avec une version plus récente de LunarNotes et ne peut pas être modifié ici."
+            "value" : "Ce carnet a été enregistré avec une version plus récente de Lunar Notes et ne peut pas être modifié ici."
           }
         }
       }
     },
-    "This notebook was saved by a newer version of LunarNotes, so it opens read-only." : {
+    "This notebook was saved by a newer version of Lunar Notes, so it opens read-only." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dieses Notizbuch wurde mit einer neueren Version von LunarNotes gesichert und wird daher schreibgeschützt geöffnet."
+            "value" : "Dieses Notizbuch wurde mit einer neueren Version von Lunar Notes gesichert und wird daher schreibgeschützt geöffnet."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Este cuaderno se guardó con una versión más reciente de LunarNotes, así que se abre en modo de solo lectura."
+            "value" : "Este cuaderno se guardó con una versión más reciente de Lunar Notes, así que se abre en modo de solo lectura."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ce carnet a été enregistré avec une version plus récente de LunarNotes : il s’ouvre en lecture seule."
+            "value" : "Ce carnet a été enregistré avec une version plus récente de Lunar Notes : il s’ouvre en lecture seule."
           }
         }
       }
@@ -42035,24 +42041,24 @@
         }
       }
     },
-    "Turn on Camera for LunarNotes in Settings to take photos for your pages." : {
+    "Turn on Camera for Lunar Notes in Settings to take photos for your pages." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aktiviere in den Einstellungen „Kamera“ für LunarNotes, um Fotos für deine Seiten aufzunehmen."
+            "value" : "Aktiviere in den Einstellungen „Kamera“ für Lunar Notes, um Fotos für deine Seiten aufzunehmen."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Activa la cámara para LunarNotes en Ajustes para hacer fotos para tus páginas."
+            "value" : "Activa la cámara para Lunar Notes en Ajustes para hacer fotos para tus páginas."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Activez l’appareil photo pour LunarNotes dans Réglages pour prendre des photos pour vos pages."
+            "value" : "Activez l’appareil photo pour Lunar Notes dans Réglages pour prendre des photos pour vos pages."
           }
         }
       }

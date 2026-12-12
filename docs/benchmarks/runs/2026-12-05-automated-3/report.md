@@ -1,7 +1,7 @@
 # Benchmark run 2026-12-05-automated-3
 
 - Date: 2026-12-05
-- LunarNotes version: 1.0
+- Lunar Notes version: 1.0
 - Build: 9
 - Commit: 293562e (with uncommitted changes)
 - Configuration: Debug
@@ -19,7 +19,7 @@ Procedure: [procedures/pencil-latency.md](../../procedures/pencil-latency.md)
 
 ### Time to start writing
 
-How long from opening LunarNotes to the first stroke?
+How long from opening Lunar Notes to the first stroke?
 
 Conditions for every row: cold launch: terminated from the background, launched again; the notebook reopens by itself, input: finger, -drawingInput anyInput, return: Home Screen for 2 s, then back to the app, runs: 5, stroke: one XCUITest drag on page 1
 

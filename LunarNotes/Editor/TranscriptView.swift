@@ -81,8 +81,8 @@ struct TranscriptView: View {
         ScrollView {
             EmptyPlate("No Transcript Yet", systemImage: "quote.bubble",
                        message: (Device.isMac
-                           ? Text("LunarNotes can write down what was said, so you can read it, search for it and jump to any moment. The recording is transcribed on this Mac.")
-                           : Text("LunarNotes can write down what was said, so you can read it, search for it and jump to any moment. The recording is transcribed on this iPad.")))
+                           ? Text("Lunar Notes can write down what was said, so you can read it, search for it and jump to any moment. The recording is transcribed on this Mac.")
+                           : Text("Lunar Notes can write down what was said, so you can read it, search for it and jump to any moment. The recording is transcribed on this iPad.")))
         }
         .scrollBounceBehavior(.basedOnSize)
         // The button stays in reach however long the words above it run.

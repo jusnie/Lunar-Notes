@@ -1,8 +1,8 @@
-# LunarNotes architecture
+# Lunar Notes architecture
 
 How the app is built and why. The README says what each feature does, [DESIGN.md](DESIGN.md) covers the visual system and [DEVICE-CHECKS.md](DEVICE-CHECKS.md) lists what still needs a real iPad.
 
-LunarNotes is owned and maintained by Yasuda. The file formats written by earlier versions of the app are still read, so an older library opens as it is.
+Lunar Notes is owned and maintained by Yasuda. The file formats written by earlier versions of the app are still read, so an older library opens as it is.
 
 ## Editor: one canvas per page, in a UIKit page stack
 
@@ -393,7 +393,7 @@ Every cache is bounded: LRUs of 6 PDF documents, 12 page images and 120 thumbnai
 
 ## v1 and v2, before and after
 
-Same run for both columns, on the "LunarNotes Bench" iPad Pro 11-inch (M5) simulator, iOS 27.0, Debug build, M4 Mac mini at load average 3 to 4. Timings are medians from `LunarNotesTests/PerformanceBaselineTests` (`LUNARNOTES_PERF=1`); the v1 column was measured before v1 was removed in M6.
+Same run for both columns, on the "Lunar Notes Bench" iPad Pro 11-inch (M5) simulator, iOS 27.0, Debug build, M4 Mac mini at load average 3 to 4. Timings are medians from `LunarNotesTests/PerformanceBaselineTests` (`LUNARNOTES_PERF=1`); the v1 column was measured before v1 was removed in M6.
 
 | Measure | v1 | v2 | Target |
 |---|---|---|---|

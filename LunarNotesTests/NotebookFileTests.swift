@@ -446,7 +446,7 @@ final class NotebookFileTests: XCTestCase {
         XCTAssertFalse(NotebookFile.isOne(URL(filePath: "/tmp/Notes.pdf")))
         XCTAssertFalse(NotebookFile.isOne(try XCTUnwrap(URL(string: "lunarnotes://open"))))
         XCTAssertTrue(NotebookFile.isBackup(URL(filePath: "/tmp/LunarNotes Backup.lunarnotesbackup")))
-        XCTAssertTrue(NotebookFile.isBackup(URL(filePath: "/tmp/OwlLuna Backup.owllunabackup")), "a backup OwlLuna wrote still restores")
+        XCTAssertTrue(NotebookFile.isBackup(URL(filePath: "/tmp/Lunar Notes Backup.owllunabackup")), "a backup from an earlier version still restores")
         XCTAssertEqual(UTType(filenameExtension: NotebookFile.fileExtension), .lunarNotesNotebooks)
         let unknown = try XCTUnwrap(UTType(filenameExtension: "unregistered-lunarnotes-notebooks", conformingTo: .data))
         for type in [UTType.lunarNotesNotebooks, .appleArchive, .data, unknown] {

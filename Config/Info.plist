@@ -18,7 +18,7 @@
 		</dict>
 		<dict>
 			<key>CFBundleTypeName</key>
-			<string>LunarNotes notebooks</string>
+			<string>Lunar Notes notebooks</string>
 			<key>CFBundleTypeRole</key>
 			<string>Editor</string>
 			<key>LSHandlerRank</key>
@@ -61,7 +61,7 @@
 				<string>public.data</string>
 			</array>
 			<key>UTTypeDescription</key>
-			<string>LunarNotes backup</string>
+			<string>Lunar Notes backup</string>
 			<key>UTTypeIdentifier</key>
 			<string>com.yasuda.lunarnotes.backup</string>
 			<key>UTTypeTagSpecification</key>
@@ -80,7 +80,7 @@
 				<string>public.data</string>
 			</array>
 			<key>UTTypeDescription</key>
-			<string>LunarNotes notebooks</string>
+			<string>Lunar Notes notebooks</string>
 			<key>UTTypeIdentifier</key>
 			<string>com.yasuda.lunarnotes.notebooks</string>
 			<key>UTTypeTagSpecification</key>
@@ -98,7 +98,7 @@
 				<string>public.composite-content</string>
 			</array>
 			<key>UTTypeDescription</key>
-			<string>LunarNotes notebook</string>
+			<string>Lunar Notes notebook</string>
 			<key>UTTypeIdentifier</key>
 			<string>com.yasuda.lunarnotes.notebook</string>
 			<key>UTTypeTagSpecification</key>
@@ -115,7 +115,7 @@
 				<string>public.data</string>
 			</array>
 			<key>UTTypeDescription</key>
-			<string>LunarNotes notebook</string>
+			<string>Lunar Notes notebook</string>
 			<key>UTTypeIdentifier</key>
 			<string>com.yasuda.lunarnotes.notebook-reference</string>
 		</dict>
@@ -125,7 +125,7 @@
 				<string>public.data</string>
 			</array>
 			<key>UTTypeDescription</key>
-			<string>LunarNotes page</string>
+			<string>Lunar Notes page</string>
 			<key>UTTypeIdentifier</key>
 			<string>com.yasuda.lunarnotes.page-reference</string>
 		</dict>
@@ -135,7 +135,7 @@
 				<string>public.data</string>
 			</array>
 			<key>UTTypeDescription</key>
-			<string>LunarNotes tab</string>
+			<string>Lunar Notes tab</string>
 			<key>UTTypeIdentifier</key>
 			<string>com.yasuda.lunarnotes.tab-reference</string>
 		</dict>
