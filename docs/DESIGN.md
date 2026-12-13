@@ -148,6 +148,12 @@ same Hairline as the presenter and transcript panels.
   on the Page (ink), or Make Flashcards. Each is one Undo step, and the row after it says so.
 - Nothing is drawn with a shadow or a blur; the panel is surfaces and hairlines like everything else.
 
+With a cloud model chosen and a key saved, Settings asks the provider what that key can use and offers the answer as a
+choice row, rather than naming a model in the app. Only models that answer a question are listed: OpenAI's list has no
+type, so its embedding, speech, image and realtime families are named out, and fine-tunes are kept; Anthropic's retired
+models are dropped because naming one in a request fails. A saved choice that the list no longer holds stays in the row,
+so it never reads blank. Nothing is fetched until a key is saved, and the only thing fetched is the list itself.
+
 `Shared/Assistant` holds what can be tested without a model: the prompt each action sends, and the parser that reads
 an answer back into lines, cards and the diagram grammar (`SHAPE kind x y w h`, `LABEL x y words`, in unit fractions
 from the top left). `LunarNotes/Assistant` holds the panel, the note context, the ink builder and the placement.

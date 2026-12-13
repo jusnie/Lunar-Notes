@@ -16,7 +16,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
   turns it into flashcards, or draws a labelled diagram, reading what was already read from the page and the pages
   around it. Summaries and explanations go onto the page as a text box, diagrams are drawn as real ink that erases
   and moves like your own, and cards go into the notebook's deck. Apple's on-device model answers by default, so
-  nothing leaves the device; Settings › Assistant can point it at OpenAI or Anthropic with your own API key instead.
+  nothing leaves the device; Settings › Assistant can point it at OpenAI or Anthropic with your own API key instead,
+  and offers the models that key can use, read from the provider's own list.
 - Settings › Apple Pencil has Scribble Sensitivity under Scribble to Erase, shown while that switch is on: Stricter, Standard or Easier. Easier erases with a shorter, looser scribble that turns back four times and covers a third of a stroke; Stricter wants seven turns over two thirds of it. Standard is as before. (Issue 71)
 
 ### Fixed

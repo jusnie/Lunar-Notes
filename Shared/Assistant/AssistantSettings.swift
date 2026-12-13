@@ -6,6 +6,8 @@ import Security
 enum AssistantSettings {
     static let enabledKey = "assistant.enabled"
     static let cloudKey = "assistant.cloud"
+    /// The model chosen for each provider, by provider. Nil means the provider's own first choice.
+    static let modelKey = "assistant.model"
 
     /// Which cloud models the app can talk to, each with the endpoint and request it needs.
     enum Cloud: String, CaseIterable, Sendable, Identifiable {
@@ -26,6 +28,14 @@ enum AssistantSettings {
             case .anthropic: "sk-ant-…"
             }
         }
+
+        /// What is used until a model is picked from the key's own list.
+        var defaultModel: String {
+            switch self {
+            case .openAI: "gpt-4o-mini"
+            case .anthropic: "claude-3-5-haiku-latest"
+            }
+        }
     }
 
     @MainActor
@@ -40,6 +50,20 @@ enum AssistantSettings {
 
     /// Whether the on-device model can answer on this device.
     static var onDeviceAvailable: Bool { OnDeviceAssistant.isAvailable }
+
+    /// The model chosen for `cloud`, or the provider's first choice when none has been.
+    @MainActor
+    static func model(for cloud: Cloud) -> String {
+        let saved = UserDefaults.standard.dictionary(forKey: modelKey) as? [String: String]
+        return saved?[cloud.rawValue] ?? cloud.defaultModel
+    }
+
+    @MainActor
+    static func setModel(_ model: String?, for cloud: Cloud) {
+        var saved = UserDefaults.standard.dictionary(forKey: modelKey) as? [String: String] ?? [:]
+        saved[cloud.rawValue] = model
+        UserDefaults.standard.set(saved, forKey: modelKey)
+    }
 }
 
 /// The keychain, one item per cloud model, kept out of backups and never synced.

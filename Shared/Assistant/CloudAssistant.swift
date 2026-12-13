@@ -5,14 +5,15 @@ import Foundation
 struct CloudAssistant: AssistantProvider {
     let cloud: AssistantSettings.Cloud
     let key: String
-    var model: String { Self.model(for: cloud) }
+    /// One of the models the key lists, or the provider's first choice until one is picked.
+    let model: String
     let source: AssistantSource = .cloud
 
-    static func model(for cloud: AssistantSettings.Cloud) -> String {
-        switch cloud {
-        case .openAI: "gpt-4o-mini"
-        case .anthropic: "claude-3-5-haiku-latest"
-        }
+    @MainActor
+    init(cloud: AssistantSettings.Cloud, key: String) {
+        self.cloud = cloud
+        self.key = key
+        self.model = AssistantSettings.model(for: cloud)
     }
 
     func answer(_ request: AssistantRequest) async throws -> AssistantAnswer {
@@ -58,7 +59,12 @@ struct CloudAssistant: AssistantProvider {
         }
         let (data, response) = try await URLSession.shared.data(for: request)
         if let http = response as? HTTPURLResponse, !(200..<300).contains(http.statusCode) {
-            throw AssistantError.transport(message(in: data) ?? "The cloud model answered \(http.statusCode).")
+            // A model the key can no longer use says so in the provider's own words; pass them on rather than a code.
+            let reason = message(in: data) ?? String(localized: "The cloud model answered %lld.", defaultValue: "The cloud model answered \(http.statusCode).")
+            if http.statusCode == 404 || (http.statusCode == 400 && reason.localizedCaseInsensitiveContains("model")) {
+                throw AssistantError.transport(reason + " " + String(localized: "Pick another model in Settings › Assistant."))
+            }
+            throw AssistantError.transport(reason)
         }
         let text = reply(in: data, cloud: cloud)
         guard !text.isEmpty else { throw AssistantError.transport(String(localized: "The cloud model sent nothing back.")) }

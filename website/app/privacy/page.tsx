@@ -408,6 +408,14 @@ export default function PrivacyPolicy() {
                 About links to this website and to GitHub. What a visit here records is under{' '}
                 <a href="#website">This website</a>; other sites have privacy policies of their own.
               </li>
+              <li>
+                <strong>Ask the assistant.</strong> The assistant answers with Apple Intelligence on the device, and
+                nothing it is asked leaves the device. If you choose OpenAI or Anthropic in Settings › Assistant and save your
+                own API key, the app first asks that provider which models your key can use, sending it only the key,
+                and then, when you ask something, sends the notes on show and your question to the model you picked.
+                What that provider does with them is governed by its privacy policy, not mine. The key is kept in this
+                device&rsquo;s keychain, and Remove Key deletes it.
+              </li>
             </ul>
             <p>Where a file goes after the share sheet is up to the app or service you chose there.</p>
           </Part>

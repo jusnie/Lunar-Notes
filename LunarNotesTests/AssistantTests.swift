@@ -2,6 +2,7 @@ import XCTest
 @testable import LunarNotes
 
 /// The assistant's two halves that can be checked without a model: what it sends, and how it reads an answer back.
+@MainActor
 final class AssistantTests: XCTestCase {
     // MARK: What is asked
 
@@ -56,6 +57,65 @@ final class AssistantTests: XCTestCase {
     func testAnUnlabelledAnswerStillMakesLines() {
         let lines = AssistantOutput.parse("Mitochondria make ATP.", for: .study)
         XCTAssertEqual(lines, [.text("Mitochondria make ATP.")])
+    }
+
+    // MARK: The key's own models
+
+    func testOnlyModelsThatAnswerAreListed() {
+        // OpenAI lists embeddings, audio and image models on the same endpoint; a person shouldn't have to know that.
+        XCTAssertTrue(CloudModel(id: "gpt-4o-mini", name: "", note: nil).canAnswer(.openAI))
+        XCTAssertTrue(CloudModel(id: "o3-mini", name: "", note: nil).canAnswer(.openAI))
+        XCTAssertFalse(CloudModel(id: "text-embedding-3-small", name: "", note: nil).canAnswer(.openAI))
+        XCTAssertFalse(CloudModel(id: "whisper-1", name: "", note: nil).canAnswer(.openAI))
+        XCTAssertFalse(CloudModel(id: "dall-e-3", name: "", note: nil).canAnswer(.openAI))
+        XCTAssertFalse(CloudModel(id: "gpt-4o-realtime-preview", name: "", note: nil).canAnswer(.openAI))
+        XCTAssertFalse(CloudModel(id: "gpt-3.5-turbo", name: "", note: nil).canAnswer(.openAI))
+        // A fine-tune the person made answers, and is theirs alone.
+        XCTAssertTrue(CloudModel(id: "ft:gpt-4o-mini:org:suffix:id", name: "", note: nil).canAnswer(.openAI))
+        XCTAssertTrue(CloudModel(id: "claude-3-5-haiku-latest", name: "", note: nil).canAnswer(.anthropic))
+        XCTAssertFalse(CloudModel(id: "claude-2.1", name: "", note: nil).canAnswer(.anthropic))
+    }
+
+    func testModelNamesReadPlainly() {
+        XCTAssertEqual(CloudModel.readable(id: "gpt-4o-mini-2024-07-18", displayName: nil), "GPT-4o Mini")
+        XCTAssertEqual(CloudModel.readable(id: "claude-3-5-sonnet-20241022", displayName: nil), "Claude 3.5 Sonnet")
+        XCTAssertEqual(CloudModel.readable(id: "claude-sonnet-4-20250514", displayName: nil), "Claude Sonnet 4")
+        // The provider's own name wins when it sends one.
+        XCTAssertEqual(CloudModel.readable(id: "claude-3-5-haiku-latest", displayName: "Claude Haiku 3.5"), "Claude Haiku 3.5")
+    }
+
+    func testTheProviderListIsRead() throws {
+        let json = #"{"object":"list","data":[{"id":"gpt-4o"},{"id":"gpt-4o-mini"},{"id":"text-embedding-3-small"}]}"#
+        let models = CloudModels.parse(Data(json.utf8), cloud: .openAI)
+        XCTAssertEqual(models.map(\.id), ["gpt-4o", "gpt-4o-mini", "text-embedding-3-small"])
+        XCTAssertTrue(models.contains { $0.id == "text-embedding-3-small" }, "filtering happens after parsing")
+    }
+
+    /// A model saved before the key changed, or before the provider dropped it, still reads plainly in the row.
+    func testAModelTheListNoLongerHoldsStillReads() {
+        let listed = [CloudModel(id: "gpt-4o", name: "GPT-4o", note: nil)]
+        let saved = "gpt-4.1"
+        XCTAssertFalse(listed.contains { $0.id == saved }, "the pick is not in the list")
+        XCTAssertEqual(CloudModel.readable(id: saved, displayName: nil), "GPT-4.1", "and still has a name to show")
+        // The row keeps the saved pick, then the list, so the menu is never blank and never loses the choice.
+        XCTAssertEqual([saved] + listed.map(\.id), ["gpt-4.1", "gpt-4o"])
+    }
+
+    /// Anthropic sends its own readable names, a retirement mark and a cursor for the next page.
+    func testAnthropicListIsRead() throws {
+        let json = #"""
+        {"data":[{"id":"claude-sonnet-4-20250514","display_name":"Claude Sonnet 4","type":"model","lifecycle":"active"},
+                 {"id":"claude-3-opus-20240229","display_name":"Claude Opus 3","type":"model","lifecycle":"retired"}],
+         "has_more":true,"first_id":"claude-sonnet-4-20250514","last_id":"claude-3-opus-20240229"}
+        """#
+        let models = CloudModels.parse(Data(json.utf8), cloud: .anthropic)
+        XCTAssertEqual(models.map(\.name), ["Claude Sonnet 4", "Claude Opus 3"])
+        XCTAssertEqual(models.filter { $0.isRetired }.map(\.id), ["claude-3-opus-20240229"])
+        // Retired models fail when named, so they never reach the picker.
+        XCTAssertTrue(models.filter { !$0.isRetired }.allSatisfy { $0.canAnswer(.anthropic) })
+        let page = try XCTUnwrap(CloudModels.page(Data(json.utf8)))
+        XCTAssertTrue(page.hasMore)
+        XCTAssertEqual(page.lastID, "claude-3-opus-20240229")
     }
 
     // MARK: Diagrams
