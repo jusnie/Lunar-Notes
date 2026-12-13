@@ -46,7 +46,9 @@ That invite is the beta's, and points at the app's TestFlight build, until Lunar
 - Import PDFs and write on them, select their text to copy or highlight it, and scan paper with the camera.
 - Hide an answer under study tape, make flashcards from it, and review them with spaced repetition.
 - Record alongside a notebook, then replay it with your ink appearing as it was written.
-- Search handwriting, typed text, PDFs, scans and transcripts.
+- Ask the assistant about a page: summarise it, have it explained, turn it into flashcards, or draw a diagram. It reads
+  what was written, on Apple's on-device model by default, and puts the answer on the page as a text box, as ink, or as
+  cards. A cloud model can be chosen instead in Settings › Assistant, with your own key.
 - Whiteboards with no edges, fourteen paper templates in nine colours, and typed text boxes with LaTeX formulas.
 - iCloud sync between your devices, a backup of the whole library to one file, and export as PDF, images, SVG, text or Markdown.
 
@@ -165,7 +167,9 @@ From [a note from the developer](https://github.com/yasuda-dev/Lunar-Notes) on t
 
 ## Privacy
 
-Lunar Notes has no accounts and no analytics. Handwriting, speech and printed text are read on the device. Transcription runs only when you ask, and only if the device can do it without a server. Translation and study guides also run on the device. The calendar is read only for today's events, and the camera only while you scan.
+Lunar Notes has no accounts and no analytics. Handwriting, speech and printed text are read on the device. Transcription runs only when you ask, and only if the device can do it without a server. Translation, study guides and the assistant also run on the device. The calendar is read only for today's events, and the camera only while you scan.
+
+The assistant uses Apple's on-device model by default, and nothing it is asked leaves the device. If you choose a cloud model in Settings › Assistant and save your own API key, then when you ask it something the notes on show and your question are sent to that model. The key is kept in the device's keychain, and no other part of the app calls the network.
 
 On a device that has never synced, iCloud sync copies nothing until you allow it in Settings › iCloud. With it on, your library goes to the app's private container in your own iCloud. The writing history (`Library/activity.json`) is never synced, though your backups include it; Settings › Writing History turns it off or clears it.
 

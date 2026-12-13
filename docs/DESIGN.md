@@ -134,6 +134,28 @@ At night the cover boards dim about 10% and labels stay light; paper and ink nev
 - Flashcards are cream index cards (`CardPaper`). In study, Show Answer and Good are cloth; Again and Easy are boards. A card made from study tape answers in place: its tape peels off the clipping (`TapeLiftClipping`). A sitting ends with a tally slip (`TallySlip`): a plate with a cloth edge, the counts, and this week's study days as squares, ticked where cards were studied. It never counts a run of days.
 - Widgets use Paper and Ink, the system serif and small caps. This Week never frames a run of days as a streak to keep.
 
+## Assistant
+
+The assistant sits beside the page in the editor, never in a sheet: writing carries on under it. It is asked for from
+More › Study › Assistant, or ⌘⇧A on a Mac, and takes a 320-pt Surface column on the ribbons' side, ruled off by the
+same Hairline as the presenter and transcript panels.
+
+- The panel is four actions (Summarise, Explain, Make Study Cards, Draw a Diagram) over one asking field. Each action
+  is a secondary button; the asking field is a paper plate with a hairline.
+- An answer is a plate with the words in Ink and the source in meta: "On device" or "Cloud". A diagram answer also
+  shows the drawing as a square, in the same shapes it will land on the page.
+- One action turns an answer into something on the page, and only that one shows: Put on the Page (a text box), Draw
+  on the Page (ink), or Make Flashcards. Each is one Undo step, and the row after it says so.
+- Nothing is drawn with a shadow or a blur; the panel is surfaces and hairlines like everything else.
+
+`Shared/Assistant` holds what can be tested without a model: the prompt each action sends, and the parser that reads
+an answer back into lines, cards and the diagram grammar (`SHAPE kind x y w h`, `LABEL x y words`, in unit fractions
+from the top left). `LunarNotes/Assistant` holds the panel, the note context, the ink builder and the placement.
+
+The note context is the words the app already read — the page's recognised text, its typed boxes and what its PDFs and
+pictures said — never the ink itself. The page on show comes first, then its neighbours, up to about two thousand
+words.
+
 ## App icon
 
 Yasuda's LN monogram: one continuous rounded ribbon, an L and an N, black on white. The drawing is the icon — it is

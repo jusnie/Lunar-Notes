@@ -69,6 +69,7 @@ struct ItemSelection: Equatable {
 
 enum PageFit { case width, page }
 
+/// The assistant's panel is beside the page rather than a mode of its own: writing carries on under it.
 /// Focus hides the chrome and leaves the tool tray; presenting hides both and turns the Pencil into a laser pointer;
 /// replaying plays a recording while the ink written during it appears as it was written; selecting picks ink out
 /// across pages to move, copy or delete; finding looks for words and marks them on the pages; selecting text picks

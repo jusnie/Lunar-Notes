@@ -64,6 +64,7 @@ struct LunarNotesSettingsView: View {
         NavigationStack {
             VStack(alignment: .leading, spacing: Space.x8) {
                 appearanceSection
+                AssistantSettingsSection()
                 inputSection
                 pencilSection
                 if !Device.isMac { fingerSection }

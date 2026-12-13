@@ -159,6 +159,7 @@ fileprivate struct EditorContent: View {
     @State private var bookmarkName = ""
     @State private var editingNotes: NotesTarget?
     @State private var presenterPanel: Bool?
+    @State private var showsAssistant = false
     @State private var presentingSince = Date.now
     @State private var readingInk: InkToRead?
     @State private var hidesTranscript = false
@@ -198,6 +199,11 @@ fileprivate struct EditorContent: View {
     /// Notes and the next page sit beside the page while a second screen shows it, or when asked for.
     private var showsPresenterPanel: Bool {
         session.mode == .presenting && !isCompact && (presenterPanel ?? ExternalDisplay.shared.isShowing)
+    }
+
+    /// The assistant sits beside the page while writing, when asked for, where there is room for a panel.
+    private var showsAssistantPanel: Bool {
+        showsAssistant && !isCompact && session.mode == .writing && !document.isReadOnly && !showsPagesColumn
     }
 
     /// What was said sits beside the page while a transcribed recording is replayed.
@@ -282,6 +288,11 @@ fileprivate struct EditorContent: View {
 
     @ViewBuilder
     private var sidePanels: some View {
+        if showsAssistantPanel {
+            AssistantPanel(session: session, side: side)
+                .frame(width: 320)
+                .transition(.move(edge: side.edge))
+        }
         if showsPresenterPanel {
             PresenterPanel(session: session, since: presentingSince, side: side) {
                 if let page = session.shownPage { editingNotes = NotesTarget(id: page.id) }
@@ -642,6 +653,7 @@ fileprivate struct EditorContent: View {
         if mode == .presenting {
             presentingSince = .now
             presenterPanel = nil
+            showsAssistant = false
         }
         withAnimation(Motion.adaptive(Motion.standard, reduceMotion: reduceMotion)) { session.enter(mode) }
         if mode == .finding { findText = "" }
@@ -962,7 +974,7 @@ fileprivate struct EditorContent: View {
             ribbon
             if side == .leading { AnyView(bookmarkRibbon) }
         }
-        .padding(Edge.Set(side.edge), Space.x8)
+        .padding(Edge.Set(side.edge), showsAssistantPanel ? Space.x2 : Space.x8)
     }
 
     /// A slim ribbon beside the page number: mustard once the page is bookmarked.
@@ -1621,6 +1633,12 @@ fileprivate struct EditorContent: View {
 
     @ViewBuilder
     private var studyRows: some View {
+        Button { withAnimation(Motion.adaptive(Motion.standard, reduceMotion: reduceMotion)) { showsAssistant.toggle() } } label: {
+            Label(showsAssistantPanel ? "Hide Assistant" : "Assistant", systemImage: "sparkles")
+        }
+        .disabled(isCompact)
+        .keyboardShortcut(shortcut("a", [.command, .shift], always: true))
+        .accessibilityIdentifier("editor.assistant")
         Button { showingDeck = true } label: { Label("Flashcards…", systemImage: "rectangle.on.rectangle.angled") }
         Button { studyGuide = StudyGuideRequest(scope: .notebook) } label: { Label("Study Guide…", systemImage: "text.badge.star") }
         if !session.liftedTapes.isEmpty {
