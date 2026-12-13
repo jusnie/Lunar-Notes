@@ -17,7 +17,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
   around it. Summaries and explanations go onto the page as a text box, diagrams are drawn as real ink that erases
   and moves like your own, and cards go into the notebook's deck. Apple's on-device model answers by default, so
   nothing leaves the device; Settings › Assistant can point it at OpenAI or Anthropic with your own API key instead,
-  and offers the models that key can use, read from the provider's own list.
+  and offers the models that key can use, read from the provider's own list. A server of your own can be used instead
+  by its address (OpenRouter, Groq, a model running on your Mac), speaking either OpenAI's or Anthropic's shape of
+  request, worked out or chosen; a Test button sends one small question and says whether it answered.
 - Settings › Apple Pencil has Scribble Sensitivity under Scribble to Erase, shown while that switch is on: Stricter, Standard or Easier. Easier erases with a shorter, looser scribble that turns back four times and covers a third of a stroke; Stricter wants seven turns over two thirds of it. Standard is as before. (Issue 71)
 
 ### Fixed

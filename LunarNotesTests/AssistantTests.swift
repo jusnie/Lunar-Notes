@@ -118,6 +118,66 @@ final class AssistantTests: XCTestCase {
         XCTAssertEqual(page.lastID, "claude-3-opus-20240229")
     }
 
+    // MARK: A server of one's own
+
+    /// An address is written the way people write them down, not the way URL parsers want them.
+    func testAServerAddressIsReadAsPeopleWriteIt() {
+        XCTAssertEqual(CustomServer.base(from: "http://localhost:11434")?.absoluteString, "http://localhost:11434")
+        // A bare host and port is the usual way to write a server run by hand, and it is plain HTTP.
+        XCTAssertEqual(CustomServer.base(from: "localhost:11434")?.absoluteString, "http://localhost:11434")
+        XCTAssertEqual(CustomServer.base(from: " ollama ")?.absoluteString, "http://ollama")
+        // A trailing slash is not part of the address, and a query isn't part of a base.
+        XCTAssertEqual(CustomServer.base(from: "https://openrouter.ai/api/v1/")?.absoluteString, "https://openrouter.ai/api/v1")
+        XCTAssertEqual(CustomServer.base(from: "https://example.com/v1?x=1")?.absoluteString, "https://example.com/v1")
+        // An address over plain HTTP elsewhere is taken as written; nothing is upgraded behind the person's back.
+        XCTAssertEqual(CustomServer.base(from: "http://192.168.1.20:11434/v1")?.absoluteString, "http://192.168.1.20:11434/v1")
+        // An address written in brackets, as IPv6 is, is a host too.
+        XCTAssertEqual(CustomServer.base(from: "[::1]:8080")?.absoluteString, "http://[::1]:8080")
+        XCTAssertEqual(CustomServer.base(from: "my-server.local")?.absoluteString, "http://my-server.local")
+        for wrong in ["", "  ", "has a space", ":8080", "http://", "ftp://example.com", "localhost:http",
+                      "localhost:", "-bad.com", "bad-.com", ".hidden"] {
+            XCTAssertNil(CustomServer.base(from: wrong), wrong)
+        }
+    }
+
+    /// Both request families take `chat/completions` or `messages` under `v1`; the path is filled in, not assumed.
+    func testThePathIsFilledInOnlyWhereItIsMissing() throws {
+        let base = try XCTUnwrap(CustomServer.base(from: "http://localhost:11434"))
+        XCTAssertEqual(CustomServer.endpoint(base, .openAI).absoluteString, "http://localhost:11434/v1/chat/completions")
+        XCTAssertEqual(CustomServer.endpoint(base, .anthropic).absoluteString, "http://localhost:11434/v1/messages")
+        XCTAssertEqual(CustomServer.models(base).absoluteString, "http://localhost:11434/v1/models")
+
+        let versioned = try XCTUnwrap(CustomServer.base(from: "https://openrouter.ai/api/v1"))
+        XCTAssertEqual(CustomServer.endpoint(versioned, .openAI).absoluteString, "https://openrouter.ai/api/v1/chat/completions")
+        XCTAssertEqual(CustomServer.models(versioned).absoluteString, "https://openrouter.ai/api/v1/models")
+
+        // An address already naming the whole path is left exactly as it is.
+        let whole = try XCTUnwrap(CustomServer.base(from: "http://localhost:11434/v1/chat/completions"))
+        XCTAssertEqual(CustomServer.endpoint(whole, .openAI).absoluteString, "http://localhost:11434/v1/chat/completions")
+        let models = try XCTUnwrap(CustomServer.base(from: "http://localhost:11434/v1/models"))
+        XCTAssertEqual(CustomServer.models(models).absoluteString, "http://localhost:11434/v1/models")
+        // A gateway with its own prefix keeps it, and gets `v1` once, as its own models endpoint does.
+        let prefixed = try XCTUnwrap(CustomServer.base(from: "https://api.z.ai/api/anthropic"))
+        XCTAssertEqual(CustomServer.endpoint(prefixed, .anthropic).absoluteString, "https://api.z.ai/api/anthropic/v1/messages")
+        XCTAssertEqual(CustomServer.models(prefixed).absoluteString, "https://api.z.ai/api/anthropic/v1/models")
+    }
+
+    /// Nearly every such server speaks OpenAI's shape; an address that names the Messages API is taken at its word.
+    func testTheShapeAServerLikelyTakesIsGuessedFromItsAddress() throws {
+        XCTAssertEqual(CustomServer.suggested(try XCTUnwrap(CustomServer.base(from: "http://localhost:11434"))), .openAI)
+        XCTAssertEqual(CustomServer.suggested(try XCTUnwrap(CustomServer.base(from: "https://openrouter.ai/api/v1"))), .openAI)
+        XCTAssertEqual(CustomServer.suggested(try XCTUnwrap(CustomServer.base(from: "https://proxy.example.com/v1/messages"))), .anthropic)
+    }
+
+    /// A server of one's own lists what it serves, in whatever way it names it, and all of it answers.
+    func testAServerOfOnesOwnKeepsWhatItLists() {
+        XCTAssertTrue(CloudModel(id: "llama3.2", name: "", note: nil).canAnswer(.custom))
+        XCTAssertTrue(CloudModel(id: "qwen2.5:7b", name: "", note: nil).canAnswer(.custom))
+        XCTAssertFalse(CloudModel(id: "", name: "", note: nil).canAnswer(.custom))
+        // OpenAI's own filter still holds for OpenAI, so the two don't blur.
+        XCTAssertFalse(CloudModel(id: "text-embedding-3-small", name: "", note: nil).canAnswer(.openAI))
+    }
+
     // MARK: Diagrams
 
     func testDiagramShapesAndLabelsAreRead() {

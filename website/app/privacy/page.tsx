@@ -416,6 +416,14 @@ export default function PrivacyPolicy() {
                 What that provider does with them is governed by its privacy policy, not mine. The key is kept in this
                 device&rsquo;s keychain, and Remove Key deletes it.
               </li>
+              <li>
+                <strong>Use a server of your own.</strong> Settings › Assistant can be pointed at any server you choose,
+                such as one running on your own Mac or another address you type in, instead of OpenAI or Anthropic. The
+                app then sends that server the same things it would send a provider: the address&rsquo;s model list when
+                you save it, and the notes on show and your question when you ask one. Where that is, and what it keeps,
+                is up to you and whoever runs it; nothing about it passes through me. A test in Settings sends one short
+                question and no notes.
+              </li>
             </ul>
             <p>Where a file goes after the share sheet is up to the app or service you chose there.</p>
           </Part>

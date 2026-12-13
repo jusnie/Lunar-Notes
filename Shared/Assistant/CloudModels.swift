@@ -27,6 +27,10 @@ struct CloudModel: Identifiable, Hashable, Sendable {
         case .anthropic:
             // The Messages API serves Claude. Claude 2 and Instant are retired.
             return name.hasPrefix("claude-") && !name.contains("instant") && !name.contains("claude-2")
+        case .custom:
+            // A server of the person's own lists what it serves, in whatever way it names it. Anything it offers is
+            // taken at its word: it is the server that answers, and there is no other list to go by.
+            return !name.isEmpty
         }
     }
 
@@ -93,6 +97,7 @@ enum CloudModels {
         #if DEBUG
         if usesFakeModels { return scripted(cloud) }
         #endif
+        if cloud.isCustom { return try await custom(key: key) }
         var found: [CloudModel] = []
         var after: String?
         for _ in 0..<5 {
@@ -112,6 +117,34 @@ enum CloudModels {
         return answering.sorted { $0.id > $1.id }
     }
 
+    /// A server of the person's own, and what it says it serves.
+    ///
+    /// Many such servers list no models at all, and some refuse to list them without a key they don't need for a
+    /// question. That isn't a failure worth stopping for: the list falls back to the one model chosen, so the picker
+    /// still shows the model in force and the Test button is what says whether the server answers.
+    static func custom(key: String) async throws -> [CloudModel] {
+        guard let target = await AssistantSettings.customTarget else {
+            throw AssistantError.transport(String(localized: "Add the server's address in Settings › Assistant."))
+        }
+        var request = URLRequest(url: target.models)
+        request.httpMethod = "GET"
+        request.timeoutInterval = 20
+        if !key.isEmpty {
+            request.setValue("Bearer \(key)", forHTTPHeaderField: "Authorization")
+            request.setValue(key, forHTTPHeaderField: "x-api-key")
+        }
+        let chosen = await AssistantSettings.model(for: .custom)
+        func fallback() -> [CloudModel] {
+            chosen.isEmpty ? [] : [CloudModel(id: chosen, name: CloudModel.readable(id: chosen, displayName: nil), note: nil)]
+        }
+        guard let (data, response) = try? await URLSession.shared.data(for: request),
+              let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode)
+        else { return fallback() }
+        let listed = parse(data, cloud: .custom).filter { $0.canAnswer(.custom) && !$0.isRetired }
+        guard !listed.isEmpty else { return fallback() }
+        return listed.sorted { $0.id > $1.id }
+    }
+
     /// The page's cursor, for the providers that send one.
     static func page(_ data: Data) -> (hasMore: Bool, lastID: String?)? {
         guard let object = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
@@ -125,7 +158,7 @@ enum CloudModels {
         request.httpMethod = "GET"
         request.timeoutInterval = 20
         switch cloud {
-        case .openAI:
+        case .openAI, .custom:
             request.setValue("Bearer \(key)", forHTTPHeaderField: "Authorization")
         case .anthropic:
             request.setValue(key, forHTTPHeaderField: "x-api-key")
@@ -134,8 +167,11 @@ enum CloudModels {
         return request
     }
 
+    /// Every endpoint but a custom server's, which is where the person pointed it.
     static func endpoint(_ cloud: AssistantSettings.Cloud, after: String? = nil) -> URL {
         switch cloud {
+        case .custom:
+            return URL(string: "about:blank")!
         case .openAI:
             // OpenAI lists every model in one answer, so there is nothing to page through.
             return URL(string: "https://api.openai.com/v1/models")!
@@ -157,7 +193,7 @@ enum CloudModels {
         guard let object = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
               let entries = object["data"] as? [[String: Any]]
         else { return [] }
-        return entries.compactMap { entry in
+        return entries.compactMap { (entry: [String: Any]) -> CloudModel? in
             guard let id = entry["id"] as? String else { return nil }
             let display = entry["display_name"] as? String
             var model = CloudModel(id: id, name: CloudModel.readable(id: id, displayName: display), note: nil)
@@ -172,6 +208,9 @@ enum CloudModels {
         switch cloud {
         case .openAI: ["gpt-4o-mini", "gpt-4o", "gpt-5"].map { CloudModel(id: $0, name: CloudModel.readable(id: $0, displayName: nil), note: nil) }
         case .anthropic: ["claude-sonnet-4-20250514", "claude-3-5-haiku-latest"].map {
+            CloudModel(id: $0, name: CloudModel.readable(id: $0, displayName: nil), note: nil)
+        }
+        case .custom: ["llama3.2", "qwen2.5:7b"].map {
             CloudModel(id: $0, name: CloudModel.readable(id: $0, displayName: nil), note: nil)
         }
         }

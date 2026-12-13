@@ -94,6 +94,51 @@ final class AssistantUITests: XCTestCase {
         attach(app, "kept-across-providers")
     }
 
+    /// A server of one's own: its address is written, its model is typed, and its shape of request is chosen. No request
+    /// leaves the simulator, so the Test button's refusal is itself proof that the saved address was the one tried.
+    func testAServerOfOnesOwnTakesAnAddressAndAModel() throws {
+        let app = XCUIApplication()
+        launch(app, reset: true)
+        var model = openAssistantSettings(app)
+
+        pick("Custom Server", from: app.element("settings.assistant.cloud-model"), in: app)
+        let address = app.element("settings.assistant.address")
+        for _ in 0..<4 where !address.isHittable { app.scrollSettings() }
+        XCTAssertTrue(address.waitForExistence(timeout: 10), "a server of one's own asks where it is")
+        address.tap()
+        address.typeText("http://127.0.0.1:9/v1")
+        app.buttons["Save Address"].firstMatch.tap()
+
+        // The scripted list is the server's own, and the model in force is the first of it.
+        model = app.element("settings.assistant.model")
+        for _ in 0..<4 where !model.isHittable { app.scrollSettings() }
+        XCTAssertTrue(model.waitForExistence(timeout: 10))
+        XCTAssertTrue(model.staticTexts["llama3.2"].waitForExistence(timeout: 10), "the server's own models are listed")
+        attach(app, "custom-server")
+
+        // The shape of request: left to be worked out, or said outright.
+        let wire = app.element("settings.assistant.wire")
+        for _ in 0..<4 where !wire.isHittable { app.scrollSettings() }
+        pick("Anthropic", from: wire, in: app)
+        XCTAssertTrue(wire.staticTexts["Anthropic"].waitForExistence(timeout: 5))
+        attach(app, "custom-wire")
+
+        // A test that can't connect says so, and doesn't pretend otherwise.
+        let test = app.buttons["settings.assistant.test"]
+        for _ in 0..<4 where !test.isHittable { app.scrollSettings() }
+        test.tap()
+        let result = app.element("settings.assistant.test.result")
+        XCTAssertTrue(result.waitForExistence(timeout: 30), "the test reports back")
+        attach(app, "custom-test")
+
+        // Removing the server takes the address and the model with it.
+        let remove = app.buttons["Remove Server"].firstMatch
+        for _ in 0..<4 where !remove.isHittable { app.scrollSettings() }
+        remove.tap()
+        XCTAssertTrue(app.element("settings.assistant.address").waitForExistence(timeout: 5))
+        XCTAssertFalse(app.element("settings.assistant.model").exists, "no model without a server")
+    }
+
     func testThePanelSitsBesideThePageAndSaysWhatItReads() throws {
         try XCTSkipUnless(runsOnPad, "the editor's assistant panel is for a page with room beside it")
         let app = XCUIApplication()

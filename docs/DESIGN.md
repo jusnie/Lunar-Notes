@@ -154,6 +154,14 @@ type, so its embedding, speech, image and realtime families are named out, and f
 models are dropped because naming one in a request fails. A saved choice that the list no longer holds stays in the row,
 so it never reads blank. Nothing is fetched until a key is saved, and the only thing fetched is the list itself.
 
+A server of the person's own (OpenRouter, Groq, Ollama, a model on the Mac) is the third choice. It takes an address,
+read the way people write one — `localhost:11434`, `http://192.168.1.20:11434/v1` — with plain HTTP taken at its word
+so a server on the local network works, and `v1` put before `chat/completions`, `messages` or `models` exactly once, so
+a base that already carries it, or a gateway's own prefix, is not doubled. The shape of request is OpenAI's by default,
+Anthropic's when the address says so, or chosen outright; left on "work it out", the Test button tries both and keeps the
+one that answers. A key is optional there. A server that lists no models falls back to a model typed by hand, and the
+Test button sends one short question and no notes.
+
 `Shared/Assistant` holds what can be tested without a model: the prompt each action sends, and the parser that reads
 an answer back into lines, cards and the diagram grammar (`SHAPE kind x y w h`, `LABEL x y words`, in unit fractions
 from the top left). `LunarNotes/Assistant` holds the panel, the note context, the ink builder and the placement.
