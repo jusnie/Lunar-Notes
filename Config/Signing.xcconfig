@@ -1,0 +1,10 @@
+// Signing for the app, its widgets and the tests. Put your own team in Signing.local.xcconfig,
+// copied from Signing.local.xcconfig.example; it overrides anything set here. The team is left
+// out of this file on purpose, so a checkout builds for whoever signs it.
+BUNDLE_ID_PREFIX = com.yasuda
+APP_GROUP = group.$(BUNDLE_ID_PREFIX).LunarNotes
+ICLOUD_CONTAINER = iCloud.$(BUNDLE_ID_PREFIX).LunarNotes
+APP_ENTITLEMENTS = Config/LunarNotes-iCloud.entitlements
+MAC_APP_ENTITLEMENTS = Config/LunarNotes-iCloud-Mac.entitlements
+
+#include? "Signing.local.xcconfig"

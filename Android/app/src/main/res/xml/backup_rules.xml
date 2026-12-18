@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Everything the app keeps is in files/ and databases/, which Android backs up whole. -->
+<full-backup-content>
+    <include domain="file" path="." />
+</full-backup-content>

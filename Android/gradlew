@@ -1,0 +1,62 @@
+#!/bin/sh
+#
+# Gradle wrapper, written for this repository: the usual wrapper script, kept short enough to read.
+#
+# It downloads the Gradle version in gradle/wrapper/gradle-wrapper.properties unless one is already unpacked in the
+# wrapper's cache, then runs the app's build with it. Java 17 or newer is required.
+
+set -e
+
+APP_HOME=$(cd "$(dirname "$0")" && pwd)
+WRAPPER_PROPERTIES="$APP_HOME/gradle/wrapper/gradle-wrapper.properties"
+
+if [ -n "$JAVA_HOME" ]; then
+    JAVACMD="$JAVA_HOME/bin/java"
+else
+    JAVACMD=java
+fi
+if ! command -v "$JAVACMD" >/dev/null 2>&1; then
+    echo "Java isn't on the PATH and JAVA_HOME isn't set: install a JDK 17 or newer." >&2
+    exit 1
+fi
+
+DISTRIBUTION_URL=$(sed -n 's/^distributionUrl=//p' "$WRAPPER_PROPERTIES" | head -n 1)
+if [ -z "$DISTRIBUTION_URL" ]; then
+    echo "No distributionUrl in $WRAPPER_PROPERTIES" >&2
+    exit 1
+fi
+# Properties files escape ':' as '\:'.
+DISTRIBUTION_URL=$(printf '%s' "$DISTRIBUTION_URL" | sed 's/\\:/:/g')
+
+DISTRIBUTION_NAME=$(basename "$DISTRIBUTION_URL" .zip)
+GRADLE_DIRECTORY=${DISTRIBUTION_NAME%-bin}
+GRADLE_DIRECTORY=${GRADLE_DIRECTORY%-all}
+GRADLE_USER_HOME=${GRADLE_USER_HOME:-$HOME/.gradle}
+DISTRIBUTION_DIR="$GRADLE_USER_HOME/wrapper/dists/$DISTRIBUTION_NAME"
+
+if [ ! -x "$DISTRIBUTION_DIR/$GRADLE_DIRECTORY/bin/gradle" ]; then
+    echo "Downloading $DISTRIBUTION_URL" >&2
+    mkdir -p "$DISTRIBUTION_DIR"
+    ARCHIVE="$DISTRIBUTION_DIR/$DISTRIBUTION_NAME.zip"
+    if command -v curl >/dev/null 2>&1; then
+        curl --fail --location --silent --show-error --output "$ARCHIVE" "$DISTRIBUTION_URL"
+    elif command -v wget >/dev/null 2>&1; then
+        wget --quiet --output-document="$ARCHIVE" "$DISTRIBUTION_URL"
+    else
+        echo "Neither curl nor wget is available to download Gradle." >&2
+        exit 1
+    fi
+    if command -v unzip >/dev/null 2>&1; then
+        unzip -q "$ARCHIVE" -d "$DISTRIBUTION_DIR"
+    else
+        "$JAVACMD" -version >/dev/null 2>&1
+        (cd "$DISTRIBUTION_DIR" && jar xf "$ARCHIVE") 2>/dev/null || {
+            echo "Neither unzip nor jar is available to unpack Gradle." >&2
+            exit 1
+        }
+    fi
+    rm -f "$ARCHIVE"
+    chmod +x "$DISTRIBUTION_DIR/$GRADLE_DIRECTORY/bin/gradle"
+fi
+
+exec "$DISTRIBUTION_DIR/$GRADLE_DIRECTORY/bin/gradle" --project-dir "$APP_HOME" "$@"
