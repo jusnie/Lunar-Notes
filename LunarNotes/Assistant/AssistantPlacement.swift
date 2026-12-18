@@ -8,7 +8,7 @@ import UIKit
 enum AssistantPlacement {
     /// The ink the diagram is drawn with: the first pen in the tray, on the page's own paper.
     private static var diagramInk: UIColor {
-        let preset = ToolPreset.starters.first ?? ToolPreset(ink: .pen, color: 0x1B22_30FF, width: 2.7)
+        let preset = ToolShelf.starters.first ?? ToolPreset(ink: .pen, color: 0x1B22_30FF, width: 2.7)
         return preset.uiColor
     }
 

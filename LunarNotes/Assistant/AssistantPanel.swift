@@ -19,7 +19,7 @@ struct AssistantPanel: View {
     private var readOnly: Bool { document.isReadOnly }
 
     /// Whether there are words for the assistant to read on this page or beside it.
-    private var hasWords: Bool { !AssistantContext.notes(for: document, around: session.currentPage).text.isEmpty }
+    @State private var hasWords = false
 
     var body: some View {
         ScrollView {
@@ -47,6 +47,9 @@ struct AssistantPanel: View {
         .accessibilityElement(children: .contain)
         .accessibilityLabel(Text("Assistant"))
         .accessibilityIdentifier("assistant.panel")
+        .task(id: session.currentPage) {
+            hasWords = !(await AssistantContext.notes(for: document, around: session.currentPage)).text.isEmpty
+        }
     }
 
     private var header: some View {
@@ -201,15 +204,15 @@ struct AssistantPanel: View {
     private func run(_ task: AssistantTask) {
         guard !working else { return }
         let page = session.currentPage
-        let notes = AssistantContext.notes(for: document, around: page)
         let asked = question.trimmingCharacters(in: .whitespacesAndNewlines)
-        let request = AssistantRequest(task: task, question: asked, notes: notes.text, pageTitle: notes.title)
         if task != .diagram { asking = false }
         working = true
         answer = nil
         error = nil
         placed = false
         Task {
+            let notes = await AssistantContext.notes(for: document, around: page)
+            let request = AssistantRequest(task: task, question: asked, notes: notes.text, pageTitle: notes.title)
             do {
                 answer = try await AssistantCoordinator.answer(request)
                 if !asked.isEmpty { question = "" }
@@ -251,9 +254,9 @@ private struct AssistantDiagramView: View {
     private static func path(_ kind: AssistantShapeKind, _ box: CGRect) -> Path {
         switch kind {
         case .roundedRect:
-            Path(roundedRect: box, cornerRadius: min(box.width, box.height) * 0.18, style: .continuous)
+            return Path(roundedRect: box, cornerRadius: min(box.width, box.height) * 0.18, style: .continuous)
         case .ellipse:
-            Path(ellipseIn: box)
+            return Path(ellipseIn: box)
         case .circle:
             let side = min(box.width, box.height)
             return Path(ellipseIn: CGRect(x: box.midX - side / 2, y: box.midY - side / 2, width: side, height: side))
