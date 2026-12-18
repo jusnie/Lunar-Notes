@@ -15,7 +15,7 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.drawscope.DrawScope
-import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.drawscope.Stroke as OutlineStroke
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.input.pointer.PointerType
 import androidx.compose.ui.input.pointer.pointerInput
@@ -144,7 +144,7 @@ private fun DrawScope.drawPaper(
             }
             if (template == "penmanship") {
                 // A dashed midline between the rules, which a pen's nib follows.
-                var mid = spacing * 1.5
+                var mid = spacing * 1.5f
                 while (mid < pageHeight - spacing) {
                     drawDashed(rule, mid * scaleY, width)
                     mid += spacing
@@ -159,7 +159,7 @@ private fun DrawScope.drawPaper(
                         rule,
                         topLeft = Offset(18f * scaleX, y + 5f * scaleY),
                         size = androidx.compose.ui.geometry.Size(13f * scaleX, 13f * scaleY),
-                        style = Stroke(width = lineWidth),
+                        style = OutlineStroke(width = lineWidth),
                     )
                     top += spacing
                 }
@@ -183,12 +183,12 @@ private fun DrawScope.drawPaper(
             }
             if (template == "isometric") {
                 // The same grid turned, which is what makes it isometric rather than square.
-                var k = -pageHeight
+                var k = -pageHeight.toFloat()
                 while (k < pageWidth) {
                     drawLine(
                         rule.copy(alpha = 0.45f),
                         Offset(k * scaleX, 0f),
-                        Offset((k + pageHeight) * scaleX, height),
+                        Offset((k + pageHeight.toFloat()) * scaleX, height),
                         lineWidth,
                     )
                     k += spacing
@@ -245,8 +245,8 @@ private fun DrawScope.drawPaper(
             val columns = 2
             val rows = ceil(frames / columns.toDouble()).toInt()
             val gap = spacing
-            val w = (pageWidth - gap * (columns + 1)) / columns
-            val h = (pageHeight - gap * (rows + 1)) / rows
+            val w = (pageWidth.toFloat() - gap * (columns + 1)) / columns
+            val h = (pageHeight.toFloat() - gap * (rows + 1)) / rows
             for (index in 0 until frames) {
                 val cx = index % columns
                 val cy = index / columns
@@ -256,7 +256,7 @@ private fun DrawScope.drawPaper(
                     rule,
                     topLeft = Offset(left, top),
                     size = androidx.compose.ui.geometry.Size(w * scaleX, h * scaleY),
-                    style = Stroke(width = lineWidth * 1.4f),
+                    style = OutlineStroke(width = lineWidth * 1.4f),
                 )
                 val caption = top + (h - gap) * scaleY
                 drawLine(rule, Offset(left, caption), Offset(left + w * scaleX, caption), lineWidth)
