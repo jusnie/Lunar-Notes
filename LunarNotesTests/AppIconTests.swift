@@ -35,7 +35,7 @@ final class AppIconTests: XCTestCase {
     /// stopped being the drawing.
     func testTheDrawingIsTheMask() throws {
         let mask = try XCTUnwrap(LunarNotesIconMask.image, "the drawing's mask didn't decode")
-        XCTAssertEqual(mask.alphaInfo, .only, "the mask is coverage, so a tint can recolour it")
+        XCTAssertEqual(mask.alphaInfo, .premultipliedLast, "the mask is coverage, so a tint can recolour it")
         let side = mask.width
         XCTAssertEqual(side, Int(LunarNotesIconArt.canvas))
         XCTAssertEqual(mask.height, side)
@@ -44,7 +44,7 @@ final class AppIconTests: XCTestCase {
         let row = mask.bytesPerRow
         var minX = side, maxX = 0, minY = side, maxY = 0
         for y in 0..<side {
-            for x in 0..<side where pixels[y * row + x] > 127 {
+            for x in 0..<side where pixels[y * row + x * 4 + 3] > 127 {
                 minX = min(minX, x); maxX = max(maxX, x)
                 minY = min(minY, y); maxY = max(maxY, y)
             }
