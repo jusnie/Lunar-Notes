@@ -29,10 +29,12 @@ fi
 DISTRIBUTION_URL=$(printf '%s' "$DISTRIBUTION_URL" | sed 's/\\:/:/g')
 
 DISTRIBUTION_NAME=$(basename "$DISTRIBUTION_URL" .zip)
+GRADLE_DIRECTORY=${DISTRIBUTION_NAME%-bin}
+GRADLE_DIRECTORY=${GRADLE_DIRECTORY%-all}
 GRADLE_USER_HOME=${GRADLE_USER_HOME:-$HOME/.gradle}
 DISTRIBUTION_DIR="$GRADLE_USER_HOME/wrapper/dists/$DISTRIBUTION_NAME"
 
-if [ ! -x "$DISTRIBUTION_DIR/$DISTRIBUTION_NAME/bin/gradle" ]; then
+if [ ! -x "$DISTRIBUTION_DIR/$GRADLE_DIRECTORY/bin/gradle" ]; then
     echo "Downloading $DISTRIBUTION_URL" >&2
     mkdir -p "$DISTRIBUTION_DIR"
     ARCHIVE="$DISTRIBUTION_DIR/$DISTRIBUTION_NAME.zip"
@@ -54,7 +56,7 @@ if [ ! -x "$DISTRIBUTION_DIR/$DISTRIBUTION_NAME/bin/gradle" ]; then
         }
     fi
     rm -f "$ARCHIVE"
-    chmod +x "$DISTRIBUTION_DIR/$DISTRIBUTION_NAME/bin/gradle"
+    chmod +x "$DISTRIBUTION_DIR/$GRADLE_DIRECTORY/bin/gradle"
 fi
 
-exec "$DISTRIBUTION_DIR/$DISTRIBUTION_NAME/bin/gradle" --project-dir "$APP_HOME" "$@"
+exec "$DISTRIBUTION_DIR/$GRADLE_DIRECTORY/bin/gradle" --project-dir "$APP_HOME" "$@"
