@@ -54,7 +54,7 @@ jobs:
         run: |
           set -o pipefail
           ./gradlew test --stacktrace 2>&1 | tee "$RUNNER_TEMP/android-test.log" || {
-            python3 -c 'import os,pathlib; s=pathlib.Path(os.environ["RUNNER_TEMP"],"android-test.log").read_text(errors="replace"); i=s.find("FAILURE:"); s=s[i:i+10000] if i>=0 else s[-8000:]; print("::error::" + s.replace("%","%25").replace("\r","%0D").replace("\n","%0A"))'
+            python3 -c 'import os,pathlib; s=pathlib.Path(os.environ["RUNNER_TEMP"],"android-test.log").read_text(errors="replace"); errors="\n".join(line for line in s.splitlines() if line.startswith("e: ") or " error: " in line.lower()); i=s.find("FAILURE:"); s=errors+"\n"+(s[i:i+5000] if i>=0 else s[-5000:]); print("::error::" + s.replace("%","%25").replace("\r","%0D").replace("\n","%0A"))'
             exit 1
           }
 
