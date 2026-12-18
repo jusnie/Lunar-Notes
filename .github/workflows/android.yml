@@ -36,8 +36,9 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Set up the Android SDK
-        uses: android-actions/setup-android@v3
+      # GitHub-hosted Ubuntu runners provide the Android SDK in ANDROID_HOME.
+      - name: Check the Android SDK
+        run: test -d "$ANDROID_HOME"
 
       # The wrapper script downloads Gradle itself; this only keeps it shy of the network when the cache has it.
       - name: Cache Gradle
