@@ -15,12 +15,12 @@ struct LunarNotesMark: View {
         ZStack {
             Color(colours.ground)
             if let mark = LunarNotesIconMask.image {
-                // The mask is alpha-only, so `.template` inks it in the appearance's colour.
+                // The mask uses alpha for coverage, so `.template` inks it in the appearance's colour.
                 Image(decorative: mark, scale: 1)
+                    .renderingMode(.template)
                     .resizable()
                     .interpolation(.high)
                     .scaledToFit()
-                    .renderingMode(.template)
                     .foregroundStyle(Color(colours.ink))
                     .accessibilityLabel("Lunar Notes")
             }
