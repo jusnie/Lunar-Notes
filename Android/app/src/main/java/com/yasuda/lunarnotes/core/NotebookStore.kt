@@ -67,6 +67,26 @@ class Library(val root: File) {
     fun folder(id: UUID): File =
         File(library, "${id.toString().uppercase()}.${NotebookFormat.PACKAGE_EXTENSION}")
 
+    /** Creates a notebook with one blank page before exposing it in the library. */
+    fun create(title: String): NotebookSummary {
+        val id = UUID.randomUUID()
+        val now = Instant.now()
+        val defaults = PageDefaults()
+        val notebook = Notebook(
+            id = id,
+            title = title.trim().ifEmpty { "Untitled Notebook" },
+            createdAt = now,
+            modifiedAt = now,
+            cover = Cover(style = "cloth", cloth = "navy", inks = listOf("teal", "blue"), seed = 0L),
+            pages = listOf(defaults.newPage(UUID.randomUUID())),
+            defaults = defaults,
+            passthrough = JSONObject().put("recordings", org.json.JSONArray()),
+        )
+        val target = folder(id)
+        NotebookFile(target, id).write(notebook)
+        return summary(target) ?: throw NotebookException(NotebookException.Reason.UNREADABLE)
+    }
+
     fun open(summary: NotebookSummary): NotebookFile = NotebookFile(summary.folder, summary.id)
 }
 

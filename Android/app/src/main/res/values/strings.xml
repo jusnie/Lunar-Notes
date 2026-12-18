@@ -2,8 +2,9 @@
 <resources>
     <string name="app_name">Lunar Notes</string>
     <string name="library_title">All Notebooks</string>
+    <string name="library_new">New notebook</string>
     <string name="library_empty">No notebooks yet</string>
-    <string name="library_empty_note">Notebooks made in Lunar Notes on this device, or brought in from another one, appear here.</string>
+    <string name="library_empty_note">Create a notebook to start writing.</string>
     <string name="library_import">Bring in a notebook</string>
     <string name="library_open">Open</string>
     <string name="page_of">page %1$d of %2$d</string>

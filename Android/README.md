@@ -8,6 +8,8 @@ the iPad's full page-aware assistant, its exports, or its recordings — see [Wh
 
 ## What it does
 
+**Starts a notebook.** Tap **New notebook** in the library, give it a title, and its first ruled page opens ready to write.
+
 **Writes by hand.** A stylus writes with pressure, so a line thins as the tip lifts. A finger writes at one width. A
 page is laid out in its own points — 612 × 792 for US Letter, not device pixels — and scaled to the screen, so a stroke
 reads the same on a phone, on a tablet, and in split screen.
@@ -106,7 +108,7 @@ A notebook is a folder, so it moves as one:
   folder) and copy it into the Android app's `files/Library/`.
 - The current build reads its private `files/Library/` directory; an in-app import flow is not available yet.
 
-There's no import button yet — that's the next thing after the assistant.
+There's no import button yet; create a new notebook from the library to start writing.
 
 ## What isn't here yet
 

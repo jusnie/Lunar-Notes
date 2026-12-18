@@ -18,10 +18,17 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -47,8 +54,22 @@ fun LibraryScreen(
     notebooks: List<NotebookSummary>,
     onOpen: (NotebookSummary) -> Unit,
     onSettings: () -> Unit,
+    onCreate: (String) -> Unit,
+    creating: Boolean = false,
+    error: String? = null,
     modifier: Modifier = Modifier,
 ) {
+    var naming by remember { mutableStateOf(false) }
+    var title by remember { mutableStateOf("") }
+    if (naming) {
+        AlertDialog(
+            onDismissRequest = { naming = false },
+            title = { Text("New notebook") },
+            text = { OutlinedTextField(title, { title = it }, label = { Text("Title") }, singleLine = true) },
+            confirmButton = { TextButton(onClick = { naming = false; onCreate(title); title = "" }) { Text("Create") } },
+            dismissButton = { TextButton(onClick = { naming = false }) { Text("Cancel") } },
+        )
+    }
     Column(modifier.fillMaxSize().padding(WindowInsets.safeDrawing.asPaddingValues())) {
         Row(
             Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 12.dp),
@@ -62,6 +83,10 @@ fun LibraryScreen(
             )
             TextButton(onClick = onSettings) { Text(stringResource(R.string.settings_title)) }
         }
+        Button(onClick = { naming = true }, enabled = !creating, modifier = Modifier.padding(horizontal = 20.dp, vertical = 8.dp)) {
+            Text(stringResource(R.string.library_new))
+        }
+        error?.let { Text(it, color = MaterialTheme.colorScheme.error, modifier = Modifier.padding(horizontal = 20.dp)) }
         if (notebooks.isEmpty()) {
             Column(
                 Modifier.fillMaxSize().padding(32.dp),

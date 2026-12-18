@@ -154,6 +154,13 @@ fun main() {
     File(root, "Library/not-a-uuid.lunarnotes").mkdirs()
     check("only notebook folders are listed", Library(root).summaries().size == 3)
 
+    val created = Library(root).create("  My notes  ")
+    val fresh = Library(root).open(created).read()
+    check("a new notebook is listed with its title", created.title == "My notes" && Library(root).summaries().any { it.id == created.id })
+    check("a new notebook opens with one writable page", fresh.pages.size == 1 && !fresh.isNewerThanSupported)
+    val blankTitle = Library(root).create("  ")
+    check("an empty title gets a sensible name", blankTitle.title == "Untitled Notebook")
+
     println()
     println(if (failures == 0) "all checks passed" else "$failures check(s) failed")
     root.deleteRecursively()

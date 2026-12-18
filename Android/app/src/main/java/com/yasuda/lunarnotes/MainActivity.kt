@@ -13,6 +13,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
@@ -21,6 +22,7 @@ import com.yasuda.lunarnotes.core.NotebookSummary
 import com.yasuda.lunarnotes.ui.EditorScreen
 import com.yasuda.lunarnotes.ui.LibraryScreen
 import com.yasuda.lunarnotes.ui.SettingsScreen
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.io.File
@@ -44,6 +46,9 @@ class MainActivity : ComponentActivity() {
                     var open by remember { mutableStateOf<NotebookSummary?>(null) }
                     var settings by remember { mutableStateOf(false) }
                     var reload by remember { mutableStateOf(0) }
+                    var creating by remember { mutableStateOf(false) }
+                    var createError by remember { mutableStateOf<String?>(null) }
+                    val scope = rememberCoroutineScope()
 
                     LaunchedEffect(reload) {
                         notebooks = withContext(Dispatchers.IO) { library.summaries() }
@@ -65,6 +70,20 @@ class MainActivity : ComponentActivity() {
                             notebooks = notebooks,
                             onOpen = { open = it },
                             onSettings = { settings = true },
+                            creating = creating,
+                            error = createError,
+                            onCreate = { title ->
+                                if (!creating) {
+                                    creating = true
+                                    createError = null
+                                    scope.launch {
+                                        val result = withContext(Dispatchers.IO) { runCatching { library.create(title) } }
+                                        result.onSuccess { open = it; reload++ }
+                                            .onFailure { createError = "Couldn't create the notebook. Please try again." }
+                                        creating = false
+                                    }
+                                }
+                            },
                         )
                     }
                 }
