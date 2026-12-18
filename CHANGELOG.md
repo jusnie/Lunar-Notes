@@ -12,6 +12,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ### Added
 
+- Lunar Notes for Android, a native app in Kotlin and Jetpack Compose. It reads the same notebooks the iPad writes — a
+  `<uuid>.lunarnotes` folder with its manifest and ink — and draws its fourteen paper templates on its eight paper
+  colours. A stylus writes with pressure and a finger writes at one width. Ink written on Android goes to its own file
+  and says so in the page (`inkBy: "android"`); the iPad's PencilKit drawings are never touched, never converted and
+  never rewritten, and a page drawn on the iPad says so rather than showing a blank sheet. Every key the app doesn't
+  understand is written back exactly as it came, a page it can't read keeps its place, and a notebook from a newer
+  schema opens read-only. The library remembers the last page and can add pages. Settings includes a text-based cloud
+  assistant with OpenAI, Anthropic and custom-server support; it does not yet read notebook pages or handwriting.
 - An assistant, beside the page in the editor (More › Study › Assistant, or ⌘⇧A). It summarises a page, explains it,
   turns it into flashcards, or draws a labelled diagram, reading what was already read from the page and the pages
   around it. Summaries and explanations go onto the page as a text box, diagrams are drawn as real ink that erases

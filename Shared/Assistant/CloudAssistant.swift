@@ -9,6 +9,7 @@ struct CloudAssistant: AssistantProvider {
     let model: String
     /// Where a server of the person's own is, when that's the provider chosen.
     let target: CustomTarget?
+    let autoStyle: Bool
     let source: AssistantSource = .cloud
 
     @MainActor
@@ -17,10 +18,11 @@ struct CloudAssistant: AssistantProvider {
         self.key = key
         self.model = AssistantSettings.model(for: cloud)
         self.target = cloud.isCustom ? AssistantSettings.customTarget : nil
+        self.autoStyle = cloud.isCustom && AssistantSettings.style == .auto
     }
 
     func answer(_ request: AssistantRequest) async throws -> AssistantAnswer {
-        let text = try await Self.send(body(for: request), cloud: cloud, key: key, target: target)
+        let text = try await Self.send(body(for: request), cloud: cloud, key: key, target: target, autoStyle: autoStyle)
         return AssistantAnswer(lines: AssistantOutput.parse(text, for: request.task), source: .cloud)
     }
 
@@ -30,7 +32,7 @@ struct CloudAssistant: AssistantProvider {
         let instructions = AssistantPrompts.instructions(for: request.task)
         let prompt = AssistantPrompts.prompt(for: request)
         let object: [String: Any]
-        switch target?.wire ?? wire(for: cloud) {
+        switch target?.wire ?? Self.wire(for: cloud) {
         case .openAI, .auto:
             object = [
                 "model": model,
@@ -81,14 +83,14 @@ struct CloudAssistant: AssistantProvider {
     }
 
     private static func send(_ body: Data, cloud: AssistantSettings.Cloud, key: String,
-                             target: CustomTarget?) async throws -> String {
+                             target: CustomTarget?, autoStyle: Bool) async throws -> String {
         guard let url = url(for: cloud, target: target) else {
             throw AssistantError.transport(String(localized: "Add the server's address in Settings › Assistant."))
         }
         let wire = target?.wire ?? wire(for: cloud)
         // A server of the person's own is asked once in the shape it was left to be worked out to, and the shape it
         // prefers is what is kept for the questions after.
-        if let target, cloud.isCustom, AssistantSettings.style == .auto {
+        if let target, cloud.isCustom, autoStyle {
             do {
                 let text = try await once(body, at: url, wire: wire, key: key)
                 return text

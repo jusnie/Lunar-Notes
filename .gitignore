@@ -14,3 +14,10 @@ node_modules/
 .next/
 out/
 *.tsbuildinfo
+
+# The Android app's build, and the two files a machine writes for itself.
+Android/.gradle/
+Android/local.properties
+Android/app/release/
+*.keystore
+*.jks

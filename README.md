@@ -32,6 +32,13 @@ Lunar Notes is in a free TestFlight beta. No Mac is needed.
 
 That invite is the beta's, and points at the app's TestFlight build, until Lunar Notes has a beta of its own. The App Store version comes later. To build it yourself, see [Build from source](#build-from-source).
 
+## On Android
+
+There's an Android app too, in [`Android/`](Android/), written in Kotlin with Jetpack Compose. It reads the same
+notebooks — the same folders, the same manifests, the same paper — and writes by hand with a stylus. Ink written there
+is kept in its own file, so a notebook can go back and forth between an iPad and an Android tablet without either
+losing the other's writing. See [its README](Android/README.md) for what it does and what's still to come.
+
 ## What it does
 
 <p>

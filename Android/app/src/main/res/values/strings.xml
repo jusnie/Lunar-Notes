@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lunar Notes</string>
+    <string name="library_title">All Notebooks</string>
+    <string name="library_empty">No notebooks yet</string>
+    <string name="library_empty_note">Notebooks made in Lunar Notes on this device, or brought in from another one, appear here.</string>
+    <string name="library_import">Bring in a notebook</string>
+    <string name="library_open">Open</string>
+    <string name="page_of">page %1$d of %2$d</string>
+    <string name="editor_back">Library</string>
+    <string name="editor_no_ink">This page is empty</string>
+    <string name="editor_read">Read</string>
+    <string name="editor_write">Write</string>
+    <string name="editor_add_page">Add page</string>
+    <string name="editor_ink_unsupported">This page's ink was written by PencilKit on the iPad and is drawn on the iPad. Everything else on the page is here, and nothing will be overwritten.</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_author">Owned and built by Yasuda</string>
+    <string name="settings_android_note">This is the Android build of Lunar Notes, made app by app from the iPad's. Notebooks and pages are shared; ink written on the iPad is read, never rewritten.</string>
+    <string name="settings_paper_list">Paper: %1$s</string>
+</resources>

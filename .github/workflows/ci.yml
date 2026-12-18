@@ -191,11 +191,27 @@ jobs:
             -scheme LunarNotes \
             -configuration Release \
             -destination 'generic/platform=iOS' \
+            -derivedDataPath "$RUNNER_TEMP/ReleaseDerivedData" \
             CODE_SIGNING_ALLOWED=NO \
             SWIFT_TREAT_WARNINGS_AS_ERRORS=YES \
             GCC_TREAT_WARNINGS_AS_ERRORS=YES \
             2>&1 | tee "$RUNNER_TEMP/release-ios.log" \
             | xcbeautify --renderer github-actions
+
+      # Unsigned package for inspection or later signing. It cannot be installed without valid signing.
+      - name: Package unsigned iOS IPA
+        run: |
+          mkdir -p "$RUNNER_TEMP/ipa/Payload"
+          cp -R "$RUNNER_TEMP/ReleaseDerivedData/Build/Products/Release-iphoneos/LunarNotes.app" "$RUNNER_TEMP/ipa/Payload/"
+          cd "$RUNNER_TEMP/ipa"
+          zip -qry "$RUNNER_TEMP/LunarNotes-unsigned.ipa" Payload
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.1
+        with:
+          name: lunarnotes-ios-unsigned
+          path: ${{ runner.temp }}/LunarNotes-unsigned.ipa
+          retention-days: 14
+          if-no-files-found: error
 
       # The Mac version is the same app built with Mac Catalyst; this catches code that only breaks there.
       - name: Build for the Mac

@@ -80,6 +80,7 @@ enum AssistantSettings {
     }
 
     /// Whether the on-device model can answer on this device.
+    @MainActor
     static var onDeviceAvailable: Bool { OnDeviceAssistant.isAvailable }
 
     /// The model chosen for `cloud`, or the provider's first choice when none has been.
@@ -187,7 +188,7 @@ enum CustomServer {
 
     /// The address a request goes to. A base that already ends in the API's own path is left alone; otherwise the
     /// family's path is added, so "https://openrouter.ai/api" works as well as "https://openrouter.ai/api/v1".
-    static func endpoint(_ base: URL, _ wire: Wire) -> URL {
+    static func endpoint(_ base: URL, _ wire: AssistantSettings.Wire) -> URL {
         path(base, wire == .anthropic ? "messages" : "chat/completions")
     }
 
@@ -235,7 +236,7 @@ enum AssistantKeys {
 
     @MainActor
     static func setKey(_ key: String?, for cloud: AssistantSettings.Cloud) {
-        let account = [kSecAttrService as String: service, kSecAttrAccount as String: cloud.rawValue,
+        let account: [String: Any] = [kSecAttrService as String: service, kSecAttrAccount as String: cloud.rawValue,
                        kSecClass as String: kSecClassGenericPassword]
         let trimmed = key?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
         if trimmed.isEmpty {

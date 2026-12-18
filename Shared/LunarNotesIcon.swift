@@ -38,11 +38,11 @@ enum LunarNotesIconArt {
         ctx.fill(rect)
         if let mark = LunarNotesIconMask.image {
             // Paint the ink, then keep it only where the drawing has ink: the mask is the drawing's own coverage.
-            ctx.drawLayer { layer in
-                layer.clip(to: mark, transform: CGAffineTransform(scaleX: size / canvas, y: size / canvas))
-                layer.setFillColor(ink.cgColor)
-                layer.fill(rect)
-            }
+            ctx.saveGState()
+            ctx.clip(to: rect, mask: mark)
+            ctx.setFillColor(ink.cgColor)
+            ctx.fill(rect)
+            ctx.restoreGState()
         }
         ctx.restoreGState()
     }
@@ -91,9 +91,11 @@ enum LunarNotesIconMask {
     /// The coverage as an alpha-only image: opaque inside the mark, clear on the paper, so it can mask a fill in
     /// CoreGraphics and tint an `Image` in SwiftUI with the same pixels.
     private static func mask(_ alpha: [UInt8], side: Int) -> CGImage? {
-        guard let provider = CGDataProvider(data: Data(alpha) as CFData) else { return nil }
-        return CGImage(width: side, height: side, bitsPerComponent: 8, bitsPerPixel: 8, bytesPerRow: side,
-                       space: nil, bitmapInfo: CGBitmapInfo(rawValue: CGImageAlphaInfo.only.rawValue),
+        // Premultiplied white with the drawing's coverage as alpha.
+        let pixels = alpha.flatMap { value in [value, value, value, value] }
+        guard let provider = CGDataProvider(data: Data(pixels) as CFData) else { return nil }
+        return CGImage(width: side, height: side, bitsPerComponent: 8, bitsPerPixel: 32, bytesPerRow: side * 4,
+                       space: CGColorSpaceCreateDeviceRGB(), bitmapInfo: CGBitmapInfo(rawValue: CGImageAlphaInfo.premultipliedLast.rawValue),
                        provider: provider, decode: nil, shouldInterpolate: true, intent: .defaultIntent)
     }
 

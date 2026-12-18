@@ -46,7 +46,7 @@ struct CloudModel: Identifiable, Hashable, Sendable {
             kept.append(part)
         }
         var words: [String] = []
-        for (index, part) in kept.enumerated() {
+        for part in kept {
             let lower = part.lowercased()
             if lower == "gpt" || lower == "chatgpt" {
                 // "gpt" and what follows it are one word: GPT-4o, ChatGPT-4o.
