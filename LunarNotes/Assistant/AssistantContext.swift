@@ -11,7 +11,7 @@ enum AssistantContext {
         let pages = document.pages
         guard pages.indices.contains(index) else { return ("", document.title) }
         // The page on show, then the ones before it, nearest first, then the ones after.
-        let order = [index] + (0..<index).reversed() + ((index + 1)..<pages.count)
+        let order = [index] + Array((0..<index).reversed()) + Array((index + 1)..<pages.count)
         var text = ""
         for position in order where pages.indices.contains(position) {
             let page = pages[position]
