@@ -63,7 +63,7 @@ dependencies {
     implementation("androidx.compose.ui:ui-graphics:$compose")
     implementation("androidx.compose.foundation:foundation:$compose")
     implementation("androidx.compose.material3:material3:1.4.0")
-    implementation("androidx.compose.material:material-icons-core:$compose")
+    implementation("androidx.compose.material:material-icons-core:1.7.8")
 
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.json:json:20240303")
